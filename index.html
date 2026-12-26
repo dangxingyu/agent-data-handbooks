@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en" data-lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex"><title>Agents that read the data</title>
+<style>/* 680px serif reading column, figures out to 840px. */
+:root {
+  --bg: #ffffff; --ink: #10151c; --text: #2e3540; --muted: #667080; --faint: #98a1ae;
+  --rule: #e4e7ec; --rule-2: #cdd3dc; --panel: #f3f5f8; --pill: #e7ebf2; --pill-hover: #d9dfe9;
+  --O: #1f5db8; --I: #c8661a; --base: #b6bdc8;
+  --wash-o: rgba(31, 93, 184, .06); --wash-i: rgba(200, 102, 26, .10);
+  --emb: #c9d3e3; --emb2: #a9b8d0; --lay: #dfe5ef; --lay2: #cfd7e5;
+  --read: "Iowan Old Style BT", "Iowan Old Style", "Source Serif 4", Georgia, serif;
+  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --col: 680px; --wide: 840px;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 400 18px/1.6 var(--read); -webkit-font-smoothing: antialiased; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg); }
+a { color: inherit; text-decoration-thickness: 1px; text-decoration-color: var(--faint); text-underline-offset: 3px; }
+.wrap { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-bottom: 64px; }
+.col { max-width: var(--col); margin: 0 auto; }
+
+/* one language at a time */
+html[data-lang="en"] [lang="zh"], html[data-lang="zh"] [lang="en"] { display: none !important; }
+
+.masthead { padding-top: clamp(32px, 7vw, 64px); }
+.toprow { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.kicker { font: 600 12.5px/1.4 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.langs { display: inline-flex; gap: 4px; }
+.pill { font: 600 13px/1 var(--sans); color: var(--ink); background: transparent; border: 0; border-radius: 999px; padding: 8px 13px; cursor: pointer; min-height: 32px; }
+.pill:hover { background: var(--pill-hover); }
+.pill[aria-pressed="true"] { background: var(--pill); }
+h1 { font-size: clamp(38px, 6.4vw, 52px); line-height: 1.08; letter-spacing: -0.01em; font-weight: 600; color: var(--ink); margin: 14px 0 0; }
+.dek { font-size: clamp(19px, 2.4vw, 21.5px); line-height: 1.45; color: var(--text); margin: 14px 0 0; text-wrap: pretty; }
+.byline { margin: 18px 0 0; font: 14px/1.5 var(--sans); color: var(--muted); }
+
+h2 { font-size: 25px; line-height: 1.3; font-weight: 600; color: var(--ink); margin: 60px 0 0; text-wrap: balance; }
+p { margin: 16px 0 0; text-wrap: pretty; }
+b, strong { color: var(--ink); font-weight: 600; }
+sup { font-size: .68em; line-height: 0; }
+ul.tight { margin: 14px 0 0; padding-left: 20px; }
+ul.tight li { margin-top: 10px; }
+ul.tight li::marker { color: var(--faint); }
+
+.tldr { margin-top: 36px; background: var(--panel); border-radius: 10px; padding: 18px 24px 22px; }
+.tldr .k { font: 700 12px var(--sans); letter-spacing: .05em; color: var(--muted); }
+.tldr p { font-size: 17px; line-height: 1.58; margin-top: 10px; }
+
+figure { margin: 40px 0; font-family: var(--sans); }
+@media (min-width: 900px) { figure { margin-left: calc((var(--col) - var(--wide)) / 2); margin-right: calc((var(--col) - var(--wide)) / 2); } }
+.fig-title { display: flex; justify-content: space-between; align-items: flex-end; gap: 8px 16px; flex-wrap: wrap; margin-bottom: 12px; }
+.fig-title h4 { margin: 0; font-size: 15.5px; font-weight: 700; color: var(--ink); line-height: 1.35; }
+.key { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--muted); }
+.key i { display: inline-block; width: 14px; height: 10px; border-radius: 2px; vertical-align: -1px; margin-right: 7px; }
+figcaption { margin-top: 12px; max-width: var(--col); font-size: 13.5px; line-height: 1.5; color: var(--muted); }
+.chart svg { display: block; overflow: visible; }
+.chart text { font-family: var(--sans); font-size: 12px; fill: var(--muted); font-variant-numeric: tabular-nums; }
+.chart text.lab { font-size: 13px; fill: var(--text); }
+.chart text.ink, .chart text .ink { fill: var(--ink); }
+.chart text.b { font-weight: 700; }
+.chart text.small { font-size: 12px; fill: var(--muted); }
+.chart text.small.ink { fill: var(--ink); }
+.chart text.val { font-size: 13px; font-weight: 600; fill: var(--ink); }
+.chart text.inv { fill: var(--ink); font-size: 12.5px; }
+.chart text .muted, .chart text.muted { fill: var(--muted); }
+.chart .grid { stroke: var(--rule); stroke-width: 1; shape-rendering: crispEdges; }
+
+.tablewrap { overflow-x: auto; }
+table.data { border-collapse: collapse; width: 100%; font-size: 14.5px; }
+table.data th, table.data td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--rule); vertical-align: top; }
+table.data th { font-weight: 700; color: var(--ink); font-size: 13px; border-top: 1.5px solid var(--ink); }
+table.data tbody tr:last-child td { border-bottom: 1.5px solid var(--ink); }
+table.mech td:first-child { white-space: nowrap; color: var(--ink); font-weight: 600; width: 150px; }
+table.mech td.l { line-height: 1.5; }
+
+.refs li { font-size: 16px; }
+.foot { margin-top: 48px; font: 13.5px/1.5 var(--sans); color: var(--muted); }
+@media (max-width: 640px) { table.mech td:first-child { white-space: normal; width: auto; } }
+/* charts keep a readable size on a phone and scroll sideways inside their own box */
+.chart { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.chart svg { min-width: 600px; }
+
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 16px; font: 13.5px/1.45 var(--sans); color: var(--muted); }
+.card3 { border: 1px solid var(--rule); border-radius: 10px; padding: 14px 16px 16px; }
+.card3 .big { font: 600 26px/1.15 var(--read); color: var(--O); margin-bottom: 8px; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) { .cards { grid-template-columns: minmax(0, 1fr); } }
+
+h3 { font-size: 20.5px; line-height: 1.35; font-weight: 600; color: var(--ink); margin: 44px 0 0; text-wrap: balance; }
+pre.code { font: 13px/1.6 var(--mono); background: var(--panel); border-radius: 8px; padding: 14px 16px; overflow-x: auto; margin: 0 0 16px; color: var(--ink); }
+figure .key { margin-bottom: 8px; }
+
+table.data td .sub { color: var(--muted); }
+
+
+pre.code { white-space: pre-wrap; word-break: break-word; }
+
+
+
+code { font: 0.86em var(--mono); background: var(--panel); padding: 1px 5px; border-radius: 4px; }
+.col > pre.code { margin-top: 16px; }
+</style></head><body>
+<div class="wrap"><div class="col">
+<header class="masthead">
+<div class="toprow"><div class="kicker"><span lang="en">Data curation · draft · December 2026</span><span lang="zh">数据筛选 · 草稿 · 2026 年 12 月</span></div>
+<div class="langs"><button class="pill" data-l="en">EN</button><button class="pill" data-l="zh">中文</button></div></div>
+<h1><span lang="en">Agents that read the data</span><span lang="zh">让 agent 去读数据</span></h1>
+<p class="dek" lang="en">Forty-eight coding agents read 256,000 web documents from four ClimbLab clusters in one night, wrote a note on each, and turned what they read into a curation handbook for each cluster.</p>
+<p class="dek" lang="zh">48 个 coding agent 一夜之间读了 ClimbLab 四个 cluster 的 25.6 万篇网页文档，每篇写一条笔记，再把读到的东西写成每个 cluster 的筛选手册。</p>
+</header>
+
+<div class="tldr"><div class="k">TL;DR</div>
+<p lang="en">Each agent is a Codex (gpt-6.3-astra) or Gemini Neon session with its own share of documents. It reads them one by one, labels each 0, 1 or 2 with a note that has to refer to the text, and writes a handbook (a <code>SKILL.md</code>) saying how to select documents from its cluster. In 4.7 hours the 48 agents made 304,000 judgments with 5.7 million words of notes, and each cluster's agents also wrote one team handbook together.</p>
+<p lang="zh">每个 agent 是一个 Codex（gpt-6.3-astra）或 Gemini Neon 会话，各自分到一批文档。它逐篇阅读，给每篇打 0、1 或 2 分，并写一条必须引用原文内容的笔记，最后写一份手册（<code>SKILL.md</code>），说明这个 cluster 的文档该怎么筛。4.7 小时里 48 个 agent 做了 30.4 万次判断，笔记共 570 万词；每个 cluster 的 agent 还合写了一份团队手册。</p>
+<p lang="en">We test a handbook by giving it to a fresh Codex session that reads 400 documents from a shard no agent saw and marks each keep or drop. Three judges (Claude Fable 5.2, Codex, Neon) label the same documents blind. At the same keep fraction, all 48 Codex handbooks keep better documents than the FineWeb-Edu classifier, by +0.20 to +0.38 on the 0–2 scale (cluster medians), and better than Codex scoring with the FineWeb-Edu prompt in 36 of 48 cases.</p>
+<p lang="zh">测试方法：把手册交给一个全新的 Codex 会话，让它读一个没有任何 agent 见过的分片里的 400 篇文档，逐篇决定保留或丢弃。三个评审（Claude Fable 5.2、Codex、Neon）在不知道筛选来源的情况下给同一批文档打分。在相同保留比例下，48 份 Codex 手册保留的文档全部好于 FineWeb-Edu 分类器（各 cluster 中位数高出 +0.20 到 +0.38，满分 2），48 份中有 36 份好于用 FineWeb-Edu prompt 打分的 Codex。</p>
+<p lang="en">Against Codex scoring with a six-line generic quality prompt, the handbooks are level (−0.07 to +0.02). That prompt is close to the judges' own rubric, so this test cannot show whether the cluster-specific taste in the handbooks is worth anything beyond generic quality. Training on the selections can.</p>
+<p lang="zh">但和用一份六行通用质量 prompt 打分的 Codex 相比，手册基本持平（−0.07 到 +0.02）。这份 prompt 和评审自己的 rubric 很接近，所以这个测试分辨不出手册里针对 cluster 的口味在通用质量之外还有没有价值。要回答这个问题，得用筛出的数据去训练。</p>
+</div>
+
+<h2><span lang="en">Setup</span><span lang="zh">设置</span></h2>
+<p lang="en">ClimbLab is NVIDIA's web corpus split into 20 clusters by topic; its mixture ClimbMix samples whole clusters without selecting inside them. We took four: c12 (home and hobby pages), c6 (science and medicine), c7 (plants and animals) and c11 (software questions and tutorials). Each cluster has 12 agents, 8 Codex and 4 Neon, half at high and half at medium reasoning effort. Each agent first got 1,000 documents from one shard, then its partner's 1,000, then more as fresh shards arrived during the night, assigned to whichever agent had the fewest left.</p>
+<p lang="zh">ClimbLab 是 NVIDIA 按主题切成 20 个 cluster 的网页语料；ClimbMix 按整个 cluster 采样，不在 cluster 内部筛选。我们选了四个：c12（家居和爱好）、c6（科学和医学）、c7（植物和动物）、c11（软件问答和教程）。每个 cluster 12 个 agent，8 个 Codex、4 个 Neon，高、中 reasoning effort 各一半。每个 agent 先分到某个分片的 1000 篇，再加上搭档的 1000 篇，夜里新分片陆续到达后，优先分给剩余最少的 agent。</p>
+<p lang="en">The agents are peers. There is no planner agent; each one works in its own directory with three things: a short brief, a command-line tool that serves documents and records judgments, and a shared board with one channel per cluster where they posted 3,886 messages. The tool hands out ten documents at a time and accepts a judgment only if the note is at least 12 words, differs from the agent's earlier notes, and shares content words with the document. Every 20 minutes I checked each agent's rate and label mix and compared three random notes from three random agents with their documents. All of them matched. Three Neon agents whose recent labels were 88–99% zeros got a message on the board with examples; the strictest moved back to the team's scale within 20 minutes.</p>
+<p lang="zh">这些 agent 是平级的，没有负责规划的 agent。每个 agent 在自己的目录里工作，有三样东西：一份简短的说明、一个发文档并记录判断的命令行工具，以及一个每个 cluster 一个频道的共享讨论板（共发了 3886 条帖子）。工具每次发 10 篇文档；笔记至少 12 个词、不能和自己以前的笔记重复、并且要和文档有共同的实词，判断才会被接受。我每 20 分钟检查一次每个 agent 的速度和标签分布，并随机抽 3 个 agent、各 3 条笔记和原文对照，全部对得上。有三个 Neon agent 最近的标签 88–99% 是 0，我在讨论板上给它们发了带例子的提醒；最极端的那个在 20 分钟内回到了团队的尺度。</p>
+<p lang="en">Evaluation uses shard 060, which no agent saw. We sampled 400 documents per cluster. The three judges labelled them 0 (junk), 1 (thin or mixed) or 2 (substantive) against a rubric written before any handbook existed, without knowing how anything was selected. They agree exactly on 65–70% of documents and within one label on 99%. Every comparison below is the mean judge label of the documents a method keeps, against a baseline that keeps the same number of documents, with a 90% paired bootstrap interval.</p>
+<p lang="zh">评估用的是 060 号分片，没有任何 agent 见过。每个 cluster 抽 400 篇。三个评审按一份在任何手册出现之前写好的 rubric 打 0（垃圾）、1（单薄或混杂）、2（有实质内容），不知道每篇是怎么被选中的。它们在 65–70% 的文档上完全一致，99% 相差不超过 1。下面所有比较都是：某种方法保留下来的文档的平均评审分，对比保留同样篇数的基线，附 90% 配对 bootstrap 区间。</p>
+<div class="tablewrap"><table class="data mech"><thead><tr><th><span lang="en">Method</span><span lang="zh">方法</span></th><th><span lang="en">What keeps a document</span><span lang="zh">保留哪些文档</span></th></tr></thead><tbody>
+<tr><td><span lang="en">Handbook</span><span lang="zh">手册</span></td><td class="l"><span lang="en">A fresh Codex session reads each of the 400 documents and follows the handbook; it may not run code to decide. The handbook sets its own keep fraction.</span><span lang="zh">一个全新的 Codex 会话逐篇阅读 400 篇文档，按手册决定，不许用代码做判断。保留比例由手册自己决定。</span></td></tr>
+<tr><td><span lang="en">FineWeb-Edu classifier</span><span lang="zh">FineWeb-Edu 分类器</span></td><td class="l"><span lang="en">Top documents by the FineWeb-Edu classifier score.</span><span lang="zh">按 FineWeb-Edu 分类器分数取前若干篇。</span></td></tr>
+<tr><td><span lang="en">Codex + FineWeb-Edu prompt</span><span lang="zh">Codex + FineWeb-Edu prompt</span></td><td class="l"><span lang="en">The same kind of Codex session scores each document 0–5 with the FineWeb-Edu annotation prompt; top documents by score.</span><span lang="zh">同样的 Codex 会话用 FineWeb-Edu 的标注 prompt 给每篇打 0–5 分，按分数取前若干篇。</span></td></tr>
+<tr><td><span lang="en">Codex + generic prompt</span><span lang="zh">Codex + 通用 prompt</span></td><td class="l"><span lang="en">The same, with a six-line guide to pretraining quality (spam and boilerplate low, accurate substantive writing high), written by us and close to the judges' rubric.</span><span lang="zh">同上，换成一份六行的预训练质量指南（垃圾和模板内容低分，准确、有实质内容的文字高分）。这份指南由我们写，和评审 rubric 很接近。</span></td></tr>
+</tbody></table></div>
+
+<h2><span lang="en">Team handbooks against the baselines</span><span lang="zh">团队手册与基线对比</span></h2>
+<p lang="en">In every cluster the team handbook keeps documents rated well above what the FineWeb-Edu classifier keeps at the same fraction: +0.36 in c12, +0.22 in c6, +0.25 in c7 and +0.30 in c11. It removes most junk: under 6% of what it keeps is rated junk, against 12–26% of the cluster. Codex with the FineWeb-Edu prompt sits in between. Codex with the generic prompt is level with the team handbook in c12, c7 and c11, and ahead in c6 (1.75 against 1.62).</p>
+<p lang="zh">每个 cluster 里，团队手册保留的文档评分都明显高于同比例下 FineWeb-Edu 分类器保留的文档：c12 +0.36，c6 +0.22，c7 +0.25，c11 +0.30。它去掉了大部分垃圾：保留下来的文档被评为垃圾的不到 6%，整个 cluster 是 12–26%。Codex + FineWeb-Edu prompt 介于两者之间。Codex + 通用 prompt 在 c12、c7、c11 与团队手册持平，在 c6 领先（1.75 对 1.62）。</p>
+<figure><img src="fig/f1_team.png" alt="Team handbooks against baselines" width="100%">
+<figcaption lang="en">Mean judge label (three judges averaged) of the documents each method keeps from 400 held-out documents, with every baseline keeping as many documents as the team handbook (keep fraction under each cluster).</figcaption>
+<figcaption lang="zh">每种方法从 400 篇留出文档中保留下来的文档的平均评审分（三个评审取平均）。所有基线都保留与团队手册同样的篇数（保留比例标在 cluster 名下方）。</figcaption></figure>
+
+<h2><span lang="en">Every individual handbook</span><span lang="zh">每一份个人手册</span></h2>
+<p lang="en">The 48 handbooks written by single Codex agents behave the same way. All 48 beat the FineWeb-Edu classifier with the interval above zero. 36 beat Codex with the FineWeb-Edu prompt: all 12 in c12 and c11, 10 in c6, 3 in c7. Against the generic prompt the median is between −0.07 and +0.02; 3 handbooks are ahead and 20 behind with the interval clear of zero, 17 of those 20 in c6 and c7. High and medium reasoning effort give the same results (cluster means within 0.08 of each other, in both directions).</p>
+<p lang="zh">单个 Codex agent 写的 48 份手册表现一致。48 份全部好于 FineWeb-Edu 分类器，区间都在 0 以上。36 份好于 Codex + FineWeb-Edu prompt：c12 和 c11 全部 12 份，c6 10 份，c7 3 份。和通用 prompt 相比，中位数在 −0.07 到 +0.02 之间；区间不含 0 的有 3 份领先、20 份落后，落后的 20 份里有 17 份在 c6 和 c7。高、中 reasoning effort 结果相同（各 cluster 均值相差不超过 0.08，方向不一）。</p>
+<figure><img src="fig/f2_individual.png" alt="Individual handbooks minus baselines" width="100%">
+<figcaption lang="en">Each of the 12 Codex handbooks per cluster minus a baseline that keeps the same number of documents. Bars are the median handbook, lines run from the lowest to the highest.</figcaption>
+<figcaption lang="zh">每个 cluster 12 份 Codex 手册各自减去保留同样篇数的基线。柱为中位数，竖线从最低到最高。</figcaption></figure>
+<p lang="en">Neon handbooks are much stricter: they keep 1–37% of documents, and what they keep is rated 1.4–2.0. Of the 15 that keep at least five documents, 14 are ahead of the FineWeb-Edu prompt by +0.12 to +0.34, and most are level with the generic prompt. In c7 three of the four point ahead of it (+0.13 to +0.28), but each keeps only 16–24 documents and only one interval clears zero.</p>
+<p lang="zh">Neon 的手册严格得多：只保留 1–37% 的文档，保留下来的评分在 1.4–2.0。保留至少 5 篇的 15 份里，14 份比 FineWeb-Edu prompt 高 +0.12 到 +0.34，和通用 prompt 大多持平。c7 里 4 份中有 3 份看起来高于通用 prompt（+0.13 到 +0.28），但每份只保留 16–24 篇，区间不含 0 的只有一份。</p>
+
+<h2><span lang="en">Handbooks carry to a new shard and filter code does not</span><span lang="zh">手册能迁移到新分片，过滤代码不能</span></h2>
+<p lang="en">In an earlier round each Neon agent also wrote a <code>filter.py</code> over cheap document signals. On the held-out shard the code fell below the FineWeb-Edu classifier in c6 and c7, while the same agents' handbooks, read and applied by Codex, stayed above it in all four clusters. Shard 060 has many synthetic textbook chapters, which the judges rate well. The filters were tuned on shards with few of them and dropped them; a reader following the handbook kept them.</p>
+<p lang="zh">在更早的一轮里，每个 Neon agent 还基于简单的文档信号写了一个 <code>filter.py</code>。在留出分片上，这些代码在 c6 和 c7 低于 FineWeb-Edu 分类器；而同一批 agent 的手册交给 Codex 阅读执行后，在四个 cluster 都高于它。060 号分片里有很多合成的教科书章节，评审给分不低。过滤代码是在这类文档很少的分片上调的，把它们丢掉了；照手册读的执行者则保留了它们。</p>
+<figure><img src="fig/f3_code_vs_handbook.png" alt="filter.py against handbook" width="100%">
+<figcaption lang="en">Round one, two Neon agents per cluster, averaged. Each is compared with the FineWeb-Edu classifier at its own keep fraction; in c6 the handbooks keep 10–12% and the filters 56%.</figcaption>
+<figcaption lang="zh">第一轮，每个 cluster 两个 Neon agent 取平均。各自和相同保留比例下的 FineWeb-Edu 分类器比较；c6 的手册保留 10–12%，过滤代码保留 56%。</figcaption></figure>
+
+<h2><span lang="en">How the agents read</span><span lang="zh">agent 是怎么读的</span></h2>
+<p lang="en">Codex agents judged about 2,000 documents an hour each and Neon agents 1,200–1,600. The Neon credit ran out 2.5 hours in. Their unread documents went to 16 new Codex agents, and the Neon handbooks were kept and evaluated. All documents were judged by hour 3.8; the agents spent the last hour on their own and the team handbooks.</p>
+<p lang="zh">Codex agent 每个每小时判断约 2000 篇，Neon 1200–1600 篇。Neon 的额度在 2.5 小时时用完，它们没读的文档交给了 16 个新开的 Codex agent；Neon 的手册保留下来并参与评估。第 3.8 小时所有文档都判完了，最后一小时 agent 们在写个人手册和团队手册。</p>
+<figure><img src="fig/f4_timeline.png" alt="Documents judged over time" width="100%">
+<figcaption lang="en">Cumulative judgments, each with a note. 304,000 judgments cover 256,000 distinct documents; 48,000 were read by two agents.</figcaption>
+<figcaption lang="zh">累计判断数，每次判断都附一条笔记。30.4 万次判断覆盖 25.6 万篇不同文档；其中 4.8 万篇被两个 agent 各读了一遍。</figcaption></figure>
+<p lang="en">The notes are specific. Two from the spot checks: on a page about pruning dieffenbachia, labelled 0, “Dieffenbachia becomes bok choy, vine and succulent while weekly ground cutting makes core pruning guidance untenable”; on a lesson about the assignment problem, labelled 2, “Assignment lesson explains reductions and line test with two equal mileage solutions despite missing tables.”</p>
+<p lang="zh">笔记很具体。抽查中的两条：一篇讲修剪万年青的网页被打 0 分，笔记是“万年青一会儿变成小白菜、一会儿是藤本和多肉，而每周贴地剪的建议让核心修剪指导站不住”；一篇讲指派问题的课程被打 2 分，笔记是“讲清了行列化简和划线检验，给出两个里程相同的解，尽管表格缺失”。</p>
+<p lang="en">Two Codex agents reading the same documents give the same label 88% of the time. A Codex and a Neon agent agree 53% of the time, and the difference is mostly in the junk label: Neon agents call 30–57% of documents junk, Codex agents 11–16%. Both are within one label of each other on 97% of documents.</p>
+<p lang="zh">两个 Codex agent 读同一批文档，88% 给出相同标签；Codex 和 Neon 只有 53% 一致，差别主要在"垃圾"这一档：Neon 把 30–57% 的文档判为垃圾，Codex 只有 11–16%。两者在 97% 的文档上相差不超过 1。</p>
+<figure><img src="fig/f5_labels.png" alt="Label mix by model and cluster" width="100%">
+<figcaption lang="en">Share of each label in the agents' own judgments, by model family and cluster.</figcaption>
+<figcaption lang="zh">agent 自己判断中各标签的比例，按模型和 cluster 分开。</figcaption></figure>
+<p lang="en">The team handbooks are 2,500–2,900 words. They state a threshold with one cited document per label, then go through the cases the agents argued about on the board. The c6 handbook opens:</p>
+<p lang="zh">团队手册每份 2500–2900 词。先给出阈值，每档标签配一篇引用的文档，然后逐个讨论 agent 们在讨论板上争论过的情形。c6 手册的开头：</p>
+<pre class="code">Keep only 2.
+
+2 · Substantive. A dependable explanation, observation, argument, reference,
+narrative or reasoning task stands alone. An index fragment explains how nine
+tendons through the carpal tunnel transmit force from forearm to fingers to
+close a fist (019-0014342).
+
+1 · Thin or mixed. Useful content is slight, compromised or buried. A primer
+explains competition for receptors but places them all in cell membranes
+before listing nuclear receptors (095-0015483).
+
+0 · Junk. Little usable meaning survives, or a false premise drives the
+lesson. A fluent chapter repeatedly classifies hip replacement as craniofacial
+prosthetics (006-0012039).</pre>
+
+<h2><span lang="en">What this does not show</span><span lang="zh">这些结果说明不了什么</span></h2>
+<ul class="tight">
+<li lang="en">The judges are language models scoring against one rubric. A method that scores close to that rubric is near the ceiling of this test, which is where the generic prompt and the handbooks both are. Whether the handbooks' cluster-specific choices help a model trained on the data needs training runs.</li>
+<li lang="zh">评审是按同一份 rubric 打分的语言模型。打分方式接近这份 rubric 的方法就接近这个测试的上限，通用 prompt 和手册都在那里。手册里针对 cluster 的取舍对用这些数据训练的模型有没有帮助，需要训练实验来回答。</li>
+<li lang="en">One judge is the same model that executes the handbooks. It favours them most: the team handbook's lead over the FineWeb-Edu classifier is +0.36 to +0.46 by the Codex judge, +0.06 to +0.29 by Fable and +0.18 to +0.35 by Neon. The sign is the same for all three in every cluster.</li>
+<li lang="zh">有一个评审和执行手册的是同一个模型，它对手册最偏爱：团队手册相对 FineWeb-Edu 分类器的领先，Codex 评审给出 +0.36 到 +0.46，Fable 给 +0.06 到 +0.29，Neon 给 +0.18 到 +0.35。三个评审在每个 cluster 上的方向都一致。</li>
+<li lang="en">Applying a handbook takes a frontier model 500–800 tokens per document. At corpus scale the handbooks' decisions would have to be distilled into a small classifier, and that step is untested.</li>
+<li lang="zh">用 frontier 模型执行一份手册，每篇文档要 500–800 token。要用到整个语料上，必须把手册的判断蒸馏成一个小分类器，这一步还没有测试过。</li>
+</ul>
+
+<h2><span lang="en">Cost</span><span lang="zh">成本</span></h2>
+<p lang="en">The 48 reading agents used 14.4 billion input tokens, 97% of them served from cache, and 18.5 million output tokens. At assumed prices of $2.50 per million input tokens, $0.25 per million cached and $15 per million output, that is about $4,800, or 1.6 cents per judged document. Applying the handbooks and baselines to the held-out documents took another 31 million tokens. Neon usage was billed against a separate credit that ran out during the night.</p>
+<p lang="zh">48 个阅读 agent 共用了 144 亿输入 token（97% 命中缓存）和 1850 万输出 token。按假设的价格（每百万输入 $2.50、缓存 $0.25、输出 $15）计算，约 $4,800，也就是每判断一篇文档 1.6 美分。在留出文档上执行手册和基线又用了 3100 万 token。Neon 用的是另一份额度，夜里用完了。</p>
+</div></div>
+
+<script>(function(){var root=document.documentElement;
+function set(l){root.setAttribute('data-lang',l);root.setAttribute('lang',l==='zh'?'zh-CN':'en');
+document.querySelectorAll('.pill[data-l]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l?'true':'false');});
+try{localStorage.setItem('agent-handbooks-lang',l);}catch(e){}}
+var saved=null;try{saved=localStorage.getItem('agent-handbooks-lang');}catch(e){}
+set(saved||'en');document.querySelectorAll('.pill[data-l]').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.l);});});})();</script>
+</body></html>
