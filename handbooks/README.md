@@ -4,7 +4,11 @@ Each `SKILL.md` is a handbook written by agents that read the cluster: a thresho
 hard cases, each decided with a cited document id (`shard-index` within the cluster). Per cluster there are two:
 
 - `team_SKILL.md`: written together by the cluster's 12 agents in the last hour, after about 70,000 judgments.
-- `best_individual_SKILL.md`: the single-agent Codex handbook with the best held-out result.
+- `best_individual_SKILL.md`: the single-agent Codex handbook with the largest held-out lead over the FineWeb-Edu
+  classifier. That lead mostly reflects a stricter keep fraction (within a cluster, lead and keep fraction correlate
+  at -0.5 to -0.95, and the team handbook sits on the same trend), so at equal keep fraction it is not better than the
+  team handbook. The pick was made on the same 400 documents it is reported on; choosing on one half and scoring on
+  the other lowers its lead by only 0.01-0.03.
 
 ## How to apply
 
