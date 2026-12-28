@@ -1,0 +1,400 @@
+{"id": "c11-060-0016436", "keep": true, "reason": "Version targeting lets developers test shader portability without reinstalling drivers"}
+{"id": "c11-060-0010027", "keep": true, "reason": "Separates module symbols from function temporaries and motivates splitting types from values"}
+{"id": "c11-060-0007802", "keep": false, "reason": "Missing programs leave scattered answers unverifiable despite halting exercise"}
+{"id": "c11-060-0014758", "keep": true, "reason": "Four pointer and flag combinations expose redundant absence indicators"}
+{"id": "c11-060-0004379", "keep": true, "reason": "Breaking handle cycles releases reference-counted objects"}
+{"id": "c11-060-0016234", "keep": false, "reason": "Repeatedly loses both block comment delimiters"}
+{"id": "c11-060-0003887", "keep": true, "reason": "Explains why unresolved references must precede archive scanning"}
+{"id": "c11-060-0008912", "keep": false, "reason": "Confuses C headers with C++ and mangles linking stages"}
+{"id": "c11-060-0019209", "keep": true, "reason": "Losing the master index hides otherwise intact game saves"}
+{"id": "c11-060-0004081", "keep": true, "reason": "Implicit temporary construction can conceal expensive work"}
+{"id": "c11-060-0011857", "keep": false, "reason": "Quiz asserts untested map slowdown cause amid sweeping performance claims"}
+{"id": "c11-060-0014405", "keep": false, "reason": "Quiz promotes guessed string speedups without evidence"}
+{"id": "c11-060-0000934", "keep": true, "reason": "Vec move and exclusive borrowing survive misleading stack explanation"}
+{"id": "c11-060-0018459", "keep": false, "reason": "Conflates type traits with RTTI and omits logger example"}
+{"id": "c11-060-0007751", "keep": false, "reason": "Ambiguous array constness claim cuts off before clarification"}
+{"id": "c11-060-0000636", "keep": true, "reason": "Reference preserves motor group identity for address comparison"}
+{"id": "c11-060-0004721", "keep": true, "reason": "Explains truncation before rewriting and reopening for reading"}
+{"id": "c11-060-0012729", "keep": true, "reason": "Traces vector length options to architecture minimum"}
+{"id": "c11-060-0001656", "keep": true, "reason": "Maps static and dynamic runtime flags to Visual Studio settings"}
+{"id": "c11-060-0017759", "keep": false, "reason": "Missing crash context and invented reproduction step"}
+{"id": "c11-060-0003662", "keep": true, "reason": "Concrete addresses demonstrate aliasing after double free"}
+{"id": "c11-060-0007253", "keep": true, "reason": "Explains adjacent memory corruption from oversized writes"}
+{"id": "c11-060-0001148", "keep": true, "reason": "Examples connect character substitutions to C++17 removal"}
+{"id": "c11-060-0015025", "keep": true, "reason": "Traces frame setup and restoration despite overstated debugger requirements"}
+{"id": "c11-060-0012886", "keep": true, "reason": "Precise byte limits and null exceptions resolve quiz error"}
+{"id": "c11-060-0013710", "keep": true, "reason": "Annotated registers distinguish instance and vtable pointers"}
+{"id": "c11-060-0003409", "keep": false, "reason": "Mistakes ordinary pointer behavior for null semantics"}
+{"id": "c11-060-0004708", "keep": true, "reason": "Dozen-element bounds and first string character are checkable"}
+{"id": "c11-060-0012271", "keep": false, "reason": "Missing initializer and unqualified quiz obscure storage duration differences"}
+{"id": "c11-060-0006023", "keep": true, "reason": "Concrete versus interface assertion rules survive unrelated previews"}
+{"id": "c11-060-0012331", "keep": true, "reason": "Filter null before delegating to stricter HeapFree contract"}
+{"id": "c11-060-0001674", "keep": true, "reason": "Matches declarations to character, integer and fractional values"}
+{"id": "c11-060-0014207", "keep": true, "reason": "Correct block sums and integer control isolate float cluster failure"}
+{"id": "c11-060-0017726", "keep": true, "reason": "Hardware example separates volatile access from atomicity despite quiz"}
+{"id": "c11-060-0010484", "keep": true, "reason": "Identifies GCC dialect selection and where to check options"}
+{"id": "c11-060-0015224", "keep": false, "reason": "Mislabels stacks and queues as C built-ins"}
+{"id": "c11-060-0005797", "keep": true, "reason": "Isolation plus read-only access permits temporary immutability"}
+{"id": "c11-060-0015687", "keep": true, "reason": "Worked counts show how formatted width affects percent-n"}
+{"id": "c11-060-0017899", "keep": false, "reason": "Quiz incorrectly says map insertion replaces existing values"}
+{"id": "c11-060-0017990", "keep": true, "reason": "Explains matching small-data thresholds across modules"}
+{"id": "c11-060-0007119", "keep": true, "reason": "Distinguishes local persistence from file visibility"}
+{"id": "c11-060-0008312", "keep": true, "reason": "Growing list illustrates quadratic cost of scanning every allocation"}
+{"id": "c11-060-0009345", "keep": true, "reason": "Header typedef and unresolved XML identifier specify a test"}
+{"id": "c11-060-0001086", "keep": false, "reason": "Invents free return value and container deletion behavior"}
+{"id": "c11-060-0012714", "keep": true, "reason": "Project steps and DLL replacement tradeoff survive stdio error"}
+{"id": "c11-060-0014032", "keep": true, "reason": "Distinguishes absence from typed errors and explains propagation"}
+{"id": "c11-060-0010567", "keep": false, "reason": "Conflates pointer and array addresses and overgeneralizes literal lifetime"}
+{"id": "c11-060-0013476", "keep": true, "reason": "Tracks string pointers and terminator bytes at concrete addresses"}
+{"id": "c11-060-0013144", "keep": true, "reason": "Documents ownership transfers and locks despite missing bodies"}
+{"id": "c11-060-0011080", "keep": true, "reason": "Explains when nullable or reseatable pointers suit interfaces"}
+{"id": "c11-060-0018975", "keep": true, "reason": "Editor occurrence highlighting exposes identifier mismatches"}
+{"id": "c11-060-0014849", "keep": true, "reason": "Row-major initializer order survives invalid quiz include"}
+{"id": "c11-060-0019061", "keep": true, "reason": "Shows descending map comparator and range construction"}
+{"id": "c11-060-0008725", "keep": true, "reason": "Maintainer ties HDF5 conventions to 1996 language availability"}
+{"id": "c11-060-0011786", "keep": true, "reason": "Names cross-architecture call interface and target library"}
+{"id": "c11-060-0009267", "keep": true, "reason": "Shows why shifting must precede destruction"}
+{"id": "c11-060-0009997", "keep": true, "reason": "Specific header substitution resolved linking separately from events"}
+{"id": "c11-060-0005077", "keep": true, "reason": "Scope exit and noncopyability explain ownership"}
+{"id": "c11-060-0014199", "keep": true, "reason": "Maps error to viewport lifetime with compiler controls"}
+{"id": "c11-060-0009766", "keep": true, "reason": "Separates include paths from library selection flags"}
+{"id": "c11-060-0004283", "keep": true, "reason": "Contrasts GNU C and C++ empty structure sizes"}
+{"id": "c11-060-0006789", "keep": false, "reason": "Unsupported odd vector size claim overlooks GCC restrictions"}
+{"id": "c11-060-0005362", "keep": false, "reason": "Echo example competes with false main and identifier rules"}
+{"id": "c11-060-0000786", "keep": true, "reason": "Reassignment explains why only sum supports forward reference"}
+{"id": "c11-060-0000801", "keep": true, "reason": "Omitted varchar declaration length defaults to one"}
+{"id": "c11-060-0001044", "keep": false, "reason": "Repetitive definitions impose obsolete declaration restriction"}
+{"id": "c11-060-0003158", "keep": true, "reason": "Attendance ordering and collision extremes motivate container choice"}
+{"id": "c11-060-0007064", "keep": true, "reason": "Overridable symbol misidentifies runtime image during interceptor check"}
+{"id": "c11-060-0000079", "keep": false, "reason": "Misrepresents assignment, automatic destruction and default copying"}
+{"id": "c11-060-0005877", "keep": true, "reason": "Find then conditionally erase gives usable iterator workflow"}
+{"id": "c11-060-0013243", "keep": true, "reason": "Parenthesized conversion demonstrates precedence despite associativity omission"}
+{"id": "c11-060-0000163", "keep": false, "reason": "Reverses global qualification fix and quiz rejects valid remedy"}
+{"id": "c11-060-0002755", "keep": false, "reason": "Missing error and files prevent testing header advice"}
+{"id": "c11-060-0001262", "keep": true, "reason": "No deletions allow sequential pool allocation for chained entries"}
+{"id": "c11-060-0015962", "keep": false, "reason": "Literal spaces invalidate lengths and quiz reverses functions"}
+{"id": "c11-060-0008660", "keep": false, "reason": "Clipped previews and incorrect memset signature dilute malloc definition"}
+{"id": "c11-060-0013749", "keep": true, "reason": "Shared storage and equivalent pointer access survive padding omission"}
+{"id": "c11-060-0004395", "keep": false, "reason": "Template constraint remains unresolved and purity quiz overstates guarantees"}
+{"id": "c11-060-0012251", "keep": true, "reason": "Backward edge explains unknown stack depth at DUP"}
+{"id": "c11-060-0007953", "keep": true, "reason": "Specifies clipboard cleanup even on failure"}
+{"id": "c11-060-0011275", "keep": true, "reason": "Defines size modes and asymmetric field requirements"}
+{"id": "c11-060-0018787", "keep": true, "reason": "Positive and negative examples clarify integer argument truncation"}
+{"id": "c11-060-0004381", "keep": true, "reason": "Unsigned countdown and watchpoint distinctions survive mistaken heap analogy"}
+{"id": "c11-060-0009236", "keep": true, "reason": "Distinguishes simulation use from unpredictability requirements"}
+{"id": "c11-060-0003807", "keep": true, "reason": "Contrasts dependent dereferences with independent loads under consume"}
+{"id": "c11-060-0006832", "keep": true, "reason": "Before and after declarations fix literal mutability warning"}
+{"id": "c11-060-0012236", "keep": true, "reason": "Maps ctypes argument and result attributes to conversion risks"}
+{"id": "c11-060-0002050", "keep": true, "reason": "Chain length explains single-link removal tradeoff"}
+{"id": "c11-060-0012211", "keep": true, "reason": "DEBUG flag controls inclusion of test output"}
+{"id": "c11-060-0019602", "keep": false, "reason": "Banking and gaming fragments swamp deque observation"}
+{"id": "c11-060-0001665", "keep": true, "reason": "Separate struct header breaks circular include dependency"}
+{"id": "c11-060-0016209", "keep": false, "reason": "Quiz reinforces unnecessary reset requirement before assignment"}
+{"id": "c11-060-0006430", "keep": true, "reason": "Distinguishes D literal termination guarantees from expression results"}
+{"id": "c11-060-0006501", "keep": false, "reason": "Missing warning and triggering typedef prevent assessing regression"}
+{"id": "c11-060-0010937", "keep": true, "reason": "Explains Python subclass loss versus cross-runtime reference cycles"}
+{"id": "c11-060-0009281", "keep": false, "reason": "Presents C variable-length syntax and pointer decay as C++ references"}
+{"id": "c11-060-0018174", "keep": true, "reason": "Debates metadata reuse against index wrapper allocation cost"}
+{"id": "c11-060-0006526", "keep": true, "reason": "Explains unlinking one name and checking remove status"}
+{"id": "c11-060-0005118", "keep": false, "reason": "Garbled discussion conflates runtime with compilation cost"}
+{"id": "c11-060-0000568", "keep": true, "reason": "Maps trap array positions to processor registers"}
+{"id": "c11-060-0010652", "keep": false, "reason": "Quiz changes memory return flag from g to q"}
+{"id": "c11-060-0000806", "keep": true, "reason": "Eight and two item batches isolate extra zero per call"}
+{"id": "c11-060-0003772", "keep": true, "reason": "Contrasts seeking beyond memory and file ends with workaround"}
+{"id": "c11-060-0007371", "keep": true, "reason": "Reciprocal exercise provides precision and expected outputs"}
+{"id": "c11-060-0001575", "keep": true, "reason": "Separates C and C++ warnings across framework builds"}
+{"id": "c11-060-0004172", "keep": true, "reason": "UTF-8 invariant and slice capacity distinction survive transcription"}
+{"id": "c11-060-0017742", "keep": true, "reason": "Traces function table casts and incompatible aliasing despite quiz typo"}
+{"id": "c11-060-0010697", "keep": false, "reason": "Integer division loses inches and quiz invents carry"}
+{"id": "c11-060-0006955", "keep": true, "reason": "Traces shadowed local and updated global through calls"}
+{"id": "c11-060-0003674", "keep": false, "reason": "Garbled excerpts and quiz contradict visible file error handling"}
+{"id": "c11-060-0017109", "keep": true, "reason": "CPU accessibility determines staging and direct buffer access"}
+{"id": "c11-060-0003997", "keep": false, "reason": "One aliasing fact buried in unrelated mistranslation"}
+{"id": "c11-060-0005013", "keep": true, "reason": "Matching FARPROC signature isolates redundant Swift cast warnings"}
+{"id": "c11-060-0013608", "keep": false, "reason": "Missing compiler inputs and assembly prevent checking newline effect"}
+{"id": "c11-060-0014746", "keep": true, "reason": "Different diagnostic paths explain missing template stack"}
+{"id": "c11-060-0014881", "keep": false, "reason": "Dismissive replies equate function addresses with sequential IDs"}
+{"id": "c11-060-0006139", "keep": true, "reason": "PointStamped requires type-specific converters for transform"}
+{"id": "c11-060-0006268", "keep": true, "reason": "C99 header inclusion and Solaris history guide fallback"}
+{"id": "c11-060-0010569", "keep": true, "reason": "Subscript equivalence demonstrated despite void pointer overreach"}
+{"id": "c11-060-0017572", "keep": true, "reason": "Pointee size corrects pointer array underallocation"}
+{"id": "c11-060-0007690", "keep": true, "reason": "Exception exhaustion motivates independent fallback storage"}
+{"id": "c11-060-0019453", "keep": true, "reason": "Maps application lifecycle to Init, Run and Exit"}
+{"id": "c11-060-0009861", "keep": true, "reason": "Specifies cross-process visibility and persistence without handles"}
+{"id": "c11-060-0006922", "keep": false, "reason": "Conflicting reference recommendations lack supporting signatures"}
+{"id": "c11-060-0017774", "keep": true, "reason": "Typed callback conflicts with assumed-type wrapper interface"}
+{"id": "c11-060-0014453", "keep": true, "reason": "Deferred inspection explains tracepoints despite quiz describing breakpoints"}
+{"id": "c11-060-0004832", "keep": true, "reason": "Distinguishes pointer-free allocations from conservatively scanned stack"}
+{"id": "c11-060-0000814", "keep": true, "reason": "Shared rebuild patterns motivate grouping related declarations"}
+{"id": "c11-060-0006202", "keep": false, "reason": "Invents math replacements including maximum float for square root"}
+{"id": "c11-060-0011207", "keep": true, "reason": "Python-style string operations work without interpreter"}
+{"id": "c11-060-0001457", "keep": true, "reason": "Two numeric examples specify fixed decimal output"}
+{"id": "c11-060-0000219", "keep": false, "reason": "False denial of dynamic allocation undermines comparison"}
+{"id": "c11-060-0009464", "keep": true, "reason": "Explains build-time stencils and runtime operand identification"}
+{"id": "c11-060-0010092", "keep": true, "reason": "Separates premature callback invocation from missing receiver"}
+{"id": "c11-060-0014687", "keep": true, "reason": "Compares compiled offsets to passing conditional targets on stack"}
+{"id": "c11-060-0008873", "keep": true, "reason": "Joint complexity motivates changing value parameters to references"}
+{"id": "c11-060-0000865", "keep": true, "reason": "Contrasts host and network conversions for port numbers"}
+{"id": "c11-060-0016462", "keep": true, "reason": "Traces literal conversion and temporary destruction at statement end"}
+{"id": "c11-060-0008335", "keep": true, "reason": "Per-target stubs settle size question despite missing hex digit"}
+{"id": "c11-060-0010057", "keep": true, "reason": "Explains reverse destruction during exception unwinding"}
+{"id": "c11-060-0018590", "keep": false, "reason": "Repeated article teasers swamp brief abstraction definition"}
+{"id": "c11-060-0008980", "keep": true, "reason": "Explains why overlapping copies require memmove"}
+{"id": "c11-060-0002302", "keep": true, "reason": "Dereference assignment shows caller-visible increment"}
+{"id": "c11-060-0019039", "keep": false, "reason": "Repeatedly permits unrelated pointer types in homogeneous arrays"}
+{"id": "c11-060-0001600", "keep": false, "reason": "Quiz promotes superseded preprocessor speculation without code"}
+{"id": "c11-060-0004853", "keep": true, "reason": "Implicit receiver selects instance data for shared methods"}
+{"id": "c11-060-0001933", "keep": true, "reason": "Internalization explains differences between prelink and postlink visibility"}
+{"id": "c11-060-0016859", "keep": false, "reason": "Quiz reinforces impossible leaks and zero overhead claims"}
+{"id": "c11-060-0015560", "keep": true, "reason": "Microcontroller RAM limits motivate component-specific sanitizer use"}
+{"id": "c11-060-0003015", "keep": true, "reason": "Event timeline shows strong reference acquired after destruction begins"}
+{"id": "c11-060-0008369", "keep": true, "reason": "Explains stream versus low-level open and append flags"}
+{"id": "c11-060-0018014", "keep": true, "reason": "Typed declaration and contextual conversion distinguish constant forms"}
+{"id": "c11-060-0004241", "keep": false, "reason": "Quiz claims support without confirming requested constructor ordering"}
+{"id": "c11-060-0008981", "keep": true, "reason": "Overlapping copy example illustrates why memmove matters"}
+{"id": "c11-060-0019673", "keep": true, "reason": "Zero-fill example connects missing array size to overwrites"}
+{"id": "c11-060-0001527", "keep": true, "reason": "Contrasts explicit deletion with automatic scope cleanup"}
+{"id": "c11-060-0016694", "keep": false, "reason": "Missing offset values and layout leave zero workaround unexplained"}
+{"id": "c11-060-0008655", "keep": true, "reason": "Nonnull annotation can eliminate required null handling"}
+{"id": "c11-060-0011285", "keep": true, "reason": "Two source files illustrate static linkage despite malformed snippets"}
+{"id": "c11-060-0015258", "keep": true, "reason": "Separates dictionary creation from behavior assigned by DOES>"}
+{"id": "c11-060-0018042", "keep": true, "reason": "Small ring counts expose zero allocation from rounding down"}
+{"id": "c11-060-0016926", "keep": true, "reason": "Separates invalid inline declaration from mutable reference binding"}
+{"id": "c11-060-0007917", "keep": true, "reason": "Shared location destruction explains alias effects and coordinate copying"}
+{"id": "c11-060-0000700", "keep": false, "reason": "String tests and division rewrites change semantics"}
+{"id": "c11-060-0003545", "keep": true, "reason": "Prose reconstructs recursive tail length and null specialization"}
+{"id": "c11-060-0004982", "keep": true, "reason": "Details buddy splitting, metadata offset and request cutoff"}
+{"id": "c11-060-0019463", "keep": true, "reason": "Build substitution versus undefined macro resolves quiz confusion"}
+{"id": "c11-060-0019923", "keep": true, "reason": "Separate packs constrain keys and values independently"}
+{"id": "c11-060-0002540", "keep": false, "reason": "Clipped FAQ omits fixed formatting needed for decimal places"}
+{"id": "c11-060-0017176", "keep": false, "reason": "Misattributes Java socket constructor to C++"}
+{"id": "c11-060-0019796", "keep": true, "reason": "Hidden panel updates explain resident pages and suggest tracing"}
+{"id": "c11-060-0005677", "keep": true, "reason": "Const indexing and shared ownership survive bogus rename fix"}
+{"id": "c11-060-0007098", "keep": true, "reason": "Proposed pragma hides target-dependent vector width mapping"}
+{"id": "c11-060-0006433", "keep": true, "reason": "Declaration order predicts which destructor runs first"}
+{"id": "c11-060-0008816", "keep": false, "reason": "Miscounts Rust bool as four bytes to dismiss padding"}
+{"id": "c11-060-0002150", "keep": true, "reason": "Distinguishes expanded executable size from active working set"}
+{"id": "c11-060-0011266", "keep": true, "reason": "Specific VS toolchain treats incremental optimization switch as filename"}
+{"id": "c11-060-0005821", "keep": true, "reason": "Representation changes could force forbidden by-reference copies"}
+{"id": "c11-060-0012263", "keep": true, "reason": "Five six-bit slots leave two bits for restricted opcode"}
+{"id": "c11-060-0010984", "keep": false, "reason": "Quiz demands default constructor despite explicit base initialization"}
+{"id": "c11-060-0015989", "keep": true, "reason": "Connects function address to typed prototype and unknown argument"}
+{"id": "c11-060-0018791", "keep": true, "reason": "Replacing allocated default loses its freeing handle"}
+{"id": "c11-060-0014425", "keep": false, "reason": "Vague mangling proposal lacks actual encoding or failure"}
+{"id": "c11-060-0006001", "keep": true, "reason": "Header guards and documentation complicate macro API classification"}
+{"id": "c11-060-0015785", "keep": true, "reason": "Header extern declarations expose globals across translation units"}
+{"id": "c11-060-0008996", "keep": true, "reason": "Surrogate pairs distinguish UTF-16 units from code points"}
+{"id": "c11-060-0010533", "keep": true, "reason": "Untyped macros obstruct automatic Felix binding generation"}
+{"id": "c11-060-0012180", "keep": true, "reason": "Limiting formatter scope avoids noisy review diffs"}
+{"id": "c11-060-0009470", "keep": true, "reason": "Four calls isolate missing implicit Variant conversion"}
+{"id": "c11-060-0010944", "keep": true, "reason": "Dependent name example explains typename despite unrelated medical fragments"}
+{"id": "c11-060-0012764", "keep": false, "reason": "Confuses duplicate members within and across structures"}
+{"id": "c11-060-0005211", "keep": true, "reason": "Counts terminating byte and gives truncation test"}
+{"id": "c11-060-0005498", "keep": true, "reason": "Working include version restores missing CallTip names"}
+{"id": "c11-060-0004667", "keep": true, "reason": "Two output slots demonstrate positional assignment and ignored result"}
+{"id": "c11-060-0000356", "keep": true, "reason": "Seeded command isolates illegal extension between equal-width formats"}
+{"id": "c11-060-0002328", "keep": true, "reason": "Target-specific sizes constrain portability of stored LLVM modules"}
+{"id": "c11-060-0012383", "keep": true, "reason": "Contrasts copying node addresses with rebuilding the chain"}
+{"id": "c11-060-0015898", "keep": true, "reason": "Low counter bits wrap within selected RAM stack"}
+{"id": "c11-060-0014432", "keep": true, "reason": "File opening example distinguishes unreachable and conditional paths"}
+{"id": "c11-060-0018454", "keep": false, "reason": "Biography names committees without explaining technical work"}
+{"id": "c11-060-0003356", "keep": true, "reason": "Gives numeric header and accumulator range with seed"}
+{"id": "c11-060-0014801", "keep": true, "reason": "Identical declaration changes second variable type across languages"}
+{"id": "c11-060-0008393", "keep": true, "reason": "Tokenization exercise specifies delimiters, functions and sample input"}
+{"id": "c11-060-0004975", "keep": true, "reason": "Distinguishes null checks from bounds evidence across analyzers"}
+{"id": "c11-060-0004325", "keep": true, "reason": "Traces scaled index into distinct indirect reads and writes"}
+{"id": "c11-060-0019628", "keep": false, "reason": "Promises seamless migration without showing interoperability"}
+{"id": "c11-060-0014890", "keep": true, "reason": "Single shared DLL simplifies updates but introduces runtime dependencies"}
+{"id": "c11-060-0013334", "keep": true, "reason": "Identifies mismatched callback parameter behind CFI violation"}
+{"id": "c11-060-0000155", "keep": true, "reason": "Eight versus sixteen characters demonstrate bounded appending"}
+{"id": "c11-060-0014985", "keep": true, "reason": "Pairs stream operators with directions and describes block visibility"}
+{"id": "c11-060-0010929", "keep": true, "reason": "Shift and add computes word address despite quiz safety overclaim"}
+{"id": "c11-060-0010539", "keep": true, "reason": "Specifies limb width alternatives and allocator access constraints"}
+{"id": "c11-060-0008678", "keep": true, "reason": "Two-character collisions and DATA loading explain BASIC frustrations"}
+{"id": "c11-060-0017497", "keep": true, "reason": "Target-specific initialization tables and priority survive flawed quiz"}
+{"id": "c11-060-0019871", "keep": true, "reason": "Minimal Windows include and changed typedef isolate parsing symptom"}
+{"id": "c11-060-0002368", "keep": true, "reason": "Contrasts runtime and link-time field offset calculations"}
+{"id": "c11-060-0018707", "keep": true, "reason": "Contiguity explains pointer traversal limits despite final quiz"}
+{"id": "c11-060-0013082", "keep": true, "reason": "Container cleanup differs from invoking each owned pointer\u2019s deleter"}
+{"id": "c11-060-0017988", "keep": false, "reason": "Missing jump example and pass details obscure extraction task"}
+{"id": "c11-060-0002318", "keep": true, "reason": "Static linking reduces measured syscalls despite quiz confusing units"}
+{"id": "c11-060-0014931", "keep": true, "reason": "Member addresses expose three padding bytes despite alignment overgeneralization"}
+{"id": "c11-060-0011414", "keep": false, "reason": "Byte labels disagree with garbled game descriptions"}
+{"id": "c11-060-0007200", "keep": true, "reason": "Brace initialization exposes narrowing despite promotional tail"}
+{"id": "c11-060-0004640", "keep": true, "reason": "Distinguishes GCC inlining thresholds and interprets growth percentage"}
+{"id": "c11-060-0013659", "keep": true, "reason": "Separates observed virtual table layout from language requirements"}
+{"id": "c11-060-0014500", "keep": true, "reason": "Struct size and mutation needs guide pointer choice"}
+{"id": "c11-060-0014196", "keep": false, "reason": "Wrong failure status and unrelated setenv transition compromise reference"}
+{"id": "c11-060-0011065", "keep": true, "reason": "Instruction movement motivates preserving debug assignments outside scope"}
+{"id": "c11-060-0013364", "keep": true, "reason": "Weighs Swift portability against platform math dependencies"}
+{"id": "c11-060-0005722", "keep": true, "reason": "Four words explain hexadecimal address stride in GDB"}
+{"id": "c11-060-0004383", "keep": true, "reason": "Const argument illustrates template inference limitation and wrapper workaround"}
+{"id": "c11-060-0014955", "keep": true, "reason": "Correction locates note allocation at first insertion"}
+{"id": "c11-060-0016979", "keep": false, "reason": "Talk agenda promises deduction examples without demonstrating them"}
+{"id": "c11-060-0018649", "keep": true, "reason": "Repeated reachability declarations require matching removals despite misleading quiz"}
+{"id": "c11-060-0001296", "keep": false, "reason": "Missing Byte_T declaration prevents checking size expectation"}
+{"id": "c11-060-0010588", "keep": true, "reason": "Pandigital product search illustrates need for prior overflow checks"}
+{"id": "c11-060-0006216", "keep": true, "reason": "Stack budget and hidden warning explain debugging constraints"}
+{"id": "c11-060-0013648", "keep": true, "reason": "Local buffering reduces allocations for common short lines"}
+{"id": "c11-060-0006569", "keep": true, "reason": "Contrasts main return with terminating only initial thread"}
+{"id": "c11-060-0004713", "keep": true, "reason": "Local increments leave caller values five and seven"}
+{"id": "c11-060-0007443", "keep": false, "reason": "Contradicts itself about duplicate keys and count range"}
+{"id": "c11-060-0012659", "keep": true, "reason": "Separates conditional stack initialization from mandatory stream reset"}
+{"id": "c11-060-0009844", "keep": false, "reason": "Missing compilation error leaves suggested flag change speculative"}
+{"id": "c11-060-0005850", "keep": true, "reason": "Negative constant tests boundary of implicit ulong conversion"}
+{"id": "c11-060-0011798", "keep": true, "reason": "Existing destination illustrates temporary allocation concern despite moves"}
+{"id": "c11-060-0003334", "keep": true, "reason": "Invalid pointer example shows debugging output can introduce crashes"}
+{"id": "c11-060-0002720", "keep": true, "reason": "Private ownership limits paths requiring lifetime review"}
+{"id": "c11-060-0016537", "keep": true, "reason": "Setter distinguishes shadowed member from parameter using this"}
+{"id": "c11-060-0000347", "keep": true, "reason": "Build iteration and hot reload motivate distinct linkage strategies"}
+{"id": "c11-060-0011228", "keep": true, "reason": "Rare error paths undermine stack sizing from ordinary tests"}
+{"id": "c11-060-0010343", "keep": true, "reason": "Specifies distinct destination capacity including null terminator"}
+{"id": "c11-060-0006575", "keep": false, "reason": "Detached outputs and categorical complexity rule weaken inline advice"}
+{"id": "c11-060-0007301", "keep": true, "reason": "Distinguishes unresolved symbols from duplicate definitions"}
+{"id": "c11-060-0011824", "keep": true, "reason": "Separate interactive compilations explain differing constant identities"}
+{"id": "c11-060-0012796", "keep": false, "reason": "Missing code obscures shared conversion versus mutable reborrow"}
+{"id": "c11-060-0000503", "keep": true, "reason": "Split declarations explain struct tag and typedef collisions"}
+{"id": "c11-060-0016576", "keep": false, "reason": "Speculative tracing plan lacks observed failure or tested approach"}
+{"id": "c11-060-0002566", "keep": true, "reason": "Defines lock-free macro values and exception sharing caveat"}
+{"id": "c11-060-0007926", "keep": true, "reason": "Zero and false distinguish isset from empty despite offset error"}
+{"id": "c11-060-0003044", "keep": true, "reason": "Terminal echo plus putchar accounts for duplicated characters"}
+{"id": "c11-060-0003476", "keep": true, "reason": "Shader NaN flushing motivates precise flag propagation question despite quiz certainty"}
+{"id": "c11-060-0010475", "keep": false, "reason": "Misstates function pointer portability and excludes side effects from returning methods"}
+{"id": "c11-060-0001526", "keep": true, "reason": "Concrete expression exposes ambiguity of implicit multiplication"}
+{"id": "c11-060-0002696", "keep": false, "reason": "Confuses binding reassignment with shared mutation and allocation"}
+{"id": "c11-060-0015535", "keep": false, "reason": "Misclassifies mutable and treats auto as universal default"}
+{"id": "c11-060-0004110", "keep": true, "reason": "Pinpoints conversion callback branch responsible for freeing private data"}
+{"id": "c11-060-0015848", "keep": false, "reason": "Quiz assigns numeric possibilities to string constant"}
+{"id": "c11-060-0015749", "keep": false, "reason": "ESP topic collision and unreliable register and allocation claims"}
+{"id": "c11-060-0010149", "keep": true, "reason": "Transformation shows scope cleanup executing finally block"}
+{"id": "c11-060-0011533", "keep": true, "reason": "Two flag inputs reveal consistent offset of sixty-four"}
+{"id": "c11-060-0015607", "keep": true, "reason": "Person output illustrates field inspection with dump"}
+{"id": "c11-060-0013985", "keep": true, "reason": "Preprocessor expansion demonstrates duplicate definition through nested include"}
+{"id": "c11-060-0018359", "keep": false, "reason": "Conflates scope with linkage and contradicts extern example"}
+{"id": "c11-060-0004761", "keep": true, "reason": "Power and division exercises specify signatures and output semantics"}
+{"id": "c11-060-0017900", "keep": false, "reason": "Absent CUDA diagnostic and version leave header guess untested"}
+{"id": "c11-060-0002587", "keep": true, "reason": "Complex and Student illustrate when explicit prevents unwanted conversion"}
+{"id": "c11-060-0016679", "keep": true, "reason": "Void, wild and double pointer distinctions survive const placement error"}
+{"id": "c11-060-0017505", "keep": true, "reason": "Floating spacing and integer range constrain constant folding"}
+{"id": "c11-060-0015412", "keep": true, "reason": "Explains spurious return inference from intermediate register use"}
+{"id": "c11-060-0018974", "keep": false, "reason": "Speculative vectorization paraphrase lacks loop or dependency details"}
+{"id": "c11-060-0019578", "keep": false, "reason": "Contradictory header claims and argument swamp brief correction"}
+{"id": "c11-060-0019169", "keep": true, "reason": "Gives destructor naming, cleanup triggers and resource examples"}
+{"id": "c11-060-0011929", "keep": true, "reason": "Base pointer modifies the actual derived instance"}
+{"id": "c11-060-0002593", "keep": true, "reason": "Documents zero sentinel and eight-bit restrictions for membership optimization"}
+{"id": "c11-060-0012665", "keep": true, "reason": "Version comparison distinguishes accepted flag from effective alignment despite quiz"}
+{"id": "c11-060-0010188", "keep": true, "reason": "Contrasts generated Swap implementation with separately defined specialization"}
+{"id": "c11-060-0002161", "keep": false, "reason": "Incorrectly permits virtual constructors"}
+{"id": "c11-060-0012389", "keep": true, "reason": "Serial build isolates missing integer type before cascading errors"}
+{"id": "c11-060-0017043", "keep": false, "reason": "No comparable workload or specific new primitives support speed claims"}
+{"id": "c11-060-0000528", "keep": true, "reason": "Identifies missing C linkage for specific ESP-IDF function"}
+{"id": "c11-060-0010755", "keep": true, "reason": "Unsigned conversion keeps character values distinct from EOF"}
+{"id": "c11-060-0012036", "keep": true, "reason": "Fancy pointer constructors explain why literal zero can fail"}
+{"id": "c11-060-0007198", "keep": false, "reason": "Missing naming convention and invented final mutex proposal"}
+{"id": "c11-060-0009976", "keep": true, "reason": "Explains duplicated report caching and memory tradeoff"}
+{"id": "c11-060-0019514", "keep": true, "reason": "Describes field-count search bound and overlapping member caveat"}
+{"id": "c11-060-0006223", "keep": true, "reason": "Explains placement delete collision and aligned wrapper remedy"}
+{"id": "c11-060-0000303", "keep": true, "reason": "Explicit wstring construction supplies missing deduction information"}
+{"id": "c11-060-0018205", "keep": true, "reason": "Specifies cross-scope sequence type equivalence conditions"}
+{"id": "c11-060-0011257", "keep": false, "reason": "Clipped unrelated previews overwhelm isolated pointer warning"}
+{"id": "c11-060-0013225", "keep": true, "reason": "Named breakpoint sequence and verified LLDB setting isolate fix"}
+{"id": "c11-060-0019381", "keep": true, "reason": "Contrasts stack exhaustion with heap fragmentation and explains paging"}
+{"id": "c11-060-0013373", "keep": false, "reason": "Quiz reverses bool history and locale conversion claim misleads"}
+{"id": "c11-060-0010084", "keep": false, "reason": "Quiz conflates static storage duration with global static keyword"}
+{"id": "c11-060-0016527", "keep": true, "reason": "Shows bounded line input followed by separate parsing"}
+{"id": "c11-060-0014932", "keep": false, "reason": "Universal size rule confuses alignment and ignores internal padding in total"}
+{"id": "c11-060-0009849", "keep": true, "reason": "Identifier examples demonstrate case and punctuation rules despite repetition"}
+{"id": "c11-060-0011063", "keep": true, "reason": "Separates heap storage of references from stack referents"}
+{"id": "c11-060-0006298", "keep": true, "reason": "String indicator and visible front panel implement simple logging"}
+{"id": "c11-060-0019433", "keep": true, "reason": "Fixed array size folds to constant despite macro misnomer"}
+{"id": "c11-060-0001554", "keep": true, "reason": "Contrasts runtime IL compilation with platform-specific native builds"}
+{"id": "c11-060-0005161", "keep": true, "reason": "Typed declarations distinguish integer and character pointers"}
+{"id": "c11-060-0017433", "keep": true, "reason": "Observed return depth informs per-thread stack reservation"}
+{"id": "c11-060-0012163", "keep": true, "reason": "Narrow diagnostic cast hides high bytes used by malloc"}
+{"id": "c11-060-0008055", "keep": true, "reason": "Separates language mode issue from naming object int64_t"}
+{"id": "c11-060-0017696", "keep": false, "reason": "Overlapping error categories and generic debugging praise offer little guidance"}
+{"id": "c11-060-0003798", "keep": true, "reason": "Repeated short-lived arrays test leaks despite retained heap capacity"}
+{"id": "c11-060-0016764", "keep": true, "reason": "Quoted sequencing rules support assignment order despite broken overlap quiz"}
+{"id": "c11-060-0006332", "keep": true, "reason": "Banana example demonstrates zero-based character indexing"}
+{"id": "c11-060-0015940", "keep": false, "reason": "Invented keyword limit and speculative layout claims muddy enum discussion"}
+{"id": "c11-060-0005908", "keep": false, "reason": "Java advice for char pointer and missing pointer symbols confuse types"}
+{"id": "c11-060-0007689", "keep": true, "reason": "Paired error paths expose exception allocation failure risk"}
+{"id": "c11-060-0001184", "keep": true, "reason": "Four marital statuses illustrate grouping named alternatives"}
+{"id": "c11-060-0004154", "keep": false, "reason": "Misstates scanf return count, remaining input and output width"}
+{"id": "c11-060-0000679", "keep": true, "reason": "Boxed layout and indirect calls illustrate optimization barriers despite inlining overclaim"}
+{"id": "c11-060-0006315", "keep": true, "reason": "Minimal format mismatch includes actual character array output"}
+{"id": "c11-060-0014698", "keep": true, "reason": "Directional failure and Serde numbering motivate checking transferred bytes"}
+{"id": "c11-060-0015139", "keep": true, "reason": "Reply distinguishes nil messaging from uninitialized receiver"}
+{"id": "c11-060-0018208", "keep": true, "reason": "Shows nested constructors and reshaping rank-one arrays"}
+{"id": "c11-060-0006892", "keep": true, "reason": "Existing serial buffer motivates direct streaming over temporary formatting"}
+{"id": "c11-060-0008995", "keep": true, "reason": "Manipulation needs determine wrapper versus opaque IntPtr mapping"}
+{"id": "c11-060-0013538", "keep": true, "reason": "Explains conditional directives and fragility of transitive includes"}
+{"id": "c11-060-0014697", "keep": true, "reason": "Implausible enum tag motivates comparing serialized and received bytes"}
+{"id": "c11-060-0013355", "keep": true, "reason": "C-only constraint and inaccessible array creation challenge suggested answers"}
+{"id": "c11-060-0013293", "keep": false, "reason": "Invents regex matching to explain math library flag"}
+{"id": "c11-060-0004549", "keep": true, "reason": "Versioned examples connect enum operations to warning flags"}
+{"id": "c11-060-0005199", "keep": true, "reason": "Ten versus eleven pushes test capacity boundary"}
+{"id": "c11-060-0018678", "keep": true, "reason": "Register size explains redundant instruction suffix"}
+{"id": "c11-060-0013597", "keep": true, "reason": "Minimal array loop identifies compiler and deployment crash conditions"}
+{"id": "c11-060-0003157", "keep": true, "reason": "Contrasts debug gating with conditional default definition"}
+{"id": "c11-060-0006191", "keep": true, "reason": "Appending a line moves erroneous GOSUB diagnostic"}
+{"id": "c11-060-0000369", "keep": true, "reason": "Contrasts Objective-C import tracking with portable guards"}
+{"id": "c11-060-0007163", "keep": true, "reason": "Assembly and linking stages remain distinguishable despite void error"}
+{"id": "c11-060-0011599", "keep": true, "reason": "Iterator category determines stepping versus direct advance"}
+{"id": "c11-060-0010960", "keep": true, "reason": "Oil and fuel failures illustrate client choice of handler specificity"}
+{"id": "c11-060-0001181", "keep": true, "reason": "Links stream buffer state to overflow and flush behavior"}
+{"id": "c11-060-0014796", "keep": false, "reason": "Incorrect const array restriction and scope behavior compete with example"}
+{"id": "c11-060-0012685", "keep": false, "reason": "Missing template and false uniform behavior requirement weaken overview"}
+{"id": "c11-060-0002965", "keep": false, "reason": "Quiz excludes hard drives and overgeneralizes register width"}
+{"id": "c11-060-0017172", "keep": true, "reason": "Interprocedural elimination hides missing symbol from configure probe"}
+{"id": "c11-060-0000451", "keep": true, "reason": "Following FT_ULong alias exposes parser destination mismatch"}
+{"id": "c11-060-0010018", "keep": true, "reason": "Contrasts GNU and ISO inline semantics with compatibility switch"}
+{"id": "c11-060-0012651", "keep": true, "reason": "Graph serialization and indexing explain Go export tradeoffs"}
+{"id": "c11-060-0001226", "keep": false, "reason": "Assumes two-byte pointers and ignores structure padding"}
+{"id": "c11-060-0000498", "keep": false, "reason": "Assignment clears comparison result before branching"}
+{"id": "c11-060-0004857", "keep": true, "reason": "Bracket grammar explains grouping of nested member access"}
+{"id": "c11-060-0000816", "keep": true, "reason": "Observable writes before panic constrain bounds check motion"}
+{"id": "c11-060-0017651", "keep": false, "reason": "Quiz transfers Java hash bucket limits to ordered C++ map"}
+{"id": "c11-060-0016598", "keep": false, "reason": "Unrelated support excerpts and false heap requirement obscure allocation example"}
+{"id": "c11-060-0013240", "keep": false, "reason": "Invents lowercase null and unsupported performance advantage"}
+{"id": "c11-060-0006554", "keep": true, "reason": "Quiz restores concrete three-by-three Fortran matrix declaration"}
+{"id": "c11-060-0001336", "keep": false, "reason": "Unsubstantiated arithmetic speed advice conflates compiler and mathematical optimization"}
+{"id": "c11-060-0001230", "keep": true, "reason": "Eight-byte pointer write exceeds four-byte DWORD storage"}
+{"id": "c11-060-0006944", "keep": false, "reason": "Map iterator key and value fields reversed"}
+{"id": "c11-060-0013420", "keep": true, "reason": "Update to ten distinguishes shared box mutation from replacement"}
+{"id": "c11-060-0008547", "keep": false, "reason": "Misstates nonthrowing advice as universal hash requirement"}
+{"id": "c11-060-0002698", "keep": false, "reason": "Quiz wrongly requires reallocation to modify pointee"}
+{"id": "c11-060-0004309", "keep": true, "reason": "Sorted input exposes first-pivot quadratic behavior"}
+{"id": "c11-060-0009108", "keep": true, "reason": "Allocation origin determines correct cleanup of returned pointer"}
+{"id": "c11-060-0008825", "keep": true, "reason": "Mutable borrowing permits changes without ownership despite incomplete exercise"}
+{"id": "c11-060-0002816", "keep": true, "reason": "Unique returns logical end so erase must shrink vector"}
+{"id": "c11-060-0007195", "keep": true, "reason": "Mandatory initialization still permits dangling references after deletion"}
+{"id": "c11-060-0006253", "keep": true, "reason": "Explains historical constructor hook and corresponding runtime linkage"}
+{"id": "c11-060-0017297", "keep": true, "reason": "Contrasts runtime branching with conditional source inclusion"}
+{"id": "c11-060-0013153", "keep": true, "reason": "Header fields locate section table and twelve-byte text section"}
+{"id": "c11-060-0006595", "keep": true, "reason": "Explains relocation data and separable debugging formats"}
+{"id": "c11-060-0014728", "keep": true, "reason": "Largest contiguous block explains failure despite sufficient aggregate memory"}
+{"id": "c11-060-0016762", "keep": false, "reason": "Quiz mistakes module syntax conflict for proposed alternative"}
+{"id": "c11-060-0016688", "keep": true, "reason": "Protected-mode requirement explains switch to DJGPP"}
+{"id": "c11-060-0008232", "keep": true, "reason": "ARC pass responsibilities and loop hoisting survive incorrect weak-store description"}
+{"id": "c11-060-0007608", "keep": false, "reason": "Conflicting max advice and collapsed macro names undermine reference"}
+{"id": "c11-060-0000224", "keep": true, "reason": "Unrepresentable characters expose risk of archive conversion casts"}
+{"id": "c11-060-0008269", "keep": true, "reason": "Null-delimited getline grows string until delimiter or EOF"}
+{"id": "c11-060-0005276", "keep": false, "reason": "Missing code and multiple dubious macro options"}
+{"id": "c11-060-0010887", "keep": true, "reason": "Distinguishes set bits from packed multibit numeric fields"}
+{"id": "c11-060-0010845", "keep": true, "reason": "Layout changes can mask missing string termination across languages"}
+{"id": "c11-060-0018757", "keep": false, "reason": "Incorrectly directs new to UTF8 entry and miscounts string storage"}
+{"id": "c11-060-0013837", "keep": true, "reason": "Retesting both array orders separates allocation effects from layout hypothesis"}
+{"id": "c11-060-0019668", "keep": false, "reason": "Malformed pointer declaration and quiz obscure disputed platform claims"}
+{"id": "c11-060-0009471", "keep": false, "reason": "Cuts off before comparator and assumes mandated quicksort"}
+{"id": "c11-060-0015363", "keep": true, "reason": "Contrasts defaulted constructor with invalid ordinary method in C++11"}
+{"id": "c11-060-0000778", "keep": false, "reason": "Disconnected definitions mix C with class assignment"}
+{"id": "c11-060-0017717", "keep": true, "reason": "Added documentation explains when unused helper calls may disappear"}
+{"id": "c11-060-0002420", "keep": true, "reason": "Specific new publisher assertion distinguishes ROS releases"}
+{"id": "c11-060-0008242", "keep": true, "reason": "Small C integer width explains array size and pointer scaling"}
+{"id": "c11-060-0007807", "keep": false, "reason": "Insults and unrelated anecdotes overwhelm confused namespace advice"}
+{"id": "c11-060-0017438", "keep": true, "reason": "Connects null sentinels and error returns to dereference risk"}
+{"id": "c11-060-0000061", "keep": true, "reason": "Direct Derived1 call illustrates static dispatch despite clipped comparison"}
+{"id": "c11-060-0010232", "keep": true, "reason": "Lifetime clauses establish indeterminacy despite disputed trap interpretation"}
+{"id": "c11-060-0002728", "keep": true, "reason": "Message construction demonstrates reserve and consequences of underestimation"}
+{"id": "c11-060-0012472", "keep": true, "reason": "External library calls trade bytecode savings for invocation cost and shared permissions"}

@@ -1,0 +1,400 @@
+{"id": "c11-060-0016436", "score": 3, "reason": "Concrete GLSL portability proposals survive rough grammar and forum markup."}
+{"id": "c11-060-0010027", "score": 3, "reason": "Useful LLVM symbol scope explanation with historical design context and missing link."}
+{"id": "c11-060-0007802", "score": 1, "reason": "Disconnected exam fragments omit programs needed to interpret most answers."}
+{"id": "c11-060-0014758", "score": 3, "reason": "Useful Go absence tradeoffs despite collapsed examples and inconsistent flag names."}
+{"id": "c11-060-0004379", "score": 3, "reason": "Specific reference counting advice loses examples and ends mid-comparison."}
+{"id": "c11-060-0016234", "score": 2, "reason": "Repetitive benefits and incorrect block comment delimiters undermine basic instruction."}
+{"id": "c11-060-0003887", "score": 2, "reason": "Useful link order tip mixed with unsupported compiler rant."}
+{"id": "c11-060-0008912", "score": 1, "reason": "Confuses C headers with C++ and muddles compilation stages."}
+{"id": "c11-060-0019209", "score": 1, "reason": "Missing code and unresolved class error leave little beyond a complaint."}
+{"id": "c11-060-0004081", "score": 3, "reason": "Concrete discussion of implicit constructor costs alongside dubious exception advice."}
+{"id": "c11-060-0011857", "score": 2, "reason": "Some allocation insights amid repetition, sweeping performance claims and mistaken licensing assertions."}
+{"id": "c11-060-0014405", "score": 1, "reason": "Unanswered SIMD question with misleading performance generalization."}
+{"id": "c11-060-0000934", "score": 2, "reason": "Accessible borrowing intuition undermined by false stack requirement for Copy and missing example."}
+{"id": "c11-060-0018459", "score": 2, "reason": "Verbose reflection motivation conflates type traits with RTTI."}
+{"id": "c11-060-0007751", "score": 1, "reason": "Abrupt array fragment makes misleading GCC exclusivity claim."}
+{"id": "c11-060-0000636", "score": 3, "reason": "Specific motor group identity problem answered with practical reference comparison."}
+{"id": "c11-060-0004721", "score": 2, "reason": "Basic stream workflow survives missing code, garbled syntax and misleading random access conclusion."}
+{"id": "c11-060-0012729", "score": 3, "reason": "Detailed vector flag rationale embedded in fragmented patch discussion."}
+{"id": "c11-060-0001656", "score": 3, "reason": "Useful runtime switch comparison and configuration steps despite absent diagnostics."}
+{"id": "c11-060-0017759", "score": 1, "reason": "Brief closure speculation followed by invented reproduction advice."}
+{"id": "c11-060-0003662", "score": 3, "reason": "Concrete allocator walkthrough with oversimplified list state and limited version context."}
+{"id": "c11-060-0007253", "score": 2, "reason": "Correct overflow definition surrounded by clipped headings and repetition."}
+{"id": "c11-060-0001148", "score": 2, "reason": "Related trigraph questions offer historical context but little resolution."}
+{"id": "c11-060-0015025", "score": 2, "reason": "Helpful prologue details undermined by misleading alignment and debugger claims."}
+{"id": "c11-060-0012886", "score": 3, "reason": "Detailed conversion reference weakened by contradictory null termination answer."}
+{"id": "c11-060-0013710", "score": 4, "reason": "Clear trait object layout and register walkthrough despite compressed assembly."}
+{"id": "c11-060-0003409", "score": 1, "reason": "Fails to define null pointers and omits promised example."}
+{"id": "c11-060-0004708", "score": 2, "reason": "Correct indexing examples buried in excessive metaphors and padding."}
+{"id": "c11-060-0012271", "score": 2, "reason": "Fragmented cross-language array FAQ lacks examples and consistent initialization context."}
+{"id": "c11-060-0006023", "score": 1, "reason": "Unrelated article previews with truncated code and incomplete explanations."}
+{"id": "c11-060-0012331", "score": 3, "reason": "Memorable API contract lesson spliced to unrelated debugging anecdote."}
+{"id": "c11-060-0001674", "score": 2, "reason": "Repetitive type definitions with simplistic RAM allocation claims."}
+{"id": "c11-060-0014207", "score": 3, "reason": "Useful diagnostic observations and gather suggestion despite missing CUDA kernel."}
+{"id": "c11-060-0017726", "score": 2, "reason": "Valuable volatile distinction obscured by awkward translation and contradictory ordering answer."}
+{"id": "c11-060-0010484", "score": 2, "reason": "Some GCC guidance alongside sweeping compiler claims and little standards comparison."}
+{"id": "c11-060-0015224", "score": 0, "reason": "Recycled teaser boilerplate mislabels queues and stacks as built-in C structures."}
+{"id": "c11-060-0005797", "score": 2, "reason": "Interesting isolation rules fragmented by missing examples and scattered footnotes."}
+{"id": "c11-060-0015687", "score": 3, "reason": "Concrete formatted output examples with extraction noise and broad protection claims."}
+{"id": "c11-060-0017899", "score": 1, "reason": "Repetitive FAQ mixes Java semantics into C++ and misstates duplicate insertion."}
+{"id": "c11-060-0017990", "score": 4, "reason": "Detailed ABI and small data constraints remain useful despite missing option headings."}
+{"id": "c11-060-0007119", "score": 3, "reason": "Repeated but useful static storage and linkage examples with initialization imprecision."}
+{"id": "c11-060-0008312", "score": 4, "reason": "Worked allocation examples explain amortization clearly despite overgeneralizing Haskell memory requirements."}
+{"id": "c11-060-0009345", "score": 2, "reason": "Specific gccxml typedef problem lacks resolution."}
+{"id": "c11-060-0001086", "score": 0, "reason": "Repetitive filler falsely describes free and delete, followed by reviews."}
+{"id": "c11-060-0012714", "score": 2, "reason": "Practical project setup weakened by missing steps and false mandatory stdio claim."}
+{"id": "c11-060-0014032", "score": 3, "reason": "Reasonable Rust error overview missing most referenced examples."}
+{"id": "c11-060-0010567", "score": 2, "reason": "Useful row stride intuition mixed with broken expressions and misleading lifetime claims."}
+{"id": "c11-060-0013476", "score": 3, "reason": "Concrete string layout and const discussion blurs arrays and pointer arrays."}
+{"id": "c11-060-0013144", "score": 2, "reason": "Ownership comments retain value despite broken source and invented header list."}
+{"id": "c11-060-0011080", "score": 2, "reason": "Basic reference advice obscured by garbled prose and merged code."}
+{"id": "c11-060-0018975", "score": 2, "reason": "Useful highlighting tip amid forum template and missing code."}
+{"id": "c11-060-0014849", "score": 2, "reason": "Missing initializer examples and invalid final include syntax weaken practical advice."}
+{"id": "c11-060-0019061", "score": 3, "reason": "Concise map ordering guidance with comparator types despite absent sample."}
+{"id": "c11-060-0008725", "score": 2, "reason": "Historical HDF5 context mixed with duplicated replies and broad language opinions."}
+{"id": "c11-060-0011786", "score": 2, "reason": "Brief library capabilities summary with little explanation."}
+{"id": "c11-060-0009267", "score": 3, "reason": "Useful exception and lifetime review despite merged code and spurious final answer."}
+{"id": "c11-060-0009997", "score": 1, "reason": "Partial header fix followed by unresolved event questions."}
+{"id": "c11-060-0005077", "score": 3, "reason": "Clear scoped ownership summary lacks referenced example."}
+{"id": "c11-060-0014199", "score": 3, "reason": "Concise viewport error interpretation with plausible causes."}
+{"id": "c11-060-0009766", "score": 4, "reason": "Practical compilation and profiling guidance distinguishes layout preferences from requirements."}
+{"id": "c11-060-0004283", "score": 2, "reason": "Useful empty structure distinction amid broken quotations."}
+{"id": "c11-060-0006789", "score": 1, "reason": "Unsupported odd vector size generalization across GCC and Clang."}
+{"id": "c11-060-0005362", "score": 2, "reason": "Loop examples retain value despite false identifier limit and main claims."}
+{"id": "c11-060-0000786", "score": 4, "reason": "Worked assembler examples clarify forward references despite intrusive line numbers."}
+{"id": "c11-060-0000801", "score": 3, "reason": "Focused string size warning lacks database context."}
+{"id": "c11-060-0001044", "score": 2, "reason": "Repetitive variable introduction overstates declaration placement rules."}
+{"id": "c11-060-0003158", "score": 4, "reason": "Concrete tree depth and collision examples clarify container tradeoffs."}
+{"id": "c11-060-0007064", "score": 4, "reason": "Detailed Darwin interceptor diagnosis explains why local addresses solve override problems."}
+{"id": "c11-060-0000079", "score": 1, "reason": "Seriously misrepresents default copying, assignment and object destruction."}
+{"id": "c11-060-0005877", "score": 2, "reason": "Repetitive STL descriptions omit examples and confuse functions with iterators."}
+{"id": "c11-060-0013243", "score": 3, "reason": "Clear stack conversion overview misses associativity caveat and actual program."}
+{"id": "c11-060-0000163", "score": 1, "reason": "Reversed namespace fix, repetitive translation artifacts and misleading quiz."}
+{"id": "c11-060-0002755", "score": 1, "reason": "Missing error and source leave speculative header advice."}
+{"id": "c11-060-0001262", "score": 4, "reason": "Reasoned design review ties pooled chaining and replacement to actual usage."}
+{"id": "c11-060-0015962", "score": 1, "reason": "Mangled sizeof examples, incorrect lengths and contradictory quiz."}
+{"id": "c11-060-0008660", "score": 1, "reason": "Truncated tutorial excerpts and catalogues with incorrect memset signature."}
+{"id": "c11-060-0013749", "score": 2, "reason": "Repetitive union introduction ignores padding but illustrates member access."}
+{"id": "c11-060-0004395", "score": 2, "reason": "Tentative template interpretation and oversimplified D purity answer."}
+{"id": "c11-060-0012251", "score": 4, "reason": "Minimal instruction sequence supports precise compiler stack diagnosis."}
+{"id": "c11-060-0007953", "score": 4, "reason": "Clear clipboard API contract covers failure and cleanup despite damaged markup."}
+{"id": "c11-060-0011275", "score": 4, "reason": "Detailed encoding modes and field rules with slightly imprecise appended answers."}
+{"id": "c11-060-0018787", "score": 3, "reason": "Useful argument conversion examples despite broken return description."}
+{"id": "c11-060-0004381", "score": 2, "reason": "Basic debugger notes mixed with false heap data structure explanation."}
+{"id": "c11-060-0009236", "score": 3, "reason": "Useful generator limitations despite broken comparison table and trivial quiz."}
+{"id": "c11-060-0003807", "score": 3, "reason": "Helpful dependency ordering comparison with disputed history and absent code."}
+{"id": "c11-060-0006832", "score": 3, "reason": "Correct const fix and concrete examples with repetitive FAQ."}
+{"id": "c11-060-0012236", "score": 3, "reason": "Practical ctypes conversion guidance lacks code and conflates compilation approaches."}
+{"id": "c11-060-0002050", "score": 5, "reason": "Carefully weighs string linking and reclamation costs under different workloads."}
+{"id": "c11-060-0012211", "score": 3, "reason": "Working debug flag example and test suggestion despite missing demonstration."}
+{"id": "c11-060-0019602", "score": 1, "reason": "Scraped STL snippets veer into banking and gaming promotion."}
+{"id": "c11-060-0001665", "score": 3, "reason": "Practical shared header solution despite conflicting forward declaration advice."}
+{"id": "c11-060-0016209", "score": 2, "reason": "Useful cycle warning undermined by false requirement to reset before reassignment."}
+{"id": "c11-060-0006430", "score": 4, "reason": "Explains D literal interoperability and distinguishes observed storage from specification guarantees."}
+{"id": "c11-060-0006501", "score": 2, "reason": "Coherent Boost warning complaint lacks triggering code or solution."}
+{"id": "c11-060-0010937", "score": 2, "reason": "Interesting lifetime dilemma lacks context and resolution."}
+{"id": "c11-060-0009281", "score": 1, "reason": "Misstates array passing and presents variable length syntax as standard C++."}
+{"id": "c11-060-0018174", "score": 3, "reason": "Substantive metadata alternatives in a dense, unresolved exchange."}
+{"id": "c11-060-0006526", "score": 2, "reason": "Useful remove semantics surrounded by tangential generic explanations."}
+{"id": "c11-060-0005118", "score": 1, "reason": "Garbled optimization exchange barely conveys algorithm advice."}
+{"id": "c11-060-0000568", "score": 4, "reason": "Specific QDOS function contracts and register mapping despite clipped ending."}
+{"id": "c11-060-0010652", "score": 1, "reason": "Fragmentary memory rule followed by confused quiz options."}
+{"id": "c11-060-0000806", "score": 2, "reason": "Clear extra output symptom lacks code or diagnosis."}
+{"id": "c11-060-0003772", "score": 2, "reason": "Stream behavior complaint offers workaround without demonstration."}
+{"id": "c11-060-0007371", "score": 2, "reason": "Useful exercises but missing examples and repeated false instruction count guarantee."}
+{"id": "c11-060-0001575", "score": 3, "reason": "Clear mixed language flag conflict with diagnostics and unsuccessful workaround."}
+{"id": "c11-060-0004172", "score": 2, "reason": "Transcript repeatedly mangles str and muddles borrowing implications."}
+{"id": "c11-060-0017742", "score": 3, "reason": "Standards-based aliasing discussion weakened by inconsistent pointer levels in quiz."}
+{"id": "c11-060-0010697", "score": 1, "reason": "Broken room calculation and incorrect distance answer undermine exercises."}
+{"id": "c11-060-0006955", "score": 3, "reason": "Clear scope trace compensates for missing program."}
+{"id": "c11-060-0003674", "score": 0, "reason": "Garbled collage of unrelated technical replies with contradictory answers."}
+{"id": "c11-060-0017109", "score": 3, "reason": "Practical buffer access distinctions despite missing examples and overstated type flexibility."}
+{"id": "c11-060-0003997", "score": 0, "reason": "Garbled synonym substitutions splice unrelated questions."}
+{"id": "c11-060-0005013", "score": 3, "reason": "Detailed platform signature comparison explains warning but leaves resolution open."}
+{"id": "c11-060-0013608", "score": 1, "reason": "Absent Compiler Explorer examples leave assembly discrepancy unexplained."}
+{"id": "c11-060-0014746", "score": 3, "reason": "Specific diagnostic engine explanation despite duplication and missing examples."}
+{"id": "c11-060-0014881", "score": 1, "reason": "Hostile fragmented rebuttals with misleading allocation and function identity claims."}
+{"id": "c11-060-0006139", "score": 3, "reason": "Explains why ROS transformations need datatype converters."}
+{"id": "c11-060-0006268", "score": 4, "reason": "Nuanced C99 header compatibility advice grounded in historical implementations."}
+{"id": "c11-060-0010569", "score": 2, "reason": "Useful subscript equivalence but wrongly permits standard void pointer subtraction."}
+{"id": "c11-060-0017572", "score": 3, "reason": "Concrete allocation corrections amid incomplete code and unrelated tail."}
+{"id": "c11-060-0007690", "score": 4, "reason": "Thoughtful exception storage proposal considers implementation constraints and compatibility."}
+{"id": "c11-060-0019453", "score": 3, "reason": "Informative application lifecycle overview after lengthy introductory padding."}
+{"id": "c11-060-0009861", "score": 2, "reason": "Clear Solaris requirements but no solution and speculative answer."}
+{"id": "c11-060-0006922", "score": 1, "reason": "Disjointed reference advice omits examples and confuses copying tradeoffs."}
+{"id": "c11-060-0017774", "score": 3, "reason": "Detailed Fortran callback mismatch explanation despite absent declarations."}
+{"id": "c11-060-0014453", "score": 1, "reason": "Final answer contradicts central distinction between tracepoints and breakpoints."}
+{"id": "c11-060-0004832", "score": 3, "reason": "Useful GC scanning explanation with signature noise and incomplete coverage."}
+{"id": "c11-060-0000814", "score": 3, "reason": "Concrete grouping rationale overstates build time benefits."}
+{"id": "c11-060-0006202", "score": 0, "reason": "Fabricated math replacements and nonsensical macro explanations."}
+{"id": "c11-060-0011207", "score": 2, "reason": "Brief package description diluted by screenshot solicitation."}
+{"id": "c11-060-0001457", "score": 1, "reason": "Two incomplete C++ questions with clipped code."}
+{"id": "c11-060-0000219", "score": 1, "reason": "Recycled feature lists falsely deny dynamic allocation in C++."}
+{"id": "c11-060-0009464", "score": 4, "reason": "Explains stencil preprocessing and runtime constant identification with concrete bytecode context."}
+{"id": "c11-060-0010092", "score": 3, "reason": "Clear callback invocation diagnosis with brief member pointer suggestions."}
+{"id": "c11-060-0014687", "score": 2, "reason": "Interesting conditional implementation details amid timestamps and fabricated speaker attribution."}
+{"id": "c11-060-0008873", "score": 3, "reason": "Useful robot ownership and copying discussion despite missing original classes."}
+{"id": "c11-060-0000865", "score": 2, "reason": "Repetitive byte order FAQ mixes languages and unrelated bind concepts."}
+{"id": "c11-060-0016462", "score": 4, "reason": "Clear temporary construction and lifetime walkthrough despite repetition."}
+{"id": "c11-060-0008335", "score": 2, "reason": "Target-specific clarification undermined by repeated incorrect hexadecimal sign extension."}
+{"id": "c11-060-0010057", "score": 2, "reason": "Useful destruction order explanation mixed with misleading exception list."}
+{"id": "c11-060-0018590", "score": 0, "reason": "Repetitive stitched data structure teasers offer almost no development."}
+{"id": "c11-060-0008980", "score": 3, "reason": "Useful overlap distinction despite imprecise prototypes and false memset argument limit."}
+{"id": "c11-060-0002302", "score": 2, "reason": "Basic dereferencing example mixed with misleading Go passing and CPU storage claims."}
+{"id": "c11-060-0019039", "score": 1, "reason": "Repeatedly misstates pointer array homogeneity and oversimplifies deallocation."}
+{"id": "c11-060-0001600", "score": 2, "reason": "Anecdotal header workaround with speculative preprocessing answer."}
+{"id": "c11-060-0004853", "score": 3, "reason": "Accessible explanation of implicit object access with repetition and minor overgeneralization."}
+{"id": "c11-060-0001933", "score": 2, "reason": "Fragmented optimizer discussion assumes absent examples and merges distinct replies."}
+{"id": "c11-060-0016859", "score": 2, "reason": "Reachability explanation undermined by false claims that GC prevents all leaks."}
+{"id": "c11-060-0015560", "score": 2, "reason": "Useful microcontroller memory warning but both configuration snippets missing."}
+{"id": "c11-060-0003015", "score": 3, "reason": "Valuable callback race explanation amid stitched articles and feed markup."}
+{"id": "c11-060-0008369", "score": 2, "reason": "Fragmented stream FAQ overlooks mode-dependent file creation."}
+{"id": "c11-060-0018014", "score": 2, "reason": "Basic declaration example padded by misleading claims about untyped constant checks."}
+{"id": "c11-060-0004241", "score": 2, "reason": "Partial module selection explanation with unsupported feature confirmation."}
+{"id": "c11-060-0008981", "score": 3, "reason": "Useful overlap example but overgeneralizes right shift behavior."}
+{"id": "c11-060-0019673", "score": 3, "reason": "Clear pointer scaling and bounds discussion lacks promised code."}
+{"id": "c11-060-0001527", "score": 2, "reason": "Useful contrasting examples but false storage dichotomy and misleading .NET analogy."}
+{"id": "c11-060-0016694", "score": 1, "reason": "Clipped FFT issue lacks diagnosis and treats observation as solution."}
+{"id": "c11-060-0008655", "score": 3, "reason": "Concise portability and null annotation rationale with missing diagnostic context."}
+{"id": "c11-060-0011285", "score": 2, "reason": "Recognizable static concepts with mangled code and representation overclaims."}
+{"id": "c11-060-0015258", "score": 4, "reason": "Methodically explains defining word stages and dictionary mechanics."}
+{"id": "c11-060-0018042", "score": 2, "reason": "Specific linked list observations scattered across unrelated patch fragments."}
+{"id": "c11-060-0016926", "score": 3, "reason": "Useful temporary and const reference fixes with exaggerated copying claims."}
+{"id": "c11-060-0007917", "score": 3, "reason": "Practical explanation of shared location references despite clipped ending."}
+{"id": "c11-060-0000700", "score": 1, "reason": "Faulty empty string and arithmetic substitutions undermine optimization slides."}
+{"id": "c11-060-0003545", "score": 3, "reason": "Clear typelist recursion explanation despite stripped template arguments."}
+{"id": "c11-060-0004982", "score": 4, "reason": "Detailed buddy allocation instructions cover pointer offsets and failure cases."}
+{"id": "c11-060-0019463", "score": 3, "reason": "Clear configuration distinction contradicted by appended replacement answer."}
+{"id": "c11-060-0019923", "score": 2, "reason": "Disconnected template and container discussions lack key implementations."}
+{"id": "c11-060-0002540", "score": 1, "reason": "Incomplete interview snippets offer shallow and unreliable comparisons."}
+{"id": "c11-060-0017176", "score": 1, "reason": "Presents Java socket syntax as C++ guidance."}
+{"id": "c11-060-0019796", "score": 4, "reason": "Concrete hidden panel example connects paging behavior to allocation traces."}
+{"id": "c11-060-0005677", "score": 3, "reason": "Useful ownership review undermined by false destructor renaming fix."}
+{"id": "c11-060-0007098", "score": 3, "reason": "Specific vectorization design tradeoffs with merged replies and incorrect acronym expansions."}
+{"id": "c11-060-0006433", "score": 3, "reason": "Useful destruction order rules and literal caveats from two spliced articles."}
+{"id": "c11-060-0008816", "score": 2, "reason": "Useful method explanation but misattributes padding to four-byte Rust bool."}
+{"id": "c11-060-0002150", "score": 3, "reason": "Explores inlining and paging tradeoffs with some sweeping performance assumptions."}
+{"id": "c11-060-0011266", "score": 1, "reason": "Missing linker diagnostic and speculative workaround."}
+{"id": "c11-060-0005821", "score": 4, "reason": "Strong rationale for Ada representation restrictions despite missing code."}
+{"id": "c11-060-0012263", "score": 2, "reason": "Timestamped partial discussion with useful opcode packing arithmetic."}
+{"id": "c11-060-0010984", "score": 1, "reason": "Missing examples and false initializer requirements compounded by incorrect quiz."}
+{"id": "c11-060-0015989", "score": 3, "reason": "Concrete function pointer walkthrough despite awkward language and truncation."}
+{"id": "c11-060-0018791", "score": 2, "reason": "Brief popt leak discussion lacks original setup."}
+{"id": "c11-060-0014425", "score": 1, "reason": "Isolated mangling speculation and superficial quiz."}
+{"id": "c11-060-0006001", "score": 3, "reason": "Specific macro removal tradeoffs with unresolved API status."}
+{"id": "c11-060-0015785", "score": 2, "reason": "Practical extern guidance mixed with questionable underscore recommendation."}
+{"id": "c11-060-0008996", "score": 4, "reason": "Concise Unicode type reference distinguishes code units and surrogate pairs."}
+{"id": "c11-060-0010533", "score": 1, "reason": "Thanks and duplicated mail fragments dominate missing OpenGL explanation."}
+{"id": "c11-060-0012180", "score": 3, "reason": "Specific project style conventions and review advice with some overclaims."}
+{"id": "c11-060-0009470", "score": 2, "reason": "Illustrative Variant calls raise unresolved conversion questions."}
+{"id": "c11-060-0010944", "score": 1, "reason": "Repetitive template FAQ abruptly switches to cattle surgery."}
+{"id": "c11-060-0012764", "score": 1, "reason": "Stitched struct snippets contradict themselves and misstate identifier rules."}
+{"id": "c11-060-0005211", "score": 4, "reason": "Precise string capacity and truncation guidance with dated availability claims."}
+{"id": "c11-060-0005498", "score": 3, "reason": "Concrete CallTip workaround identifies working version while acknowledging uncertainty."}
+{"id": "c11-060-0004667", "score": 3, "reason": "Clear positional output example amid GUI discussion and navigation debris."}
+{"id": "c11-060-0000356", "score": 3, "reason": "Reproducible LLVM assertion and reasoning with attachment clutter."}
+{"id": "c11-060-0002328", "score": 2, "reason": "Detailed portability question leaves speculative bytecode assumptions unresolved."}
+{"id": "c11-060-0012383", "score": 2, "reason": "Missing linked list implementation and overgeneralized default copying claims."}
+{"id": "c11-060-0015898", "score": 3, "reason": "Concrete circular stack design despite noisy chat and speculative answers."}
+{"id": "c11-060-0014432", "score": 3, "reason": "Useful throw control flow example with imprecise stream failure answer."}
+{"id": "c11-060-0018454", "score": 3, "reason": "Coherent professional biography with specific roles and limited depth."}
+{"id": "c11-060-0003356", "score": 3, "reason": "Concise accumulation recipe gives header and integer summation expression."}
+{"id": "c11-060-0014801", "score": 3, "reason": "Concrete pointer declaration comparison supports opinion despite unrelated preamble."}
+{"id": "c11-060-0008393", "score": 3, "reason": "Useful stream buffering explanation with missing header and page debris."}
+{"id": "c11-060-0004975", "score": 3, "reason": "Specific bounds analysis distinguishes two tools despite absent caller context."}
+{"id": "c11-060-0004325", "score": 3, "reason": "Clear register and offset reasoning with missing implementation patches."}
+{"id": "c11-060-0019628", "score": 2, "reason": "Brief interoperability pitch with absent example and unqualified performance claim."}
+{"id": "c11-060-0014890", "score": 2, "reason": "Repetitive DLL overview with empty sections and overstated benefits."}
+{"id": "c11-060-0013334", "score": 3, "reason": "Focused prototype mismatch diagnosis ties parameter types to correction."}
+{"id": "c11-060-0000155", "score": 2, "reason": "Thin concatenation example omits capacity constraints and source constness."}
+{"id": "c11-060-0014985", "score": 3, "reason": "Useful syntax recap followed by broad abstraction discussion."}
+{"id": "c11-060-0010929", "score": 3, "reason": "Concrete assembly and pointer explanations weakened by unsupported safety comparison."}
+{"id": "c11-060-0010539", "score": 2, "reason": "Specific GMP questions lack substantive answers."}
+{"id": "c11-060-0008678", "score": 3, "reason": "Concrete BASIC limitations and anecdotes with questionable identifier length claims."}
+{"id": "c11-060-0017497", "score": 2, "reason": "Informative initialization discussion undermined by incorrect appended answers."}
+{"id": "c11-060-0019871", "score": 2, "reason": "Speculative SDK fixes with repetition and dubious header modification."}
+{"id": "c11-060-0002368", "score": 4, "reason": "Detailed COMMON addressing comparison connects assembly, linking and loading."}
+{"id": "c11-060-0018707", "score": 3, "reason": "Good traversal comparison contradicted by final pointer quiz."}
+{"id": "c11-060-0013082", "score": 3, "reason": "Clear ownership and deleter rationale despite missing macro definitions."}
+{"id": "c11-060-0017988", "score": 1, "reason": "Repeated request for backend help without solution."}
+{"id": "c11-060-0002318", "score": 3, "reason": "Useful linking experiment but quiz confuses syscall count with binary size."}
+{"id": "c11-060-0014931", "score": 2, "reason": "Concrete padding illustration marred by invalid pointer formatting and universal alignment claims."}
+{"id": "c11-060-0011414", "score": 0, "reason": "Incoherent game fragments with inconsistent byte notation."}
+{"id": "c11-060-0007200", "score": 2, "reason": "Useful narrowing advice diluted by promotions and missing examples."}
+{"id": "c11-060-0004640", "score": 4, "reason": "Detailed GCC threshold and growth reference with minor formatting noise."}
+{"id": "c11-060-0013659", "score": 1, "reason": "Brief vtable remark spliced to unrelated game teaser."}
+{"id": "c11-060-0014500", "score": 2, "reason": "Repeated Go copying tradeoffs with unsupported error handling benefits."}
+{"id": "c11-060-0014196", "score": 2, "reason": "Useful allocation overview but incorrect failure return and unrelated setup filler."}
+{"id": "c11-060-0011065", "score": 4, "reason": "Concise patch rationale connects lexical scope, regression test and performance."}
+{"id": "c11-060-0013364", "score": 3, "reason": "Useful Swift library tradeoffs amid mail clutter and misattributed answers."}
+{"id": "c11-060-0005722", "score": 4, "reason": "Precise GDB format breakdown explains address spacing with arithmetic."}
+{"id": "c11-060-0004383", "score": 4, "reason": "Clear D template inference limitation with code and workaround."}
+{"id": "c11-060-0014955", "score": 2, "reason": "Useful leak observation muddled by retracted allocation assumption."}
+{"id": "c11-060-0016979", "score": 2, "reason": "Specific template talk outline offers little actual instruction."}
+{"id": "c11-060-0018649", "score": 2, "reason": "Clear reachability contract followed by misleading leak prevention advice."}
+{"id": "c11-060-0001296", "score": 1, "reason": "Unanswered size discrepancy dominated by confidentiality notice."}
+{"id": "c11-060-0010588", "score": 1, "reason": "Unrelated question excerpts with little beyond one overflow warning."}
+{"id": "c11-060-0006216", "score": 3, "reason": "Concrete stack budget reasoning with explicit estimates but speculative quiz diagnosis."}
+{"id": "c11-060-0013648", "score": 3, "reason": "Practical line buffering and input limit suggestions despite missing implementation."}
+{"id": "c11-060-0006569", "score": 2, "reason": "Memorable process analogy muddles argument placement and shared library guarantees."}
+{"id": "c11-060-0004713", "score": 3, "reason": "Useful value tracing and pointer declarations with overly broad copying claim."}
+{"id": "c11-060-0007443", "score": 2, "reason": "Repetitive merged multiset descriptions contradict duplicate counting semantics."}
+{"id": "c11-060-0012659", "score": 3, "reason": "Precise conditional initialization note with oversimplified quiz."}
+{"id": "c11-060-0009844", "score": 1, "reason": "Fragmentary compiler workaround lacks original problem and meaningful quiz."}
+{"id": "c11-060-0005850", "score": 3, "reason": "Sound constant conversion rule emerges after confusing optimization speculation."}
+{"id": "c11-060-0011798", "score": 2, "reason": "Brief unresolved template tradeoff with imprecise move terminology."}
+{"id": "c11-060-0003334", "score": 3, "reason": "Concrete debugger benefits despite unanswered file issue and repetition."}
+{"id": "c11-060-0002720", "score": 4, "reason": "Explains diffuse ownership costs and class encapsulation with minor smart pointer simplifications."}
+{"id": "c11-060-0016537", "score": 2, "reason": "Basic member disambiguation undermined by invalid this syntax and collapsed code."}
+{"id": "c11-060-0000347", "score": 4, "reason": "Specific engine examples motivate build and runtime linkage choices."}
+{"id": "c11-060-0011228", "score": 2, "reason": "Plausible stack analysis considerations remain speculative."}
+{"id": "c11-060-0010343", "score": 2, "reason": "Clear copy preconditions but none of four promised methods."}
+{"id": "c11-060-0006575", "score": 1, "reason": "Orphan outputs and simplistic inline performance claims."}
+{"id": "c11-060-0007301", "score": 3, "reason": "Organized linker troubleshooting checklist with generic repetition."}
+{"id": "c11-060-0011824", "score": 2, "reason": "Helpful constant interning explanation spliced to unrelated database request."}
+{"id": "c11-060-0012796", "score": 1, "reason": "Missing unsafe example and unreliable shared reference mutation reasoning."}
+{"id": "c11-060-0000503", "score": 4, "reason": "Effective split declaration example explains C tag and typedef distinctions."}
+{"id": "c11-060-0016576", "score": 1, "reason": "Speculative debugging fragment with unsupported inference about intent."}
+{"id": "c11-060-0002566", "score": 3, "reason": "Specific atomic rules survive merged revision text and editorial noise."}
+{"id": "c11-060-0007926", "score": 2, "reason": "Some useful PHP distinctions amid repetitive snippets and incorrect initialization claim."}
+{"id": "c11-060-0003044", "score": 2, "reason": "Useful terminal echo explanation with clipped fix and misplaced headings."}
+{"id": "c11-060-0003476", "score": 2, "reason": "Concrete shader concern followed by unsupported confirmation of disputed semantics."}
+{"id": "c11-060-0010475", "score": 1, "reason": "Mixed language FAQ misstates side effects and pointer conversions."}
+{"id": "c11-060-0001526", "score": 2, "reason": "Partial syntax ambiguity argument lacks original proposal."}
+{"id": "c11-060-0002696", "score": 1, "reason": "Conflates mutability, aliasing and allocation with garbled examples."}
+{"id": "c11-060-0015535", "score": 2, "reason": "Basic const and volatile information undermined by mutable and auto misclassification."}
+{"id": "c11-060-0004110", "score": 2, "reason": "Narrow debugging lead lacks referenced source and original symptom."}
+{"id": "c11-060-0015848", "score": 1, "reason": "Invalid Go syntax and false string and numeric conversion answers."}
+{"id": "c11-060-0015749", "score": 0, "reason": "Broken FAQ conflates extrasensory perception, registers and unrelated memory topics."}
+{"id": "c11-060-0010149", "score": 4, "reason": "Concrete cleanup transformation and stack selection logic despite markup and signature inconsistency."}
+{"id": "c11-060-0011533", "score": 2, "reason": "Detailed but fragmented game flag observations without resolution."}
+{"id": "c11-060-0015607", "score": 2, "reason": "Useful Swift examples buried in repetition and muddled formatting options."}
+{"id": "c11-060-0013985", "score": 4, "reason": "Worked preprocessing expansions clearly demonstrate duplicate definitions before guard discussion."}
+{"id": "c11-060-0018359", "score": 1, "reason": "Confuses linkage, storage duration and scope with false declaration claims."}
+{"id": "c11-060-0004761", "score": 1, "reason": "Mostly meaningless answer letters without questions' required programs."}
+{"id": "c11-060-0017900", "score": 1, "reason": "Missing CUDA diagnostic and speculative reply."}
+{"id": "c11-060-0002587", "score": 3, "reason": "Helpful converting constructor contrast with incomplete examples."}
+{"id": "c11-060-0016679", "score": 2, "reason": "Basic pointer survey misplaces const and includes repetitive teasers."}
+{"id": "c11-060-0017505", "score": 2, "reason": "Identifies floating precision issue but leaves reasoning undeveloped."}
+{"id": "c11-060-0015412", "score": 4, "reason": "Specific decompiler controls explained through argument evidence and ARM return conventions."}
+{"id": "c11-060-0018974", "score": 1, "reason": "Tentative vectorization restatement and personal background lack context."}
+{"id": "c11-060-0019578", "score": 1, "reason": "Correct include clarification mixed with personal conflict and contradictory misinformation."}
+{"id": "c11-060-0019169", "score": 2, "reason": "Basic destructor overview padded by summary and certification pitch."}
+{"id": "c11-060-0011929", "score": 2, "reason": "Scattered video comments offer partial inheritance insights amid confusion."}
+{"id": "c11-060-0002593", "score": 3, "reason": "Concrete Axe optimizations with caveats despite intrusive markup."}
+{"id": "c11-060-0012665", "score": 2, "reason": "Useful version comparison contradicted by flag support answer."}
+{"id": "c11-060-0010188", "score": 3, "reason": "Useful specialization distinction despite missing examples and confused explicit instantiation terminology."}
+{"id": "c11-060-0002161", "score": 1, "reason": "Incorrectly asserts virtual constructors are allowed in C++."}
+{"id": "c11-060-0012389", "score": 3, "reason": "Useful serial build diagnosis and header suggestion with noisy quiz."}
+{"id": "c11-060-0017043", "score": 1, "reason": "Timestamped performance assertions lack measurements or concrete comparisons."}
+{"id": "c11-060-0000528", "score": 2, "reason": "Specific missing linkage observation with little supporting detail."}
+{"id": "c11-060-0010755", "score": 3, "reason": "Compact conversion reference explains EOF separation with example."}
+{"id": "c11-060-0012036", "score": 3, "reason": "Useful nullable pointer constraints amid omitted expressions and faulty quiz."}
+{"id": "c11-060-0007198", "score": 2, "reason": "Naming argument overstates thread safety and quiz invents missing design conclusion."}
+{"id": "c11-060-0009976", "score": 2, "reason": "Brief report navigation and caching note lacks chart context."}
+{"id": "c11-060-0019514", "score": 2, "reason": "Partial reflection technique followed by unrelated project listing."}
+{"id": "c11-060-0006223", "score": 4, "reason": "Detailed placement deallocation diagnosis with version context and alignment remedies."}
+{"id": "c11-060-0000303", "score": 3, "reason": "Useful deduction distinction and workaround despite missing code and imprecise timing explanation."}
+{"id": "c11-060-0018205", "score": 4, "reason": "Detailed Fortran type identity rules survive missing example programs."}
+{"id": "c11-060-0011257", "score": 1, "reason": "Unrelated truncated programming questions with no technical resolutions."}
+{"id": "c11-060-0013225", "score": 3, "reason": "Reproducible WebKit breakpoint symptom and working setting without causal explanation."}
+{"id": "c11-060-0019381", "score": 3, "reason": "Clear paging overview with clipped allocation examples and generic conclusion."}
+{"id": "c11-060-0013373", "score": 1, "reason": "Missing character function table and contradictory historical quiz."}
+{"id": "c11-060-0010084", "score": 2, "reason": "Useful persistence concept muddles global linkage and shows only automatic variable."}
+{"id": "c11-060-0016527", "score": 3, "reason": "Practical stream prototypes and input recovery advice with minor inaccuracies."}
+{"id": "c11-060-0014932", "score": 2, "reason": "Illustrative padding arithmetic undermined by false universal size rules."}
+{"id": "c11-060-0009849", "score": 2, "reason": "Duplicated token introduction and unreliable keyword list alongside valid identifier examples."}
+{"id": "c11-060-0011063", "score": 2, "reason": "Transcript offers vector reference intuition but mostly speculates about moves."}
+{"id": "c11-060-0006298", "score": 2, "reason": "Simple logging suggestion with vague legacy interface context."}
+{"id": "c11-060-0019433", "score": 2, "reason": "Useful compile-time observation amid merged replies and inaccurate sizeof terminology."}
+{"id": "c11-060-0001554", "score": 3, "reason": "Reasonable JIT portability comparison with speculative optimization claims."}
+{"id": "c11-060-0005161", "score": 2, "reason": "Basic pointer declarations with missing initialization function."}
+{"id": "c11-060-0017433", "score": 2, "reason": "Anecdotal stack sizing chat with timestamps and little general guidance."}
+{"id": "c11-060-0012163", "score": 3, "reason": "Plausible serialization diagnosis despite overstated size_t width requirement."}
+{"id": "c11-060-0008055", "score": 3, "reason": "Useful C99 compatibility discussion with dated flags and fragmented replies."}
+{"id": "c11-060-0017696", "score": 2, "reason": "Shallow debugging overview with examples but no methods."}
+{"id": "c11-060-0003798", "score": 3, "reason": "Plausible historical GC explanations and testing strategy with overly definitive answers."}
+{"id": "c11-060-0016764", "score": 2, "reason": "Relevant standard excerpts but invalid overlapping storage example."}
+{"id": "c11-060-0006332", "score": 3, "reason": "Clear banana indexing walkthrough with missing setup and collapsed code."}
+{"id": "c11-060-0015940", "score": 2, "reason": "Interesting enum design discussion marred by false Rust keyword limit."}
+{"id": "c11-060-0005908", "score": 1, "reason": "Jumbled language snippets confuse characters, pointers and Java initialization."}
+{"id": "c11-060-0007689", "score": 5, "reason": "Carefully motivates exception allocation reform with contrasting snippets and explicit failure outcomes."}
+{"id": "c11-060-0001184", "score": 2, "reason": "Basic enum motivation ends before declaration."}
+{"id": "c11-060-0004154", "score": 1, "reason": "Misstates scanf return, unread input and printf width behavior."}
+{"id": "c11-060-0000679", "score": 3, "reason": "Insightful layout and dispatch discussion overstates generic inlining guarantees."}
+{"id": "c11-060-0006315", "score": 2, "reason": "Concrete formatting mismatch with speculative diagnosis and irrelevant timestamp quiz."}
+{"id": "c11-060-0014698", "score": 3, "reason": "Useful serialization isolation reasoning despite merged replies and invented final suggestion."}
+{"id": "c11-060-0015139", "score": 3, "reason": "Clear distinction between nil messaging and uninitialized pointer risk."}
+{"id": "c11-060-0018208", "score": 4, "reason": "Substantive constructor rules and examples with some missing context."}
+{"id": "c11-060-0006892", "score": 3, "reason": "Practical serial buffering tradeoffs despite absent measurements and dubious itoa example."}
+{"id": "c11-060-0008995", "score": 4, "reason": "Clear wrapper decision criteria with concrete GAPI mapping options."}
+{"id": "c11-060-0013538", "score": 3, "reason": "Useful directive overview with absolutist macro advice and missing examples."}
+{"id": "c11-060-0014697", "score": 2, "reason": "Practical byte comparison tip weakened by misleading FFI safety answer."}
+{"id": "c11-060-0013355", "score": 3, "reason": "Reasoned debate about relevance of cross-language answers with concrete counterarguments."}
+{"id": "c11-060-0013293", "score": 2, "reason": "Useful search path basics but invented regex explanation for math linking."}
+{"id": "c11-060-0004549", "score": 4, "reason": "Detailed warning reference includes version conditions and illustrative enum expressions."}
+{"id": "c11-060-0005199", "score": 3, "reason": "Useful capacity exercise and UTF-8 rationale despite clipped sections."}
+{"id": "c11-060-0018678", "score": 2, "reason": "Brief template refactoring suggestion lacks implementation context."}
+{"id": "c11-060-0013597", "score": 3, "reason": "Specific crash reproducer with versions and rollback suggestion."}
+{"id": "c11-060-0003157", "score": 3, "reason": "Useful preprocessor examples with minor literal terminology errors."}
+{"id": "c11-060-0006191", "score": 3, "reason": "Focused diagnostic report describes moving error location and expected behavior."}
+{"id": "c11-060-0000369", "score": 3, "reason": "Helpful import comparison with repeated opinions and questionable header rereading claim."}
+{"id": "c11-060-0007163", "score": 2, "reason": "Basic compilation notes with repetitive slides and incorrect void explanation."}
+{"id": "c11-060-0011599", "score": 3, "reason": "Useful iterator complexity contrast amid disconnected concept examples."}
+{"id": "c11-060-0010960", "score": 3, "reason": "Useful propagation and hierarchy discussion despite missing examples and ambiguous log behavior."}
+{"id": "c11-060-0001181", "score": 3, "reason": "Detailed stream internals discussion with missing code and compressed identifiers."}
+{"id": "c11-060-0014796", "score": 2, "reason": "Basic constant example undermined by false array and scope claims."}
+{"id": "c11-060-0012685", "score": 2, "reason": "Repetitive generic function summary with absent syntax and misleading specialization claim."}
+{"id": "c11-060-0002965", "score": 2, "reason": "Basic hierarchy description with false register generalization and nonsensical disk quiz."}
+{"score": 3, "reason": "Explains how interprocedural elimination masks missing symbols despite clipped example.", "id": "c11-060-0017172"}
+{"id": "c11-060-0000451", "score": 3, "reason": "Concrete typedef mismatch diagnosis with oversimplified typing discussion."}
+{"id": "c11-060-0010018", "score": 4, "reason": "Concise historical inline semantics and specific compatibility options."}
+{"id": "c11-060-0012651", "score": 3, "reason": "Informative Go export format summary despite repetitive attribution."}
+{"id": "c11-060-0001226", "score": 1, "reason": "Incorrect universal pointer size and padding omissions undermine quiz."}
+{"id": "c11-060-0000498", "score": 1, "reason": "Confuses byte comparison with memory size and uses assignment in condition."}
+{"id": "c11-060-0004857", "score": 3, "reason": "Grammar breakdown clarifies indexing despite noisy speculation about evaluation order."}
+{"id": "c11-060-0000816", "score": 3, "reason": "Useful bounds check reasoning and safety distinction despite missing code."}
+{"id": "c11-060-0017651", "score": 1, "reason": "Confuses Java hash limits with C++ ordered map capacity."}
+{"id": "c11-060-0016598", "score": 1, "reason": "Allocation snippets mix help desk content with false heap requirements."}
+{"id": "c11-060-0013240", "score": 1, "reason": "Falsely presents lowercase null as standard C++ and claims performance gains."}
+{"id": "c11-060-0006554", "score": 1, "reason": "Missing matrix notation and declarations leave a sparse fragment."}
+{"id": "c11-060-0001336", "score": 2, "reason": "Some compiler options amid padding and questionable arithmetic speed recommendations."}
+{"id": "c11-060-0001230", "score": 4, "reason": "Clear Windows pointer mismatch analysis distinguishes alignment and capacity problems."}
+{"id": "c11-060-0006944", "score": 1, "reason": "Fragmented slides reverse map key and value access."}
+{"id": "c11-060-0013420", "score": 4, "reason": "Precise comparison of boxed alias updates and replacement despite missing setup."}
+{"id": "c11-060-0008547", "score": 2, "reason": "Useful noexcept recommendation overstates standard hash requirements."}
+{"id": "c11-060-0002698", "score": 1, "reason": "Incorrect pointer reallocation claims dominate Go immutability explanation."}
+{"id": "c11-060-0004309", "score": 3, "reason": "Explains quicksort pivot pitfalls with practical mitigations and limited context."}
+{"id": "c11-060-0009108", "score": 4, "reason": "Concrete cleanup alternatives emphasize checking actual ownership and allocation contracts."}
+{"id": "c11-060-0008825", "score": 2, "reason": "Basic borrowing summary muddles explicit lifetimes and ends in broken exercise."}
+{"id": "c11-060-0002816", "score": 4, "reason": "Balanced performance discussion explains unique, erase and readability tradeoffs."}
+{"id": "c11-060-0007195", "score": 2, "reason": "Useful lifetime caution but misleading opaque pointer definition."}
+{"id": "c11-060-0006253", "score": 3, "reason": "Specific historical LLVM linking solution with constructor caveats."}
+{"id": "c11-060-0017297", "score": 2, "reason": "Basic directive notes with broken continuation example and misleading undef restrictions."}
+{"id": "c11-060-0013153", "score": 3, "reason": "Useful ELF field walkthrough despite missing dumps and section terminology confusion."}
+{"id": "c11-060-0006595", "score": 4, "reason": "Informative format overview connects relocation, startup and debugging with minor footer noise."}
+{"id": "c11-060-0014728", "score": 2, "reason": "Clear fragmentation example mixed with overly broad allocation and locking claims."}
+{"id": "c11-060-0016762", "score": 2, "reason": "Partial linkage proposal distorted by invented modules recommendation."}
+{"id": "c11-060-0016688", "score": 3, "reason": "Coherent compiler history anecdote with concrete protected mode motivation."}
+{"id": "c11-060-0008232", "score": 3, "reason": "Informative ARC optimization overview repeats false weak storage semantics."}
+{"id": "c11-060-0007608", "score": 1, "reason": "Contradictory max guidance and broken quiz overwhelm useful iterator details."}
+{"id": "c11-060-0000224", "score": 3, "reason": "Practical Unicode compatibility discussion with unresolved time format workaround."}
+{"id": "c11-060-0008269", "score": 3, "reason": "Useful getline rationale despite unsupported speed claims and confused version comparison."}
+{"id": "c11-060-0005276", "score": 1, "reason": "Incomplete macro quiz lacks source and meaningful explanation."}
+{"id": "c11-060-0010887", "score": 3, "reason": "Coherent bit field motivation with concrete numeric representation example."}
+{"id": "c11-060-0010845", "score": 3, "reason": "Plausible hypotheses explain layout-sensitive pointer bugs with explicit uncertainty."}
+{"id": "c11-060-0018757", "score": 1, "reason": "Misrepresents JVM strings and constant pool references despite metadata insight."}
+{"id": "c11-060-0013837", "score": 3, "reason": "Useful controlled allocation experiments with uncertain diagnosis and unsupported quiz detail."}
+{"id": "c11-060-0019668", "score": 2, "reason": "Valid uninitialized pointer concern amid malformed code and platform speculation."}
+{"id": "c11-060-0009471", "score": 1, "reason": "Missing sorting code and unwarranted quicksort implementation claim."}
+{"id": "c11-060-0015363", "score": 2, "reason": "Repetitive defaulting introduction with compressed examples and overstated efficiency."}
+{"id": "c11-060-0000778", "score": 2, "reason": "Shallow disconnected operator definitions mix C and C++."}
+{"id": "c11-060-0017717", "score": 2, "reason": "Useful helper flag details obscured by interleaved patch deletions."}
+{"id": "c11-060-0002420", "score": 3, "reason": "Specific ROS assertion difference identified despite unresolved earlier behavior."}
+{"id": "c11-060-0008242", "score": 4, "reason": "Detailed implementation-specific arithmetic and pointer scaling reference for Small C."}
+{"id": "c11-060-0007807", "score": 1, "reason": "Hostile namespace misinformation and unrelated personal digression."}
+{"id": "c11-060-0017438", "score": 2, "reason": "Correct null pointer basics padded with repetitive warnings and metaphors."}
+{"id": "c11-060-0000061", "score": 1, "reason": "Two clipped unrelated answer previews with little context."}
+{"id": "c11-060-0010232", "score": 3, "reason": "Relevant standard citations illuminate pointer lifetime despite conflicting trap conclusions."}
+{"id": "c11-060-0002728", "score": 4, "reason": "Practical ownership and reservation guidance with example and imprecise complexity claim."}
+{"id": "c11-060-0012472", "score": 2, "reason": "Useful packing advice mixed with false array layout and sweeping gas claims."}

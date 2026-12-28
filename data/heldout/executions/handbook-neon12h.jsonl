@@ -1,0 +1,400 @@
+{"id": "c12-060-0017402", "keep": false, "reason": "Overpromises flood document recovery and conflates washing with disinfection."}
+{"id": "c12-060-0008035", "keep": false, "reason": "Misstates soap chemistry as free atoms and omits recipe."}
+{"id": "c12-060-0015733", "keep": false, "reason": "Curtain sales fragment with stray keywords."}
+{"id": "c12-060-0018249", "keep": false, "reason": "Handwashing slogan and recruiting pitch."}
+{"id": "c12-060-0008819", "keep": false, "reason": "Casual parental cleanup comments."}
+{"id": "c12-060-0000867", "keep": false, "reason": "Unsafe handling of asbestos-contaminated clothing and waste."}
+{"id": "c12-060-0005290", "keep": false, "reason": "Conversion and washer snippet mashup."}
+{"id": "c12-060-0019763", "keep": false, "reason": "Neutralizing cleaner mixture and unfinished refrigerator section."}
+{"id": "c12-060-0010740", "keep": false, "reason": "Mixed electronics anecdotes with conflicting advice and unrelated banter."}
+{"id": "c12-060-0010103", "keep": false, "reason": "Delicate detergent product FAQ."}
+{"id": "c12-060-0008462", "keep": true, "reason": "Explains cold pre-rinsing to prevent protein adhesion and foaming in crate washers."}
+{"id": "c12-060-0018841", "keep": false, "reason": "Unsupported sanitizer fertility and immune claims."}
+{"id": "c12-060-0016237", "keep": false, "reason": "Incorrect 65\u00b0C to 165\u00b0F conversion compromises detailed degreasing guide."}
+{"id": "c12-060-0017176", "keep": false, "reason": "Incomplete bleach treatment contradicts specialized canvas cleaner warning."}
+{"id": "c12-060-0006153", "keep": false, "reason": "Unsupported baking soda bacterial balance claim weakens practical tank routine."}
+{"id": "c12-060-0019805", "keep": true, "reason": "Details immersion, air bubble removal, solution replacement and steam precautions for bottles."}
+{"id": "c12-060-0009961", "keep": true, "reason": "Explains soap amphiphiles disrupting viral membranes and coverage differences with alcohol."}
+{"id": "c12-060-0007540", "keep": true, "reason": "Connects wet contact time, reapplication and food surface rinsing to wipe effectiveness."}
+{"id": "c12-060-0012329", "keep": false, "reason": "Overgeneralizes old dishwasher performance and ends on unanswered question."}
+{"id": "c12-060-0018278", "keep": false, "reason": "Clip placeholders and accessibility feature mixed with stuck keys."}
+{"id": "c12-060-0018620", "keep": false, "reason": "Rambling radio excerpt with dubious alcohol taxation claims."}
+{"id": "c12-060-0004423", "keep": false, "reason": "Tablet brand FAQ with minimal surfactant explanation."}
+{"id": "c12-060-0010595", "keep": false, "reason": "Dryer rant with routine efficiency tips."}
+{"id": "c12-060-0002727", "keep": true, "reason": "Explains why prolonged glove use still transfers contamination to faces and surfaces."}
+{"id": "c12-060-0005783", "keep": true, "reason": "Specifies linen bagging, PPE and separate handling rules for personal items."}
+{"id": "c12-060-0002747", "keep": false, "reason": "Hotel promotion spliced with questionable towel disinfection claims."}
+{"id": "c12-060-0015690", "keep": false, "reason": "Confuses perborate with chlorine bleach and gives hazardous mixing instructions."}
+{"id": "c12-060-0001965", "keep": false, "reason": "Missing promised handwashing steps amid soap promotions."}
+{"id": "c12-060-0013272", "keep": true, "reason": "Clinician distinguishes cloth mask reuse, laundry handling and drying precautions."}
+{"id": "c12-060-0016483", "keep": false, "reason": "Carpet tips collide with false preservative identifications."}
+{"id": "c12-060-0005147", "keep": false, "reason": "Bathroom accessory sales copy with incidental pin detail."}
+{"id": "c12-060-0018653", "keep": false, "reason": "Merged replies, broken markup and overstated membrane damage."}
+{"id": "c12-060-0011229", "keep": false, "reason": "Missing authorities and incomplete janitorial checklist."}
+{"id": "c12-060-0014811", "keep": false, "reason": "Unsupported essential oil bedding detox."}
+{"id": "c12-060-0016743", "keep": false, "reason": "Misstates food contact sanitizing reduction standard."}
+{"id": "c12-060-0012841", "keep": false, "reason": "Surface static prevention checklist."}
+{"id": "c12-060-0018517", "keep": false, "reason": "Toilet tank search snippets with merged questions."}
+{"id": "c12-060-0002892", "keep": false, "reason": "Garbled repetitive wax shampoo pitch."}
+{"id": "c12-060-0006314", "keep": false, "reason": "Jewelry checklist cuts off mid-instruction."}
+{"id": "c12-060-0002031", "keep": true, "reason": "Concise expert explanation of condom reuse risks from residual contamination and latex damage."}
+{"id": "c12-060-0015259", "keep": false, "reason": "Degreaser refill sales page."}
+{"id": "c12-060-0001534", "keep": false, "reason": "Window cleaning hire teaser."}
+{"id": "c12-060-0018416", "keep": false, "reason": "Desk ad runs into towel teaser."}
+{"id": "c12-060-0017550", "keep": true, "reason": "Gives timed rust treatment, gentle abrasion and knife drying procedure."}
+{"id": "c12-060-0014438", "keep": false, "reason": "Handwashing guide breaks off at fourth mistake."}
+{"id": "c12-060-0006830", "keep": false, "reason": "False filter-specific chlorine requirement and universal pH rise claim."}
+{"id": "c12-060-0009865", "keep": false, "reason": "Laundry pickup advertisement."}
+{"id": "c12-060-0011866", "keep": false, "reason": "Handwashing search dump veers into statistics."}
+{"id": "c12-060-0002071", "keep": false, "reason": "Merged washer cleaning snippets reference absent instructions."}
+{"id": "c12-060-0007439", "keep": false, "reason": "Dubious underwear infection claim then student business advice."}
+{"id": "c12-060-0009132", "keep": false, "reason": "Broken vinegar search questions."}
+{"id": "c12-060-0006492", "keep": false, "reason": "Arbitrary replacement intervals and overstated vinegar disinfection."}
+{"id": "c12-060-0013055", "keep": false, "reason": "Spun laundry instructions with injected links."}
+{"id": "c12-060-0013709", "keep": false, "reason": "Promotes hazardous UVC exposure of employees."}
+{"id": "c12-060-0018694", "keep": false, "reason": "Scrambled blender product bullets."}
+{"id": "c12-060-0004163", "keep": false, "reason": "Treats surfaces as virus breeding grounds."}
+{"id": "c12-060-0011633", "keep": false, "reason": "Vacuum smell search snippets drift into fabric odors."}
+{"id": "c12-060-0019815", "keep": false, "reason": "Local carpet pitch with simplistic flood classification."}
+{"id": "c12-060-0009290", "keep": false, "reason": "Merged stain questions and clipped answers."}
+{"id": "c12-060-0017854", "keep": false, "reason": "Truncated unanswered cooker plea."}
+{"id": "c12-060-0010935", "keep": false, "reason": "Personal hygiene snippet collage."}
+{"id": "c12-060-0005299", "keep": true, "reason": "Complete plastic recorder disassembly, timed soak, bore brushing and drying instructions."}
+{"id": "c12-060-0001274", "keep": false, "reason": "Basic pressing station supply list."}
+{"id": "c12-060-0016630", "keep": true, "reason": "Explains lifting spills from woven rattan and separate treatment for dried stains."}
+{"id": "c12-060-0018849", "keep": false, "reason": "Elementary vacuum comparison."}
+{"id": "c12-060-0011552", "keep": false, "reason": "Unsubstantiated thousandfold claim and absent myths section."}
+{"id": "c12-060-0018772", "keep": false, "reason": "Basic pet and shoe cleanliness tips."}
+{"id": "c12-060-0000282", "keep": false, "reason": "Jumps to motor diagnosis without isolating suction loss."}
+{"id": "c12-060-0001943", "keep": false, "reason": "Soap promotion muddles moisturizers and antiviral effects."}
+{"id": "c12-060-0015031", "keep": false, "reason": "Washing flowchart search fragments."}
+{"id": "c12-060-0017344", "keep": false, "reason": "Oil sales guide mischaracterizes WD-40 as solely solvent."}
+{"id": "c12-060-0008346", "keep": true, "reason": "Gives nail file segregation and wet brushing sequence to contain abrasive dust."}
+{"id": "c12-060-0014873", "keep": false, "reason": "Packing checklist contains broken clauses and dangling section."}
+{"id": "c12-060-0017136", "keep": true, "reason": "Historical wool scouring recipes explain hardness, grease removal and felting control."}
+{"id": "c12-060-0016264", "keep": true, "reason": "Timed mattress deodorizing methods specify coverage, attachments and controlled dampening."}
+{"id": "c12-060-0014158", "keep": false, "reason": "Brief freezer defrost fragment."}
+{"id": "c12-060-0013400", "keep": false, "reason": "Cotton snippets contradict shrinkage percentages."}
+{"id": "c12-060-0000053", "keep": false, "reason": "Outdoor drying snippet with merged queries."}
+{"id": "c12-060-0013074", "keep": false, "reason": "Cleaning gun ad with malformed pressure units."}
+{"id": "c12-060-0010297", "keep": false, "reason": "Missing connector list and cleaning outline plus promotional comment."}
+{"id": "c12-060-0017162", "keep": false, "reason": "Treats drain cleaners uniformly as acids and suggests rubbing hazardous spills."}
+{"id": "c12-060-0017868", "keep": false, "reason": "Generic sunglasses tips lack specific mineral treatment."}
+{"id": "c12-060-0006885", "keep": false, "reason": "Testimonial collection with isolated cabinet abrasion anecdote."}
+{"id": "c12-060-0005022", "keep": true, "reason": "Resolved HPLC storage question covers buffer flushing, solvent change and sealing."}
+{"id": "c12-060-0015277", "keep": false, "reason": "Detergent essay fragments and keyword spam."}
+{"id": "c12-060-0006728", "keep": false, "reason": "Vacuum question collage confuses darkness with floor color."}
+{"id": "c12-060-0014787", "keep": false, "reason": "Garbled Dubai service fluff."}
+{"id": "c12-060-0017907", "keep": false, "reason": "Overstates surface disinfection as best COVID protection despite useful dwell example."}
+{"id": "c12-060-0001283", "keep": false, "reason": "Bicarbonate snippets jump from sheep to cosmetics."}
+{"id": "c12-060-0003899", "keep": false, "reason": "Unsupported probiotic penetration sales claims."}
+{"id": "c12-060-0018815", "keep": false, "reason": "Thin dollar store detergent warning."}
+{"id": "c12-060-0012027", "keep": false, "reason": "Generic flood restoration checklist with unqualified water advice."}
+{"id": "c12-060-0004491", "keep": false, "reason": "Granite spray label only."}
+{"id": "c12-060-0004903", "keep": true, "reason": "Explains squeegee tension defects, angled channel exception and square trimming technique."}
+{"id": "c12-060-0016557", "keep": false, "reason": "Mistakes spore release for humidity source."}
+{"id": "c12-060-0002808", "keep": false, "reason": "Baking soda storage snippets drift into yeast."}
+{"id": "c12-060-0016556", "keep": false, "reason": "Questionable prolonged bleach soak and missing prevention section."}
+{"id": "c12-060-0011389", "keep": false, "reason": "Unidentified game timing fragment."}
+{"id": "c12-060-0009347", "keep": false, "reason": "Freezer licking anecdote without transferable procedure."}
+{"id": "c12-060-0001896", "keep": false, "reason": "Speculative hotel hygiene listicle."}
+{"id": "c12-060-0001646", "keep": false, "reason": "Broken questions include dangerous bleach advice for acid stains."}
+{"id": "c12-060-0006546", "keep": false, "reason": "Recommends wet pickup with dry Dyson vacuum."}
+{"id": "c12-060-0018007", "keep": false, "reason": "Obvious folding tip."}
+{"id": "c12-060-0010669", "keep": false, "reason": "Misattributes algal enrichment to sodium or sulfur particles."}
+{"id": "c12-060-0010208", "keep": false, "reason": "Film processing query supplies constraints but no observations or resolution."}
+{"id": "c12-060-0002147", "keep": false, "reason": "Basic guinea pig bath FAQ with questionable schedule."}
+{"id": "c12-060-0006107", "keep": false, "reason": "Washing bag promotion with unsupported capture percentage."}
+{"id": "c12-060-0011603", "keep": false, "reason": "Padded window grime inventory ending at product heading."}
+{"id": "c12-060-0005895", "keep": false, "reason": "Incomplete trial arms and abbreviated sanitizer technique."}
+{"id": "c12-060-0014838", "keep": false, "reason": "Merged drying questions and contradictory snippets."}
+{"id": "c12-060-0002472", "keep": false, "reason": "Keyword-stuffed towel catalog."}
+{"id": "c12-060-0011538", "keep": false, "reason": "Routine bib tips and questionable bleach dwell time."}
+{"id": "c12-060-0006881", "keep": false, "reason": "Conductive foil around electrical components undermines engine cleaning advice."}
+{"id": "c12-060-0016904", "keep": false, "reason": "Salt snippets mix medicines, aquariums and shampoo."}
+{"id": "c12-060-0011346", "keep": false, "reason": "Local carpet pitch and generic grooming advice."}
+{"id": "c12-060-0004147", "keep": true, "reason": "Bootblack explains rinse runoff, fine leather swelling and heavy garment care."}
+{"id": "c12-060-0019705", "keep": false, "reason": "Conflates demonstrated viral decontamination with sterilization of stacked respirators."}
+{"id": "c12-060-0012902", "keep": true, "reason": "Distinguishes walking washer load imbalance from persistent leveling and drum issues."}
+{"id": "c12-060-0011522", "keep": false, "reason": "Tattoo stain reply references missing untested product."}
+{"id": "c12-060-0012484", "keep": false, "reason": "Hand hygiene snippets collide with soap catalog."}
+{"id": "c12-060-0005861", "keep": true, "reason": "Concentrator protocol gives dilution, exposure window, vent protection and residue removal."}
+{"id": "c12-060-0009312", "keep": false, "reason": "Video teaser and elementary glossary."}
+{"id": "c12-060-0001906", "keep": false, "reason": "Misidentifies viral capsid as cell wall and contradicts peroxide advice."}
+{"id": "c12-060-0012662", "keep": false, "reason": "Washer snippet dump with mismatched payment answer."}
+{"id": "c12-060-0016473", "keep": false, "reason": "Garbled dryer advice spliced to surgery SEO."}
+{"id": "c12-060-0019962", "keep": false, "reason": "Ozone washer listing with unsupported detox claims."}
+{"id": "c12-060-0006524", "keep": false, "reason": "Dismisses dishwasher foam overflow and misrepresents cleaning mechanism."}
+{"id": "c12-060-0012223", "keep": false, "reason": "Overgeneralizes knit dryer suitability and ends at empty reminder heading."}
+{"id": "c12-060-0005008", "keep": false, "reason": "Routine refrigerator checklist with clipped boundaries."}
+{"id": "c12-060-0005884", "keep": false, "reason": "Basic pool service summary."}
+{"id": "c12-060-0003774", "keep": false, "reason": "Affiliate interruptions and missing sanding section."}
+{"id": "c12-060-0003865", "keep": false, "reason": "Baking soda snippet soup."}
+{"id": "c12-060-0017067", "keep": false, "reason": "Overstates face shield substitution for masks."}
+{"id": "c12-060-0003827", "keep": false, "reason": "Mangled lens condensation queries."}
+{"id": "c12-060-0000744", "keep": false, "reason": "Washer fluid bargain chatter and bag fees."}
+{"id": "c12-060-0013083", "keep": false, "reason": "Overdiluted alcohol presented as disinfectant."}
+{"id": "c12-060-0013996", "keep": false, "reason": "Truncated body wipe advertisement."}
+{"id": "c12-060-0005296", "keep": false, "reason": "Fragmented pinworm questions with ellipsis."}
+{"id": "c12-060-0009959", "keep": false, "reason": "References missing second recipe and unspecified mouthwash compatibility."}
+{"id": "c12-060-0001424", "keep": false, "reason": "Unsupported dryer longevity and repair cost generalizations."}
+{"id": "c12-060-0001876", "keep": false, "reason": "Basic dishwashing tips with service pitch."}
+{"id": "c12-060-0014318", "keep": true, "reason": "Explains spring-loaded mangle rollers and swing arrangement for wash water reuse."}
+{"id": "c12-060-0015730", "keep": true, "reason": "Explains closed-line detergent circulation and floor spray recontamination despite slide artifacts."}
+{"id": "c12-060-0002579", "keep": false, "reason": "Duplicated sentences and incomplete mite treatment guidance."}
+{"id": "c12-060-0018041", "keep": false, "reason": "Bamboo rack listing with dubious material claims."}
+{"id": "c12-060-0002961", "keep": true, "reason": "Sequences washing to avoid grit transfer, water spotting and microfiber residue."}
+{"id": "c12-060-0000845", "keep": false, "reason": "Enzyme and towel sales blurbs."}
+{"id": "c12-060-0017368", "keep": false, "reason": "Cleaning encouragement only."}
+{"id": "c12-060-0018971", "keep": false, "reason": "Campaign quote fragment."}
+{"id": "c12-060-0018414", "keep": false, "reason": "Showerhead guide stops before supply list."}
+{"id": "c12-060-0014688", "keep": true, "reason": "Documents recurrent cup odor across cycles, repeated cleaning attempts and changes after discontinuation."}
+{"id": "c12-060-0017168", "keep": false, "reason": "Locomotive kit pitch."}
+{"id": "c12-060-0011347", "keep": true, "reason": "Timed bleeding checks, rinsing and escalation remain clear despite citation artifacts."}
+{"id": "c12-060-0014428", "keep": true, "reason": "Explains when soap replaces alcohol in clinical hygiene, including spore removal."}
+{"id": "c12-060-0008163", "keep": false, "reason": "Moss remover ad."}
+{"id": "c12-060-0017302", "keep": true, "reason": "Describes gentle rat handling and scale-direction tail cleaning without full immersion."}
+{"id": "c12-060-0019627", "keep": true, "reason": "Reports solvent exposure pathways and labor versus waste disposal tradeoff."}
+{"id": "c12-060-0011025", "keep": false, "reason": "Garbled phone cleaning and cosmetics keyword spam."}
+{"id": "c12-060-0005606", "keep": false, "reason": "Dismisses disposable mask protection too broadly."}
+{"id": "c12-060-0010948", "keep": false, "reason": "Fat stain method absent between intro and bio."}
+{"id": "c12-060-0016791", "keep": true, "reason": "Explicit chemical exposure response explains eye positioning and heat risk of neutralization."}
+{"id": "c12-060-0004843", "keep": false, "reason": "Comment soup conflates bacterial testing with proven coronavirus inactivation."}
+{"id": "c12-060-0017521", "keep": false, "reason": "Shopper replies with missing troubleshooting section."}
+{"id": "c12-060-0004387", "keep": false, "reason": "Basic covering checklist points to absent designs."}
+{"id": "c12-060-0018373", "keep": false, "reason": "Partial car wash guide stops at rinse heading."}
+{"id": "c12-060-0014321", "keep": false, "reason": "Dish liquid product directions."}
+{"id": "c12-060-0012517", "keep": false, "reason": "Elementary mask checklist with unclear air mask category."}
+{"id": "c12-060-0017146", "keep": false, "reason": "Pyjama debate with clipped expert quote."}
+{"id": "c12-060-0008772", "keep": false, "reason": "Unqualified fogging safety claims and alarm deactivation."}
+{"id": "c12-060-0012282", "keep": false, "reason": "Unsupported soap avoidance and oil production claims."}
+{"id": "c12-060-0005596", "keep": true, "reason": "Explains freezing gum brittle and brushing embedded residue from denim."}
+{"id": "c12-060-0009381", "keep": false, "reason": "Free atom soap explanation is incorrect and recipe missing."}
+{"id": "c12-060-0010264", "keep": true, "reason": "Explains peel-to-flesh contamination and washing timing for produce storage."}
+{"id": "c12-060-0014042", "keep": false, "reason": "Dangerous mold dispersal and false drying sterilization premise."}
+{"id": "c12-060-0013722", "keep": false, "reason": "Generic clothing longevity checklist ends abruptly."}
+{"id": "c12-060-0014718", "keep": false, "reason": "Recommends aerosolizing concentrated bleach."}
+{"id": "c12-060-0016359", "keep": false, "reason": "Missing sanitizer quantity and exposure time."}
+{"id": "c12-060-0007521", "keep": false, "reason": "Thin furniture tips followed by climbing filler."}
+{"id": "c12-060-0001673", "keep": false, "reason": "Misstates copper persistence in cited surface study."}
+{"id": "c12-060-0006693", "keep": true, "reason": "Opposed directional fabrics explain fur transfer and resistance during brush insertion."}
+{"id": "c12-060-0018663", "keep": false, "reason": "Clothes and dog bathing instructions run together."}
+{"id": "c12-060-0002299", "keep": false, "reason": "Missing wash symbol infographic."}
+{"id": "c12-060-0010124", "keep": false, "reason": "Tablet pitch with unsupported environmental percentages."}
+{"id": "c12-060-0012473", "keep": false, "reason": "Merged bleach and urine queries."}
+{"id": "c12-060-0013505", "keep": false, "reason": "Butcher block snippets conflate stain and protective finish."}
+{"id": "c12-060-0006925", "keep": false, "reason": "Unverified sensitive skin alcohol advice."}
+{"id": "c12-060-0017404", "keep": false, "reason": "Merged shower liner questions."}
+{"id": "c12-060-0003874", "keep": false, "reason": "Vans snippets leave machine washing unanswered."}
+{"id": "c12-060-0005019", "keep": false, "reason": "Dismisses ammonia vapor hazards."}
+{"id": "c12-060-0000380", "keep": true, "reason": "Explicit washer capacity guidelines by duvet size and curtain load."}
+{"id": "c12-060-0015299", "keep": false, "reason": "Microwave cleaning snippets drift into juicing."}
+{"id": "c12-060-0005537", "keep": false, "reason": "False molecular sieve explanation of repellency."}
+{"id": "c12-060-0002325", "keep": false, "reason": "Spun mask advice with spam footer."}
+{"id": "c12-060-0018465", "keep": false, "reason": "Shoe odor snippets with false freezing claims."}
+{"id": "c12-060-0004466", "keep": true, "reason": "Relates HEPA test efficiency to spore dimensions and limits of remediation."}
+{"id": "c12-060-0007801", "keep": false, "reason": "Truncated door strip ad."}
+{"id": "c12-060-0016418", "keep": true, "reason": "Explains seasonal dilution of concentrated screen wash for freeze protection."}
+{"id": "c12-060-0003452", "keep": false, "reason": "Garbled tea dye translation."}
+{"id": "c12-060-0018891", "keep": false, "reason": "Foam snippets veer into rabies and gaskets."}
+{"id": "c12-060-0008952", "keep": false, "reason": "Bleach ratio contradicts tablespoon example."}
+{"id": "c12-060-0016918", "keep": false, "reason": "Soda question collage with nonsensical molecular sharpness."}
+{"id": "c12-060-0019344", "keep": false, "reason": "Bleach questions veer into cosmic explosions."}
+{"id": "c12-060-0019457", "keep": false, "reason": "Conflicting alcohol advice for imitation leather."}
+{"id": "c12-060-0016187", "keep": false, "reason": "Sweeping lifetime antimicrobial claims in textile promotion."}
+{"id": "c12-060-0002887", "keep": false, "reason": "Dishwasher snippets drift into job definition."}
+{"id": "c12-060-0017615", "keep": true, "reason": "Explains lingering exhaled particles and why crowded indoor spaces warrant ventilation priority."}
+{"id": "c12-060-0014665", "keep": false, "reason": "Nail hygiene listicle fragment."}
+{"id": "c12-060-0004442", "keep": false, "reason": "Missing cuff and crayon procedures, clipped ink section."}
+{"id": "c12-060-0000914", "keep": false, "reason": "Unresolved sanitizer comments with unsupported kill times."}
+{"id": "c12-060-0016949", "keep": false, "reason": "Office wellness filler and carpet ad."}
+{"id": "c12-060-0012199", "keep": false, "reason": "Overstates sunlight protection amid generic touchpoint lists."}
+{"id": "c12-060-0013587", "keep": false, "reason": "Routine gym hygiene checklist."}
+{"id": "c12-060-0011241", "keep": false, "reason": "Merged jewelry queries with wrong dilution arithmetic."}
+{"id": "c12-060-0012876", "keep": false, "reason": "Minimalist wardrobe platitudes."}
+{"id": "c12-060-0014370", "keep": false, "reason": "Scrambled chemistry exercises with missing answers."}
+{"id": "c12-060-0019520", "keep": false, "reason": "Elementary whiteboard overview."}
+{"id": "c12-060-0000618", "keep": true, "reason": "Explains wet hand transfer, frictional removal and towel barrier against recontamination."}
+{"id": "c12-060-0002464", "keep": false, "reason": "Wall cleaning advertisement."}
+{"id": "c12-060-0013591", "keep": true, "reason": "Measured spill treatment with gentle blotting and damp residue removal."}
+{"id": "c12-060-0003864", "keep": false, "reason": "Injected spam and broken percentages."}
+{"id": "c12-060-0012950", "keep": false, "reason": "Spliced shower and surgical soap snippets."}
+{"id": "c12-060-0017183", "keep": false, "reason": "Countertop SEO fragments."}
+{"id": "c12-060-0012226", "keep": false, "reason": "Video descriptions omit technique."}
+{"id": "c12-060-0002378", "keep": true, "reason": "Instructor explains Hardanger agitation damage, soak duration and towel pressing."}
+{"id": "c12-060-0018485", "keep": false, "reason": "Sensational showerhead claims with inconsistent counts and garbled cleaning instructions."}
+{"id": "c12-060-0018811", "keep": false, "reason": "Stated bleach dilution exceeds claimed ppm range."}
+{"id": "c12-060-0007767", "keep": false, "reason": "Peroxide snippets collide with toothbrush questions."}
+{"id": "c12-060-0017265", "keep": false, "reason": "Janitorial filler distorts microbiology history."}
+{"id": "c12-060-0002313", "keep": true, "reason": "Explains using cart tare to balance hospital laundry throughput against overload risk."}
+{"id": "c12-060-0000824", "keep": false, "reason": "Mattress protector pitch."}
+{"id": "c12-060-0012949", "keep": false, "reason": "Overstates fizzing reaction as guaranteed clog removal."}
+{"id": "c12-060-0000472", "keep": false, "reason": "Missing promised glove lists."}
+{"id": "c12-060-0003959", "keep": false, "reason": "Washer tablet ad with unsupported pathogen statistics."}
+{"id": "c12-060-0003785", "keep": false, "reason": "Spun sanitizer text substitutes arms for hands."}
+{"id": "c12-060-0015010", "keep": true, "reason": "Detailer explains grit transfer, two-bucket rinsing and panel order."}
+{"id": "c12-060-0002460", "keep": false, "reason": "Keyword injections scramble unrelated fabric and cleaning fragments."}
+{"id": "c12-060-0009982", "keep": false, "reason": "General pandemic tips with speculative toothbrush and flooring advice."}
+{"id": "c12-060-0004318", "keep": true, "reason": "Distinguishes suds-only mattress treatment from timed enzyme blotting while limiting moisture."}
+{"id": "c12-060-0015193", "keep": false, "reason": "Broken sanitizer search questions."}
+{"id": "c12-060-0016487", "keep": false, "reason": "Mistakes commercial hot rinse sanitization for sterilization."}
+{"id": "c12-060-0001263", "keep": false, "reason": "Conflicting peroxide rinse snippets."}
+{"id": "c12-060-0018381", "keep": false, "reason": "Cellular shade snippets with mismatched comparisons."}
+{"id": "c12-060-0000478", "keep": false, "reason": "Electrical safety snippets collide with infection control."}
+{"id": "c12-060-0011441", "keep": false, "reason": "Unsupported sock infection premise undermines washer concept."}
+{"id": "c12-060-0008927", "keep": false, "reason": "Disinfectant sales pitch with little beyond kill claims."}
+{"id": "c12-060-0013307", "keep": true, "reason": "Timed lingerie soak, towel extraction and hook fastening prevent distortion and snagging."}
+{"id": "c12-060-0002073", "keep": false, "reason": "Padded nail tips end before rinsing."}
+{"id": "c12-060-0017284", "keep": false, "reason": "Unsupported skin diagnosis from odor."}
+{"id": "c12-060-0018639", "keep": false, "reason": "Steel corrosion search collage with merged questions."}
+{"id": "c12-060-0001436", "keep": true, "reason": "Explains footwear precleaning and sustained label-dependent disinfectant contact."}
+{"id": "c12-060-0004472", "keep": false, "reason": "Confuses surface contact time with waiting before application."}
+{"id": "c12-060-0001479", "keep": false, "reason": "Peroxide query list only."}
+{"id": "c12-060-0013800", "keep": false, "reason": "Felt snippets mix hats, manufacturing and pool tables."}
+{"id": "c12-060-0006106", "keep": true, "reason": "Explains fatty acid neutralization and staged surfactant blending in liquid detergent production."}
+{"id": "c12-060-0007296", "keep": false, "reason": "Dishwashing snippets mix hand and machine rinsing."}
+{"id": "c12-060-0009181", "keep": false, "reason": "Unanswered winch rope washing query."}
+{"id": "c12-060-0003703", "keep": false, "reason": "Drying weather questions fused with storage snippets."}
+{"id": "c12-060-0017676", "keep": false, "reason": "Road trip checklist with vague vent spraying."}
+{"id": "c12-060-0010573", "keep": true, "reason": "Links microphone aperture buildup to treble loss and distinguishes waterproof from cardioid cleaning limits."}
+{"id": "c12-060-0009728", "keep": false, "reason": "Broken teaspoon quantity and dubious vinegar substitution."}
+{"id": "c12-060-0000852", "keep": true, "reason": "Material-specific blind cleaning prevents warping and corrosion, with narrow slat technique."}
+{"id": "c12-060-0018780", "keep": true, "reason": "Nigeria guidance distinguishes risk groups, mask fit, reuse and handling under shortages."}
+{"id": "c12-060-0018069", "keep": false, "reason": "Broken germ questions with sweeping bleach assertions."}
+{"id": "c12-060-0018543", "keep": false, "reason": "Misidentifies pink slime and overpromises lemon mold treatment."}
+{"id": "c12-060-0017866", "keep": false, "reason": "Speculative idiom essay equates lye with wood ash."}
+{"id": "c12-060-0004080", "keep": false, "reason": "Padded elementary flip versus rotation explanation."}
+{"id": "c12-060-0018030", "keep": false, "reason": "Handwashing quiz collides with unrelated emergency flashcards."}
+{"id": "c12-060-0007544", "keep": false, "reason": "RSS splice and MERV 13 conflated with HEPA."}
+{"id": "c12-060-0018176", "keep": false, "reason": "Unsupported ionization mechanism and broken quotation splice."}
+{"id": "c12-060-0009789", "keep": true, "reason": "Separates physical bottle film removal from measured sanitizing soak, rinsing and drying."}
+{"id": "c12-060-0017325", "keep": false, "reason": "Unsupported universal shoe melting temperature."}
+{"id": "c12-060-0012110", "keep": false, "reason": "Assigns aqueous pH to nonpolar solvent and assumes harmless waste."}
+{"id": "c12-060-0003420", "keep": false, "reason": "Baby bottle search snippets with fused headings."}
+{"id": "c12-060-0018019", "keep": false, "reason": "Incoherent advice to wash N95 masks."}
+{"id": "c12-060-0014207", "keep": false, "reason": "Paywalled cartridge fragment lacks context."}
+{"id": "c12-060-0018874", "keep": false, "reason": "Unrelated carpet and manufacturing teasers."}
+{"id": "c12-060-0015878", "keep": false, "reason": "Rice washing search dump."}
+{"id": "c12-060-0001188", "keep": false, "reason": "Phone screen snippets collide with windows."}
+{"id": "c12-060-0016311", "keep": false, "reason": "Sealed warm fermentation lacks pressure and proportion safeguards."}
+{"id": "c12-060-0014282", "keep": false, "reason": "Keyboard guide never reaches promised procedures."}
+{"id": "c12-060-0003164", "keep": false, "reason": "Padded hygiene tips incorrectly require antibacterial soap."}
+{"id": "c12-060-0003255", "keep": false, "reason": "Contradicts own water prohibition for leather."}
+{"id": "c12-060-0007060", "keep": false, "reason": "Partial replacement list with unsupported pillow wash limit."}
+{"id": "c12-060-0011137", "keep": false, "reason": "Hazardous formalin advice and garbled cellar treatment."}
+{"id": "c12-060-0019694", "keep": false, "reason": "Speculative epaulet reply without cleaning method."}
+{"id": "c12-060-0002331", "keep": true, "reason": "Distinguishes cosmetic teak patina from decay and specifies grain direction, drying and oiling conditions."}
+{"id": "c12-060-0012670", "keep": false, "reason": "Vacuum workout collides with grammar question."}
+{"id": "c12-060-0009284", "keep": false, "reason": "Missing ingredient comment, raw markup and unsupported sanitizer assertions."}
+{"id": "c12-060-0014137", "keep": true, "reason": "Attributed phone cleaning guidance specifies disconnection, wipe moisture control and abrasion avoidance."}
+{"id": "c12-060-0003529", "keep": false, "reason": "Repetitive CPAP pitch overpromises sanitation and omits compatibility exceptions."}
+{"id": "c12-060-0000281", "keep": false, "reason": "Dismisses masks and drops handwashing steps."}
+{"id": "c12-060-0009855", "keep": false, "reason": "Unqualified hospitalization statistic and repetitive endorsement."}
+{"id": "c12-060-0014418", "keep": false, "reason": "Clipped delicate laundry search questions."}
+{"id": "c12-060-0008577", "keep": false, "reason": "Wheel cleaner product FAQ with unsupported odor rationale."}
+{"id": "c12-060-0012075", "keep": false, "reason": "Carpet teaser cuts into storefront announcement."}
+{"id": "c12-060-0010682", "keep": false, "reason": "General mattress maintenance and safety checklist."}
+{"id": "c12-060-0006323", "keep": false, "reason": "Truncated washable cover pitch."}
+{"id": "c12-060-0013833", "keep": false, "reason": "Strong unspecified ammonia mixture undermines shoe guide."}
+{"id": "c12-060-0018242", "keep": false, "reason": "Laundry egg testimonial."}
+{"id": "c12-060-0008138", "keep": false, "reason": "Foam definition collides with fryer snippets."}
+{"id": "c12-060-0014006", "keep": false, "reason": "Treats synonymous solvents separately and misstates drying medium."}
+{"id": "c12-060-0018472", "keep": false, "reason": "Corrupted carpet transcript with keyword insertions."}
+{"id": "c12-060-0003067", "keep": false, "reason": "Merged fingerprint search questions."}
+{"id": "c12-060-0011894", "keep": true, "reason": "Compares suction across inlets to locate branch versus main obstructions and suggests clearing methods."}
+{"id": "c12-060-0014566", "keep": false, "reason": "Presents dilute vinegar as bleach-equivalent disinfectant."}
+{"id": "c12-060-0000254", "keep": true, "reason": "Traces bagged airflow through motor cooling and distinct pre-motor and exhaust filtration stages."}
+{"id": "c12-060-0009528", "keep": false, "reason": "Falsely treats bleach as mold food."}
+{"id": "c12-060-0015467", "keep": false, "reason": "Misstates remediation area units and suggests incompatible carpet treatments."}
+{"id": "c12-060-0001615", "keep": false, "reason": "Repetitive bedroom dust overview."}
+{"id": "c12-060-0006934", "keep": false, "reason": "Unsupported natural disinfectant and toxin generalizations."}
+{"id": "c12-060-0015411", "keep": true, "reason": "Applies income-demand distinction to clothing substitution while acknowledging empirical uncertainty."}
+{"id": "c12-060-0000922", "keep": false, "reason": "Protein stain explanation severed mid-thought."}
+{"id": "c12-060-0017667", "keep": false, "reason": "Tie dye search snippets conflate dye systems."}
+{"id": "c12-060-0005773", "keep": false, "reason": "Generic office kitchen checklist."}
+{"id": "c12-060-0002636", "keep": false, "reason": "Pressure washer review teaser and error text."}
+{"id": "c12-060-0004952", "keep": false, "reason": "Indoor drying snippets drift into Italian travel."}
+{"id": "c12-060-0015811", "keep": true, "reason": "Gives showerhead soak and flush sequence and distinguishes recontamination from health risk."}
+{"id": "c12-060-0010028", "keep": false, "reason": "Garbled material requirements and conductivity units in wipe standards."}
+{"id": "c12-060-0007386", "keep": false, "reason": "Incorrectly prioritizes surface disinfection for COVID prevention."}
+{"id": "c12-060-0013032", "keep": false, "reason": "Alarmist carpet service marketing."}
+{"id": "c12-060-0018838", "keep": true, "reason": "Observed oil separation explains surfactant choice and order of mixing bath ingredients."}
+{"id": "c12-060-0014225", "keep": false, "reason": "Calls viruses single-celled and assumes universal UV timing."}
+{"id": "c12-060-0007549", "keep": false, "reason": "Certification rhetoric and equipment finance splice."}
+{"id": "c12-060-0012529", "keep": false, "reason": "Vinegar query collage mixes recipes and disinfection."}
+{"id": "c12-060-0013582", "keep": false, "reason": "Faucet surface tips omit clog clearing."}
+{"id": "c12-060-0013315", "keep": false, "reason": "Gram-to-ounce conversion off by factor ten."}
+{"id": "c12-060-0002596", "keep": true, "reason": "Matches spa cleaning tools to circulation setup and surface durability with scale precautions."}
+{"id": "c12-060-0014996", "keep": false, "reason": "Incorrect deionization requirement and missing manufacturing steps."}
+{"id": "c12-060-0019566", "keep": false, "reason": "Spinner turns fan into follower and pressure into stress."}
+{"id": "c12-060-0008130", "keep": false, "reason": "Sponge search snippets drift into meat."}
+{"id": "c12-060-0015583", "keep": false, "reason": "Missing soak preparation and contradictory temperature directions."}
+{"id": "c12-060-0008690", "keep": false, "reason": "Window service sales pitch."}
+{"id": "c12-060-0013851", "keep": false, "reason": "Reverses shape preservation in respirator storage advice."}
+{"id": "c12-060-0001650", "keep": false, "reason": "Uncontrolled iodine dilution and anecdotal milking hygiene."}
+{"id": "c12-060-0000054", "keep": false, "reason": "Paint removal and preservation queries merged."}
+{"id": "c12-060-0012602", "keep": false, "reason": "Misidentifies equipment for humidity reduction and overpromises mite control."}
+{"id": "c12-060-0003928", "keep": false, "reason": "Missing clauses break coverage instructions."}
+{"id": "c12-060-0014676", "keep": false, "reason": "Handwashing search previews."}
+{"id": "c12-060-0006899", "keep": false, "reason": "Unrelated cleaning and moving teasers."}
+{"id": "c12-060-0003194", "keep": false, "reason": "Body wash pitch with broad antiviral promises."}
+{"id": "c12-060-0004937", "keep": false, "reason": "Soap chemistry search results."}
+{"id": "c12-060-0004537", "keep": false, "reason": "Mousepad snippets contradict hot water advice."}
+{"id": "c12-060-0013636", "keep": false, "reason": "Glassware, window and microwave replies merged."}
+{"id": "c12-060-0018999", "keep": false, "reason": "Nebulizer advertisement promising total safety."}
+{"id": "c12-060-0007935", "keep": true, "reason": "Prewash tumbling, lint removal and drum inspection address pet hair transfer between loads."}
+{"id": "c12-060-0019243", "keep": false, "reason": "Misstates peroxide composition and meaning of foaming."}
+{"id": "c12-060-0017015", "keep": false, "reason": "Padded sink tips with missing rust treatment."}
+{"id": "c12-060-0012037", "keep": false, "reason": "Unvalidated sanitizer substitutions and arbitrary application limits."}
+{"id": "c12-060-0018879", "keep": false, "reason": "Recorder maintenance fragment and affiliate bio."}
+{"id": "c12-060-0000712", "keep": false, "reason": "Fogging ad claims immediate universal kill."}
+{"id": "c12-060-0008391", "keep": true, "reason": "Goat keepers explain pre-clipping washing, blade choice and sun exposure tradeoffs."}
+{"id": "c12-060-0014739", "keep": true, "reason": "Connects lint restriction to poor moisture exhaust, overheating and observable blockage signs."}
+{"id": "c12-060-0019098", "keep": false, "reason": "Overstates scarf ineffectiveness and surface threat."}
+{"id": "c12-060-0008762", "keep": false, "reason": "Diapering reassurance only."}
+{"id": "c12-060-0015953", "keep": false, "reason": "Dubious double-female connector description undermines CPAP fitting advice."}
+{"id": "c12-060-0014084", "keep": false, "reason": "Blurs hand and surface alcohol thresholds before unrelated construction line."}
+{"id": "c12-060-0014866", "keep": false, "reason": "Pressure washing and video production teasers."}
+{"id": "c12-060-0000961", "keep": true, "reason": "Clinic distinguishes terry, shrinker and gel sock care, including mineral oil discoloration."}
+{"id": "c12-060-0003350", "keep": false, "reason": "Disinfection booking FAQ with blanket safety assurances."}
+{"id": "c12-060-0009315", "keep": false, "reason": "Miele filter snippet collage."}
+{"id": "c12-060-0001296", "keep": true, "reason": "Uses color landmarks, spoon removal and lemon water to prepare artichoke hearts."}
+{"id": "c12-060-0019898", "keep": true, "reason": "Explains dryer crowding, uneven heating and repositioning bulky bedding to prevent singeing."}
+{"id": "c12-060-0014725", "keep": false, "reason": "Housekeeping tips end in unsupported ingredient safety heuristic."}
+{"id": "c12-060-0003128", "keep": true, "reason": "Explains lipid disruption and distinguishes home reuse from clinical cleaning protocols."}
+{"id": "c12-060-0009335", "keep": false, "reason": "Generic sunscreen stain tips ignore different stain chemistry."}
+{"id": "c12-060-0011110", "keep": true, "reason": "Measures absorbency by water difference and separately tests release under pressure."}
+{"id": "c12-060-0010132", "keep": false, "reason": "Treats exact chlorine level and generic waiting times as universal."}
+{"id": "c12-060-0011914", "keep": false, "reason": "Brief rotavirus checklist lacks detailed procedure."}
+{"id": "c12-060-0012903", "keep": true, "reason": "Quantifies mosquito net washing outcomes and acknowledges brand effects and missing controls."}
+{"id": "c12-060-0019730", "keep": false, "reason": "Bleach guide omits promised dilution calculation."}
+{"id": "c12-060-0000002", "keep": false, "reason": "Carpet equipment argument dominated by insults and hearsay."}
+{"id": "c12-060-0018569", "keep": false, "reason": "Unsupported allergy reassurance and unanswered eczema heading."}
+{"id": "c12-060-0010308", "keep": false, "reason": "Unsafe unspecified aquarium bleach and peroxide treatments."}
+{"id": "c12-060-0006749", "keep": false, "reason": "Washer drum search fragments."}
+{"id": "c12-060-0006358", "keep": false, "reason": "Fabricated linear shrinkage rates and inverted dryer physics."}
+{"id": "c12-060-0017547", "keep": false, "reason": "Floorcare teaser without suggestions."}
+{"id": "c12-060-0001035", "keep": false, "reason": "Generic toxin tips and incomplete scrub recipe."}
+{"id": "c12-060-0008714", "keep": false, "reason": "Overdiagnoses bearings and misstates front-loader motor architecture."}
+{"id": "c12-060-0003854", "keep": false, "reason": "Toothbrush snippets collide with phone cleaning."}
+{"id": "c12-060-0019322", "keep": false, "reason": "Bare kitchen surface inventory."}
+{"id": "c12-060-0013560", "keep": false, "reason": "Scald risk from unqualified 60\u00b0C hand washing."}
+{"id": "c12-060-0001699", "keep": false, "reason": "Nursing handwashing search results."}
+{"id": "c12-060-0015142", "keep": true, "reason": "Oregon Q&A distinguishes travel permission from rural capacity concerns and explains workplace restrictions."}
+{"id": "c12-060-0002583", "keep": false, "reason": "Gym disinfection service ad."}
+{"id": "c12-060-0000327", "keep": false, "reason": "Unsafe lavender oil proportion and unspecified alcohol strength."}
+{"id": "c12-060-0008388", "keep": false, "reason": "Spinning reverses air scrubber purpose."}
+{"id": "c12-060-0014308", "keep": false, "reason": "Vague drum cleaning recommendations risk chrome scratching with unspecified steel wool."}
+{"id": "c12-060-0008758", "keep": false, "reason": "Unanswered final question and unclear requirement to maintain wet contact."}
+{"id": "c12-060-0019433", "keep": true, "reason": "Warming reverses lye crystals and measured evaporation explains concentration changes."}
+{"id": "c12-060-0000070", "keep": false, "reason": "Brief detergent theft humor with fictional attribution."}
+{"id": "c12-060-0004366", "keep": false, "reason": "Merged pressure washing snippets contradict concrete damage risk."}
+{"id": "c12-060-0000317", "keep": false, "reason": "Raw template and ratings interrupt product replies."}
+{"id": "c12-060-0015006", "keep": false, "reason": "Sand dollar snippets collide with industrial sand drying."}
+{"id": "c12-060-0015685", "keep": false, "reason": "Handwashing sticker search results."}
+{"id": "c12-060-0000056", "keep": false, "reason": "Handwashing search dump includes dishwasher preview."}
+{"id": "c12-060-0014257", "keep": false, "reason": "Recommends soap on produce and misattributes lipid disruption to bubbles."}
+{"id": "c12-060-0011120", "keep": true, "reason": "Provides sanitizer evaporation check, alcohol range and visible soil exception."}
+{"id": "c12-060-0019208", "keep": false, "reason": "Disposal search snippets include unsafe bleach and lemon combination."}
+{"id": "c12-060-0001994", "keep": false, "reason": "Calculator preview without calculation."}
+{"id": "c12-060-0003884", "keep": false, "reason": "Awkward partial bleach symbol glossary."}

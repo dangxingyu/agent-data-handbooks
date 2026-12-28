@@ -1,0 +1,400 @@
+{"id": "c6-060-0002578", "keep": false, "reason": "Treats corrupted DAF prose as intentional metaphor"}
+{"id": "c6-060-0012514", "keep": false, "reason": "Crossover halves population and fitness never updates"}
+{"id": "c6-060-0013409", "keep": true, "reason": "Connects response variation to dosing and testing barriers"}
+{"id": "c6-060-0004094", "keep": true, "reason": "Editing analogy explains pest resistance"}
+{"id": "c6-060-0017820", "keep": false, "reason": "Headings replace promised economic analysis"}
+{"id": "c6-060-0006347", "keep": false, "reason": "Conflates complementary pairing with completed ligation"}
+{"id": "c6-060-0005828", "keep": false, "reason": "Direct fetal exposure cannot establish transgenerational inheritance"}
+{"id": "c6-060-0014415", "keep": true, "reason": "Committee challenges enhancement boundaries and uncertain consequences"}
+{"id": "c6-060-0003745", "keep": false, "reason": "Frames eQTL mapping as general multi-trait analysis"}
+{"id": "c6-060-0002213", "keep": true, "reason": "Usable database and source appraisal checklist"}
+{"id": "c6-060-0009953", "keep": false, "reason": "Assigns twin asthma differences to epigenetics without evidence"}
+{"id": "c6-060-0017465", "keep": true, "reason": "Explains complementary tests for myelomatous effusions"}
+{"id": "c6-060-0018963", "keep": true, "reason": "Separates predisposition from inevitability and discusses confounding"}
+{"id": "c6-060-0008234", "keep": true, "reason": "Distinguishes marker selection and genome-wide prediction"}
+{"id": "c6-060-0012957", "keep": false, "reason": "Ames biography errors and unsupported longevity claims"}
+{"id": "c6-060-0001832", "keep": false, "reason": "Outdated French eligibility rule and sweeping consent claims"}
+{"id": "c6-060-0000593", "keep": false, "reason": "Conflates RNA differences with causal mutations"}
+{"id": "c6-060-0005728", "keep": true, "reason": "Distinguishes DNA amplification, sequencing and editing"}
+{"id": "c6-060-0018865", "keep": true, "reason": "Insulin example explains changing production sources"}
+{"id": "c6-060-0009433", "keep": false, "reason": "Mislabels ACTN3 and ignores heterozygotes"}
+{"id": "c6-060-0016538", "keep": false, "reason": "Unsupported historical diagnoses and forced Easter parallels"}
+{"id": "c6-060-0016401", "keep": false, "reason": "Claims universal exchange and routine plasmid integration"}
+{"id": "c6-060-0002474", "keep": false, "reason": "Twin donor example ignores imprint resetting"}
+{"id": "c6-060-0017600", "keep": false, "reason": "Misrepresents Moalem and substitutes fiction for developmental evidence"}
+{"id": "c6-060-0005294", "keep": true, "reason": "Drug response distinctions survive overstated famine interpretation"}
+{"id": "c6-060-0002916", "keep": false, "reason": "Dubious regional laws and absent fiction analysis"}
+{"id": "c6-060-0013560", "keep": false, "reason": "Breed differences cannot isolate inherited environmental effects"}
+{"id": "c6-060-0010761", "keep": false, "reason": "False EU unanimity rule drives political explanation"}
+{"id": "c6-060-0016815", "keep": false, "reason": "Presents speculative carrier advantage through faulty salt mechanism"}
+{"id": "c6-060-0013442", "keep": true, "reason": "Links DNA damage to uncontrolled division and tumors"}
+{"id": "c6-060-0013321", "keep": true, "reason": "Trisomy illustrates diagnostic chromosome counting"}
+{"id": "c6-060-0007277", "keep": true, "reason": "Usable pharmacokinetics and pharmacodynamics glossary"}
+{"id": "c6-060-0002457", "keep": false, "reason": "Grandparent example confuses inheritance with selection"}
+{"id": "c6-060-0017799", "keep": true, "reason": "Contrasts dystopian exclusion with pluralism and explains narrative bias"}
+{"id": "c6-060-0003340", "keep": true, "reason": "Pairing exercise works despite speculative trait prompt"}
+{"id": "c6-060-0005816", "keep": true, "reason": "Reference comparison explains variant detection"}
+{"id": "c6-060-0017420", "keep": false, "reason": "Promises genetics lessons without delivering them"}
+{"id": "c6-060-0000453", "keep": true, "reason": "Explains sibling variation and complementary pairs"}
+{"id": "c6-060-0001058", "keep": true, "reason": "Contrasts insulin sources and explains insect resistance"}
+{"id": "c6-060-0001016", "keep": true, "reason": "Traces family history through risk assessment and optional testing"}
+{"id": "c6-060-0004241", "keep": false, "reason": "Misstates CYP2C9 function and overgeneralizes HER2 mutation response"}
+{"id": "c6-060-0014201", "keep": false, "reason": "Confuses parental origin with allele identity"}
+{"id": "c6-060-0005354", "keep": false, "reason": "Reverses imprinting disorders and confuses child sex with parental origin"}
+{"id": "c6-060-0011522", "keep": false, "reason": "Misidentifies Turner syndrome and amniocentesis sample"}
+{"id": "c6-060-0006614", "keep": false, "reason": "Unqualified physician-only testing claim"}
+{"id": "c6-060-0019469", "keep": false, "reason": "ABO equation omits AO and BO"}
+{"id": "c6-060-0007588", "keep": true, "reason": "Explains histone packaging and transcription versus translation"}
+{"id": "c6-060-0019249", "keep": false, "reason": "Confuses gene number with diversity and invents microscopy"}
+{"id": "c6-060-0011665", "keep": false, "reason": "Misdefines Lynch syndrome and overstates pedigree inference"}
+{"id": "c6-060-0018747", "keep": false, "reason": "Business case studies remain headings"}
+{"id": "c6-060-0017396", "keep": false, "reason": "Misstates translation products and substitutes population selection for individual plasticity"}
+{"id": "c6-060-0019672", "keep": true, "reason": "Finch beaks illustrate selection across food sources"}
+{"id": "c6-060-0017344", "keep": false, "reason": "Confuses warfarin target with metabolism and misnames CYP2C9"}
+{"id": "c6-060-0015524", "keep": true, "reason": "Methylation example distinguishes regulation from sequence change"}
+{"id": "c6-060-0014618", "keep": false, "reason": "Crop list surrounded by promises"}
+{"id": "c6-060-0012510", "keep": true, "reason": "Code handles reversed and zero-width intervals"}
+{"id": "c6-060-0013602", "keep": false, "reason": "Modern fantasy setting cannot establish biopunk origins"}
+{"id": "c6-060-0010354", "keep": false, "reason": "Somatic inheritance confusion amid award praise"}
+{"id": "c6-060-0014833", "keep": true, "reason": "Compares genetic methods and analytical limitations"}
+{"id": "c6-060-0013315", "keep": true, "reason": "Concrete DIY scenario anchors decade-long writing exercise"}
+{"id": "c6-060-0018552", "keep": true, "reason": "Connects limited captive diversity to pedigree review"}
+{"id": "c6-060-0009585", "keep": false, "reason": "Unsupported celebrity diagnoses undermine XXY lesson"}
+{"id": "c6-060-0013238", "keep": false, "reason": "Patent pricing fails to demonstrate genetic discrimination"}
+{"id": "c6-060-0009077", "keep": false, "reason": "Reverses dominance in puppy example"}
+{"id": "c6-060-0007730", "keep": false, "reason": "Invents uniform dietary effects on beneficial genes"}
+{"id": "c6-060-0017783", "keep": true, "reason": "Explains hierarchy from nucleotides to chromosomes"}
+{"id": "c6-060-0011123", "keep": false, "reason": "Vector analogy diluted by AI and factory hype"}
+{"id": "c6-060-0003679", "keep": false, "reason": "Mistakes childlessness for voluntary choice"}
+{"id": "c6-060-0004298", "keep": false, "reason": "Equates enhancement with germline modification"}
+{"id": "c6-060-0007773", "keep": false, "reason": "Suggests prenatal identity clues without supporting evidence"}
+{"id": "c6-060-0012174", "keep": false, "reason": "Speculative engineered cats presented alongside established applications"}
+{"id": "c6-060-0006123", "keep": false, "reason": "Claims editing can already eliminate sickness"}
+{"id": "c6-060-0000207", "keep": true, "reason": "Family history example connects testing to planning"}
+{"id": "c6-060-0003035", "keep": true, "reason": "Distinguishes population heritability and individual causation"}
+{"id": "c6-060-0003268", "keep": false, "reason": "Gene transfer fails to establish apple-orange hybrid claim"}
+{"id": "c6-060-0005664", "keep": true, "reason": "Compares corporate control through two novels"}
+{"id": "c6-060-0006946", "keep": true, "reason": "Hiring example separates risk from present ability"}
+{"id": "c6-060-0007047", "keep": true, "reason": "Connects coercive policies with fictional caste systems"}
+{"id": "c6-060-0016330", "keep": false, "reason": "Unrelated insurance and UNESCO claims derail personalization"}
+{"id": "c6-060-0007592", "keep": false, "reason": "Brother and sister become two sisters"}
+{"id": "c6-060-0014994", "keep": true, "reason": "Traceable pairwise crossover examples using slices and masks"}
+{"id": "c6-060-0002083", "keep": true, "reason": "Separates associated regions from causal components"}
+{"id": "c6-060-0007049", "keep": false, "reason": "Misdefines biologics and veers into virtual courts"}
+{"id": "c6-060-0016157", "keep": true, "reason": "Identifies family patterns without implying certainty"}
+{"id": "c6-060-0012805", "keep": false, "reason": "Calls relative reproduction cloning and implies human availability"}
+{"id": "c6-060-0000949", "keep": true, "reason": "Kelly twins illustrate controlled comparison with cautious inference"}
+{"id": "c6-060-0001021", "keep": true, "reason": "Somatic inheritance distinction and CAR-T example survive overlapping taxonomy"}
+{"id": "c6-060-0005633", "keep": false, "reason": "Promises testing methods without describing any"}
+{"id": "c6-060-0003447", "keep": false, "reason": "Assumes unique diagnostic gel patterns and digresses into masks"}
+{"id": "c6-060-0003259", "keep": false, "reason": "Promises industry analysis without naming players"}
+{"id": "c6-060-0012074", "keep": true, "reason": "Cell signals illustrate differential development"}
+{"id": "c6-060-0006060", "keep": true, "reason": "Explicit egg counts clarify confusing twin terminology"}
+{"id": "c6-060-0007534", "keep": false, "reason": "Lists mitochondrial inheritance as Mendelian amid shallow summaries"}
+{"id": "c6-060-0008208", "keep": false, "reason": "Grossly understates RB1 penetrance and wrongly requires tissue diagnosis"}
+{"id": "c6-060-0011343", "keep": true, "reason": "Links maternal blood testing to reproductive dilemmas"}
+{"id": "c6-060-0002870", "keep": true, "reason": "Insulin example grounds treatment versus enhancement"}
+{"id": "c6-060-0006161", "keep": true, "reason": "Distinct dystopian scenarios support structured writing despite mutant misattribution"}
+{"id": "c6-060-0019710", "keep": false, "reason": "One flip forces matching alleles and breeds become species"}
+{"id": "c6-060-0010029", "keep": false, "reason": "Misreads Jemisin and skips earlier biotech fiction"}
+{"id": "c6-060-0015240", "keep": false, "reason": "Confuses regulatory sequences with protein localization"}
+{"id": "c6-060-0004991", "keep": false, "reason": "Extrapolates one breeder's samples to commercial population"}
+{"id": "c6-060-0001153", "keep": true, "reason": "Concrete hypotheticals test competing equality arguments"}
+{"id": "c6-060-0006486", "keep": false, "reason": "Misclassifies PIPEDA and GINA as targeted consumer testing laws"}
+{"id": "c6-060-0003694", "keep": false, "reason": "Invents Gene Mapper author and plot"}
+{"id": "c6-060-0017545", "keep": true, "reason": "Connects marker linkage to localization and replication limits"}
+{"id": "c6-060-0010810", "keep": true, "reason": "Explains expression changes and labels myopia link hypothetical"}
+{"id": "c6-060-0015174", "keep": false, "reason": "Confuses nucleotide replacement with chemical modification"}
+{"id": "c6-060-0001650", "keep": false, "reason": "Tournament sampling fails on multidimensional chromosomes"}
+{"id": "c6-060-0019948", "keep": false, "reason": "Confuses serotonin transport with synthesis"}
+{"id": "c6-060-0008377", "keep": true, "reason": "Separates gene addition from editing and qualifies aging hopes"}
+{"id": "c6-060-0017186", "keep": false, "reason": "Hybrid division supposedly guarantees optimal offspring"}
+{"id": "c6-060-0006842", "keep": true, "reason": "Applies four ethical frameworks to concrete decisions"}
+{"id": "c6-060-0006266", "keep": false, "reason": "Founder evidence cannot isolate Holocaust displacement"}
+{"id": "c6-060-0008619", "keep": true, "reason": "Links copying errors to variable mutation consequences"}
+{"id": "c6-060-0002311", "keep": false, "reason": "Asserts water flea aging mechanism without evidence"}
+{"id": "c6-060-0002210", "keep": false, "reason": "Unjustified exclusion of gray offspring"}
+{"id": "c6-060-0011584", "keep": false, "reason": "Confuses interval mapping with single-marker regression"}
+{"id": "c6-060-0018724", "keep": false, "reason": "No independent reference supports claimed DNA confirmation"}
+{"id": "c6-060-0010128", "keep": false, "reason": "Misdescribes congenic strains and overstates isolation"}
+{"id": "c6-060-0009934", "keep": false, "reason": "Millions of human genes and instant arbitrary edits"}
+{"id": "c6-060-0007031", "keep": false, "reason": "Genome Project supposedly sequenced millions of complete genomes"}
+{"id": "c6-060-0017261", "keep": false, "reason": "Impossible copy arithmetic and unsupported eye-color attribution"}
+{"id": "c6-060-0016516", "keep": false, "reason": "Core methods are placeholders"}
+{"id": "c6-060-0016738", "keep": true, "reason": "Test purposes and STR explanation survive microarray classification slip"}
+{"id": "c6-060-0007173", "keep": true, "reason": "Explains unaffected parents having affected children"}
+{"id": "c6-060-0002770", "keep": false, "reason": "Claims fertilization replaces every mutated gene"}
+{"id": "c6-060-0010081", "keep": false, "reason": "Reverses ACTN3 allele effects"}
+{"id": "c6-060-0019760", "keep": true, "reason": "Replicant resistance grounds autonomy debate"}
+{"id": "c6-060-0014599", "keep": true, "reason": "Explains migration direction and size separation"}
+{"id": "c6-060-0010388", "keep": true, "reason": "Wealth and animal welfare scenarios support debate"}
+{"id": "c6-060-0008906", "keep": false, "reason": "Unsupported single mutation sunburn claim competes with lysozyme lesson"}
+{"id": "c6-060-0000977", "keep": false, "reason": "Single-base calls cannot represent heterozygous genotypes"}
+{"id": "c6-060-0006332", "keep": false, "reason": "Uses minute rate for hour and miscalculates probability"}
+{"id": "c6-060-0007013", "keep": true, "reason": "Links selection to disability stigma and unequal access"}
+{"id": "c6-060-0015301", "keep": true, "reason": "Conversation distinguishes substitutions and possible frameshifts"}
+{"id": "c6-060-0014390", "keep": false, "reason": "Misdefines genetic structuralism as genetic selection"}
+{"id": "c6-060-0018337", "keep": false, "reason": "Eating disorder biography interrupts shallow cancer lesson"}
+{"id": "c6-060-0003346", "keep": false, "reason": "Breakfast recall analogy implies genomic memory retrieval"}
+{"id": "c6-060-0003506", "keep": false, "reason": "Repetitive job description overstates degree requirements"}
+{"id": "c6-060-0012934", "keep": false, "reason": "Overgeneralizes vector integration and replacement for Huntington's"}
+{"id": "c6-060-0011620", "keep": false, "reason": "Single-gene eye color explanation fails"}
+{"id": "c6-060-0019335", "keep": false, "reason": "Stops before explaining KRAB function"}
+{"id": "c6-060-0016638", "keep": false, "reason": "Reverses mitotic sensitivity and contradicts oxygen mechanism"}
+{"id": "c6-060-0013194", "keep": false, "reason": "Instructions to supply absent case studies"}
+{"id": "c6-060-0001947", "keep": true, "reason": "Develops enhancement inequality and structured analysis exercises"}
+{"id": "c6-060-0001547", "keep": true, "reason": "Concrete prompts juxtapose patent incentives and monopoly risks"}
+{"id": "c6-060-0016653", "keep": false, "reason": "Incorrectly calls Huntington's recessive"}
+{"id": "c6-060-0001897", "keep": false, "reason": "Repeated syllabus promises dominate brief enzyme distinction"}
+{"id": "c6-060-0004091", "keep": true, "reason": "Hypothetical asthma example illustrates response-guided choice"}
+{"id": "c6-060-0015531", "keep": true, "reason": "Connects disclosure findings to family storytelling practices"}
+{"id": "c6-060-0004578", "keep": false, "reason": "Unsupported mosaicism and generalized tumor risk"}
+{"id": "c6-060-0001474", "keep": true, "reason": "Accurate division contrast anchors peer learning story"}
+{"id": "c6-060-0007964", "keep": false, "reason": "Attributes cutting to guide RNA"}
+{"id": "c6-060-0000182", "keep": true, "reason": "Modifier-gene definition applied to fur"}
+{"id": "c6-060-0002160", "keep": true, "reason": "Separates feasibility, morality and authority"}
+{"id": "c6-060-0008188", "keep": false, "reason": "Misreports printed testicular structures as sperm"}
+{"id": "c6-060-0011477", "keep": true, "reason": "Friends pursue complementary education and oversight responses"}
+{"id": "c6-060-0010746", "keep": true, "reason": "Explains counseling tasks and remote access"}
+{"id": "c6-060-0006061", "keep": false, "reason": "Oversells editing precision and implies treatment inheritance"}
+{"id": "c6-060-0009368", "keep": true, "reason": "Explains context-dependent chromatin effects before cutoff"}
+{"id": "c6-060-0010294", "keep": true, "reason": "Clotting factor example demonstrates functional improvement"}
+{"id": "c6-060-0016304", "keep": false, "reason": "Carrier screening and New Zealand literature lack meaningful connection"}
+{"id": "c6-060-0012112", "keep": false, "reason": "Reverses non-extension coat effect"}
+{"id": "c6-060-0014932", "keep": true, "reason": "SCID case grounds gene delivery analogy"}
+{"id": "c6-060-0014158", "keep": false, "reason": "Identical twins fail distinct genotype requirement"}
+{"id": "c6-060-0004486", "keep": true, "reason": "Identity swap challenges determinism despite casting error"}
+{"id": "c6-060-0008862", "keep": true, "reason": "Methylation mechanism survives cutoff"}
+{"id": "c6-060-0001862", "keep": true, "reason": "Stewardship dilemma and practical criteria ground discussion"}
+{"id": "c6-060-0007629", "keep": false, "reason": "Magical gene map teaches deterministic behavior inference"}
+{"id": "c6-060-0004530", "keep": false, "reason": "Presents experimental cystic fibrosis benefit as established"}
+{"id": "c6-060-0005379", "keep": true, "reason": "Chicken example distinguishes linked markers from causal candidates"}
+{"id": "c6-060-0012116", "keep": true, "reason": "Connects sequence differences to fragment lengths"}
+{"id": "c6-060-0016088", "keep": false, "reason": "Overpromises exact diet selection from genes"}
+{"id": "c6-060-0018727", "keep": false, "reason": "Implies pea DNA produces human insulin"}
+{"id": "c6-060-0009000", "keep": true, "reason": "Dialogue distinguishes expression from sequence and hedges trauma inheritance"}
+{"id": "c6-060-0003966", "keep": true, "reason": "Temperament example challenges genetic determinism through environmental influence"}
+{"id": "c6-060-0007487", "keep": false, "reason": "Misattributes royal hemophilia and stretches consanguinity analogy"}
+{"id": "c6-060-0019100", "keep": false, "reason": "Overstates epigenetic evidence for cancer prevention recommendations"}
+{"id": "c6-060-0001508", "keep": true, "reason": "Transportation and language examples operationalize cultural sensitivity"}
+{"id": "c6-060-0016882", "keep": false, "reason": "Claims completed chestnut restoration via editing"}
+{"id": "c6-060-0017636", "keep": false, "reason": "Misdefines reproductive cost and misstates hyena anatomy"}
+{"id": "c6-060-0017461", "keep": false, "reason": "Confuses genetic structuralism with nature-nurture debate"}
+{"id": "c6-060-0014621", "keep": false, "reason": "Confuses balancing selection with weak purifying selection"}
+{"id": "c6-060-0000692", "keep": true, "reason": "Connects germline inheritance to consent and inequality"}
+{"id": "c6-060-0010843", "keep": false, "reason": "Unsupported targeting allegation undermines reproductive ethics discussion"}
+{"id": "c6-060-0009412", "keep": true, "reason": "Beech comparison connects association and family linkage"}
+{"id": "c6-060-0015586", "keep": false, "reason": "Crossover inflates population and plot data never collected"}
+{"id": "c6-060-0014103", "keep": true, "reason": "Traces trait and marker comparisons in offspring"}
+{"id": "c6-060-0004141", "keep": false, "reason": "Conflates general wellness effects with epigenetic evidence"}
+{"id": "c6-060-0019996", "keep": false, "reason": "Invented plot details fail to demonstrate pharmacogenetics"}
+{"id": "c6-060-0010385", "keep": false, "reason": "Bean project supplies no observations supporting inheritance claim"}
+{"id": "c6-060-0008266", "keep": false, "reason": "Amyloid aggregation example lacks epigenetic link"}
+{"id": "c6-060-0019749", "keep": true, "reason": "Distinguishes standards oversight, funding and inclusion roles"}
+{"id": "c6-060-0004282", "keep": false, "reason": "Unsupported mapping of nature and nurture onto political camps"}
+{"id": "c6-060-0013240", "keep": false, "reason": "Unsubstantiated transfer explanation obscures Xylella vector dependence"}
+{"id": "c6-060-0019561", "keep": true, "reason": "Rod and cone comparison links opsins to color perception"}
+{"id": "c6-060-0016510", "keep": false, "reason": "Circular quiz changes question at conclusion"}
+{"id": "c6-060-0004440", "keep": true, "reason": "Sickling mechanism and diabetes contrast survive isolated Y-linkage error"}
+{"id": "c6-060-0012877", "keep": false, "reason": "Missing diagram compounded by inverted grandparent placement"}
+{"id": "c6-060-0003168", "keep": true, "reason": "Contrasts suppressor loss with oncogene activation"}
+{"id": "c6-060-0002275", "keep": true, "reason": "Cutting and joining analogy supports constrained design exercise"}
+{"id": "c6-060-0018597", "keep": false, "reason": "Undecodable message activity and vague experimental task"}
+{"id": "c6-060-0009575", "keep": true, "reason": "Animal welfare tradeoffs tested through scenarios"}
+{"id": "c6-060-0007876", "keep": true, "reason": "Hypothetical exposure links expression patterns to possible hazards"}
+{"id": "c6-060-0007535", "keep": false, "reason": "Overstates independent assortment and mark inheritance"}
+{"id": "c6-060-0011320", "keep": true, "reason": "Contrasts chromosome counts, probe localization and copy-number scans"}
+{"id": "c6-060-0016968", "keep": false, "reason": "Outline misclassifies base and prime editing"}
+{"id": "c6-060-0019289", "keep": false, "reason": "Dubious film details and forced neorealist link"}
+{"id": "c6-060-0017923", "keep": false, "reason": "Unsupported Minnesota insulin story and confused transcription"}
+{"id": "c6-060-0012305", "keep": true, "reason": "Maps tissue types to functions"}
+{"id": "c6-060-0010276", "keep": true, "reason": "Patent argument links ownership to unequal access"}
+{"id": "c6-060-0003199", "keep": false, "reason": "Leaves universal inheritance of edits unchallenged"}
+{"id": "c6-060-0011614", "keep": true, "reason": "Contrasts default safety factors with measured response variability"}
+{"id": "c6-060-0008437", "keep": true, "reason": "Separates dosage effects from regulatory silencing"}
+{"id": "c6-060-0013185", "keep": true, "reason": "Explains counseling needs around distress and home tests"}
+{"id": "c6-060-0014165", "keep": true, "reason": "Connects varied tolerances to seed conservation"}
+{"id": "c6-060-0018354", "keep": false, "reason": "Repeats broad promises without developed example"}
+{"id": "c6-060-0010762", "keep": true, "reason": "Explains marker selection before visible expression"}
+{"id": "c6-060-0010359", "keep": false, "reason": "Invents shared Siamese coloration and skull mechanism"}
+{"id": "c6-060-0018396", "keep": false, "reason": "Code skips crossover and fitness updates"}
+{"id": "c6-060-0006766", "keep": false, "reason": "Returned marbles never change composition and gamete account fails"}
+{"id": "c6-060-0017147", "keep": false, "reason": "False single-gene eye color contrast"}
+{"id": "c6-060-0010389", "keep": false, "reason": "Misstates Wright timeline and treats match as conclusive guilt"}
+{"id": "c6-060-0010396", "keep": false, "reason": "Sticky-note analogy stops before application"}
+{"id": "c6-060-0013123", "keep": false, "reason": "Calls genes cells and assigns sperm to everyone"}
+{"id": "c6-060-0013966", "keep": true, "reason": "Distinguishes regression outcomes and warns about confounding"}
+{"id": "c6-060-0018059", "keep": true, "reason": "Consumer ancestry scenario highlights accuracy and privacy"}
+{"id": "c6-060-0011240", "keep": false, "reason": "Preview lacks mouse behavior examples"}
+{"id": "c6-060-0012524", "keep": true, "reason": "Distinguishes testing purposes and measurement methods"}
+{"id": "c6-060-0004513", "keep": false, "reason": "DNA letters lack closure under concatenation"}
+{"id": "c6-060-0000234", "keep": true, "reason": "Cases apply autonomy and distinguish risk from diagnosis"}
+{"id": "c6-060-0007089", "keep": true, "reason": "SCID and safety milestones support overview despite early date slip"}
+{"id": "c6-060-0014731", "keep": false, "reason": "Treats structuralism as biological inheritance"}
+{"id": "c6-060-0015503", "keep": true, "reason": "Distinguishes testing uses and uncertain findings"}
+{"id": "c6-060-0006660", "keep": true, "reason": "Pole-star navigation and bacterial transfer each explain mechanisms"}
+{"id": "c6-060-0016825", "keep": false, "reason": "Misplaced astronaut and mathematical examples interrupt strategies"}
+{"id": "c6-060-0006761", "keep": true, "reason": "OPA1 example links altered coding to dysfunction despite cat digression"}
+{"id": "c6-060-0000922", "keep": false, "reason": "Confuses transcription errors with mutations amid generic commentary"}
+{"id": "c6-060-0010831", "keep": true, "reason": "CpG repression explanation survives truncation"}
+{"id": "c6-060-0017817", "keep": true, "reason": "Contrasts deletion scales with concrete missing-letter example"}
+{"id": "c6-060-0005303", "keep": false, "reason": "Preview substitutes promises for instruction"}
+{"id": "c6-060-0012397", "keep": false, "reason": "Outline misattributes Orphan Black to Atwood"}
+{"id": "c6-060-0016243", "keep": false, "reason": "Superpower speculation crowds out editing lesson"}
+{"id": "c6-060-0003351", "keep": false, "reason": "Leaps from trace DNA to monitoring health"}
+{"id": "c6-060-0017276", "keep": true, "reason": "Explicit pairing rules support edible model"}
+{"id": "c6-060-0007881", "keep": false, "reason": "Unexplained hatchlings establish neither crossing nor survival"}
+{"id": "c6-060-0012062", "keep": true, "reason": "Alien viewpoint connects baby supplies to family needs"}
+{"id": "c6-060-0006173", "keep": false, "reason": "Unsupported gratitude claims inflate epigenetic control"}
+{"id": "c6-060-0014993", "keep": true, "reason": "Diagnostic comparisons survive locally resolvable autosome miscount"}
+{"id": "c6-060-0014734", "keep": true, "reason": "Explains competing match hypotheses and genealogy leads"}
+{"id": "c6-060-0016647", "keep": false, "reason": "Executive biographies lack concrete cytogenetic contributions"}
+{"id": "c6-060-0009861", "keep": false, "reason": "Infers storytelling traditions from immune genes"}
+{"id": "c6-060-0001550", "keep": true, "reason": "Pollination example locates inherited changes in seedlings"}
+{"id": "c6-060-0019769", "keep": true, "reason": "Compares molecular measurements and zoological applications"}
+{"id": "c6-060-0018610", "keep": false, "reason": "Implies two parents contribute to one meiotic division"}
+{"id": "c6-060-0010701", "keep": true, "reason": "Distinguishes variation sources and ecological interactions"}
+{"id": "c6-060-0000991", "keep": true, "reason": "Compares counseling formats and consumer testing risks"}
+{"id": "c6-060-0017464", "keep": false, "reason": "Invented Craker parthenogenesis undermines interpretation"}
+{"id": "c6-060-0004706", "keep": false, "reason": "Extends fifty percent inheritance to arbitrary relatives"}
+{"id": "c6-060-0002886", "keep": false, "reason": "Unsupported genetics-based casting claim"}
+{"id": "c6-060-0019662", "keep": false, "reason": "Turns possible asthma association into causal takeaway"}
+{"id": "c6-060-0006299", "keep": true, "reason": "Family consultation distinguishes inheriting risk from developing disease"}
+{"id": "c6-060-0000352", "keep": true, "reason": "Contrasts preservation and intervention across policy settings"}
+{"id": "c6-060-0015702", "keep": true, "reason": "Hypothetical recovery advantage grounds fairness debate"}
+{"id": "c6-060-0017293", "keep": true, "reason": "Clearly differentiates carrier and enzyme roles"}
+{"id": "c6-060-0018455", "keep": true, "reason": "Independent disease comparisons outweigh nonsensical opening"}
+{"id": "c6-060-0006867", "keep": false, "reason": "Generic business promises and unjustified trial success claims"}
+{"id": "c6-060-0003407", "keep": false, "reason": "Impossible rose-lily cross underpins mutation lesson"}
+{"id": "c6-060-0016544", "keep": false, "reason": "Wrong Doppler sign guidance and unsupported epigenetic link"}
+{"id": "c6-060-0003217", "keep": true, "reason": "Screening scenario tests public benefit against autonomy"}
+{"id": "c6-060-0013604", "keep": true, "reason": "Recurring heroic themes illustrate structural development"}
+{"id": "c6-060-0009654", "keep": false, "reason": "Sarah's diagnosis asserts causality without evidence"}
+{"id": "c6-060-0007697", "keep": false, "reason": "Assumes identical sibling inheritance and detours into cannabis"}
+{"id": "c6-060-0010490", "keep": false, "reason": "Promises automatic perfect repair"}
+{"id": "c6-060-0007902", "keep": false, "reason": "Initial fitness unset and crossover mislabeled"}
+{"id": "c6-060-0010934", "keep": false, "reason": "Infers better taste from expression differences"}
+{"id": "c6-060-0010455", "keep": true, "reason": "Eye-color consent example limits secondary use"}
+{"id": "c6-060-0000868", "keep": false, "reason": "Prenatal DNA inspection supposedly selects puppy traits"}
+{"id": "c6-060-0011793", "keep": false, "reason": "Invents bean preference gene and conflates microbiome with epigenetics"}
+{"id": "c6-060-0002031", "keep": true, "reason": "Contrasts repair outcomes and identifies preclinical limitations"}
+{"id": "c6-060-0014141", "keep": true, "reason": "Distinguishes potential applications from reported benefits and costs"}
+{"id": "c6-060-0016431", "keep": true, "reason": "Contrasts geographic isolation with ecological specialization"}
+{"id": "c6-060-0016625", "keep": false, "reason": "Invented graying mechanism and misleading cellular communication analogy"}
+{"id": "c6-060-0010739", "keep": true, "reason": "Contrasting partner choice and embryo selection invites argument"}
+{"id": "c6-060-0015687", "keep": false, "reason": "Unsupported Eaglehawk rule and sweeping genetic motives"}
+{"id": "c6-060-0012359", "keep": false, "reason": "Exaggerates karyotype resolution and muddles CGH"}
+{"id": "c6-060-0001757", "keep": true, "reason": "Connects sequencing differences to variable disease risk"}
+{"id": "c6-060-0017618", "keep": true, "reason": "Detailed regulatory contrasts survive incomplete ending"}
+{"id": "c6-060-0018822", "keep": false, "reason": "Conflates protection against severe malaria with avoiding infection"}
+{"id": "c6-060-0015641", "keep": false, "reason": "Invented variant explanation and per-pair gene miscount"}
+{"id": "c6-060-0004272", "keep": true, "reason": "Splicing illustrates gene definition challenges despite misleading heading"}
+{"id": "c6-060-0018458", "keep": true, "reason": "Compares PCA and ancestry models with interpretation pitfalls"}
+{"id": "c6-060-0011059", "keep": false, "reason": "Whole-grain recommendation contradicts stated responder"}
+{"id": "c6-060-0012337", "keep": true, "reason": "Moon contrasts copied memories with individual autonomy"}
+{"id": "c6-060-0008662", "keep": false, "reason": "Unsupported leap from heritability to racial sentencing disparities"}
+{"id": "c6-060-0016947", "keep": false, "reason": "False Jurassic Park date undermines origin chronology"}
+{"id": "c6-060-0010137", "keep": false, "reason": "Wrongly attributes typical lactose intolerance to lactase coding mutation"}
+{"id": "c6-060-0016384", "keep": false, "reason": "Misstates Dolly milestone and monkey evidence"}
+{"id": "c6-060-0008042", "keep": false, "reason": "Counts called rates and frequency numerator misidentified"}
+{"id": "c6-060-0019536", "keep": false, "reason": "Twin fingerprint claim misuses imprinting"}
+{"id": "c6-060-0012143", "keep": true, "reason": "Corn example supports comparison with selective breeding"}
+{"id": "c6-060-0004918", "keep": false, "reason": "Stops before therapy explanation"}
+{"id": "c6-060-0018904", "keep": true, "reason": "Differentiates mutation classes and regulatory effects"}
+{"id": "c6-060-0000528", "keep": false, "reason": "Codominance inferred without data and Mendel credited with Punnett squares"}
+{"id": "c6-060-0013615", "keep": false, "reason": "Assumes safe integration and automatic correction"}
+{"id": "c6-060-0000010", "keep": true, "reason": "Traces complementary strand synthesis from unwinding through primer extension and fragment joining."}
+{"id": "c6-060-0015402", "keep": false, "reason": "The 20 centimorgan threshold badly misclassifies distant matches as close relatives despite useful test comparisons."}
+{"id": "c6-060-0003738", "keep": false, "reason": "Confuses dominant black with chocolate coloration and attributes power failures to snakes building nests."}
+{"id": "c6-060-0018967", "keep": false, "reason": "Deliberate breeding becomes accidental selection, then natural selection, with no crosses supporting the alleged pattern."}
+{"id": "c6-060-0010510", "keep": true, "reason": "Jellyfish gene transfer to rabbits concretely illustrates cross-species engineering alongside bacterial insulin production."}
+{"id": "c6-060-0011708", "keep": false, "reason": "Confuses editing frequency with fraction of gene removed and muddles which calves survived."}
+{"id": "c6-060-0005252", "keep": false, "reason": "Invokes somatic mutations becoming dominant to explain spread between organisms without evidence."}
+{"id": "c6-060-0006940", "keep": false, "reason": "Sound risk caveats compete with attributing most cancers to inherited plus acquired mutations and excluding prenatal acquisition."}
+{"id": "c6-060-0018623", "keep": false, "reason": "Treats parental RB1 mutation transmission as certain, directly undermining the inheritance lesson."}
+{"id": "c6-060-0010351", "keep": false, "reason": "Useful agency roles give way to a blanket requirement for prior approval of all proposed GMOs."}
+{"id": "c6-060-0005424", "keep": true, "reason": "Weighs reproductive freedom against discrimination and considers restricting selection to health indications."}
+{"id": "c6-060-0006362", "keep": true, "reason": "Nuclear transfer and fictional organ donors clarify why genetic similarity cannot convey memories or personhood."}
+{"id": "c6-060-0015992", "keep": true, "reason": "Applies autonomy and fairness to treatment choices and contrasts religious arguments about suffering and attachment."}
+{"id": "c6-060-0008479", "keep": false, "reason": "Three-letter words supposedly specify reading preferences, and genes supposedly contain all genomic information."}
+{"id": "c6-060-0007916", "keep": true, "reason": "Explains targeted cutting and recombination, connecting added rice genes to vitamin A precursor production."}
+{"id": "c6-060-0016717", "keep": false, "reason": "The main extinction scenario confuses genetic drift with increased mutation and assumes isolation follows enhancement."}
+{"id": "c6-060-0007915", "keep": false, "reason": "A family comparison turns one unspecified association into an explanation for memory and career success."}
+{"id": "c6-060-0001477", "keep": true, "reason": "Code and prose agree on disjoint perturbation and replacement intervals, clipping bounds and column selection."}
+{"id": "c6-060-0019173", "keep": false, "reason": "Misclassifies expression as noncontinuous and infers sex exclusivity from separate subgroup analyses."}
+{"id": "c6-060-0018020", "keep": true, "reason": "Links enzyme variation to changed drug breakdown, adverse effects and the rationale for individualized dosing."}
+{"id": "c6-060-0002835", "keep": true, "reason": "Contrasts delivering functional gene copies for inherited blindness with counseling families about transmission risk."}
+{"id": "c6-060-0004979", "keep": false, "reason": "Kyne's dilemma survives, but the controls analogy is strained and Altered Carbon's consciousness storage is misrepresented."}
+{"id": "c6-060-0005996", "keep": true, "reason": "Follows family cancer history through counseling, testing decisions and potentially earlier screening."}
+{"id": "c6-060-0015199", "keep": false, "reason": "Conflates screening methods with platforms and assumes broader detection automatically improves pregnancy outcomes."}
+{"id": "c6-060-0006981", "keep": true, "reason": "Connects diet to methylation and cautions that commercial personalized diets still need validation."}
+{"id": "c6-060-0001313", "keep": false, "reason": "Useful GINA exclusions compete with conflating unauthorized tissue use with discrimination and calling consumer testing unregulated."}
+{"id": "c6-060-0019201", "keep": false, "reason": "Treats inherited mutant powers as deliberate engineering and coercive persecution as a biological hazard."}
+{"id": "c6-060-0018937", "keep": false, "reason": "Blames failed brain gene regulation for Turner syndrome despite later identifying X chromosome loss."}
+{"id": "c6-060-0017112", "keep": false, "reason": "Fitness ratios can exceed one, and zeroing a self-only row invents a transition via argmax."}
+{"id": "c6-060-0003069", "keep": true, "reason": "Challenges selecting partners for intelligence or longevity by explaining environmental contributions and autonomy."}
+{"id": "c6-060-0010330", "keep": false, "reason": "Teaches that RNA reads DNA and transcribes itself, obscuring the mechanism behind the central blueprint analogy."}
+{"id": "c6-060-0012371", "keep": false, "reason": "Unequal migration rates predict frequency changes even when both populations are fixed for the same allele."}
+{"id": "c6-060-0014977", "keep": false, "reason": "Jack initially improves despite supposedly ineffective exposure, and slow clearance supposedly lowers Jamie’s levels."}
+{"id": "c6-060-0001834", "keep": true, "reason": "Uses caste conditioning and Bernard’s alienation to examine social control and unequal enhancement access."}
+{"id": "c6-060-0014023", "keep": false, "reason": "The placenta example proposes silencing the paternal copy to solve excessive uptake attributed to the maternal copy alone."}
+{"id": "c6-060-0014576", "keep": false, "reason": "The fish tale wrongly guarantees transmission to every offspring and equates germline intervention with vaccination."}
+{"id": "c6-060-0003276", "keep": false, "reason": "Places cell division before fertilization and confuses Yq fertility regions with the testis determination trigger."}
+{"id": "c6-060-0007376", "keep": false, "reason": "Invented word breakdown and promised elimination of trial and error undermine the drug metabolism example."}
+{"id": "c6-060-0008534", "keep": true, "reason": "Contrasts breeding for traits with direct gene transfer through the switch from animal insulin to bacterial production."}
+{"id": "c6-060-0017591", "keep": false, "reason": "Turns a possible mitochondrial contribution into a disease example without explaining or supporting the asthma link."}
+{"id": "c6-060-0012548", "keep": true, "reason": "Explains norms and social control, illustrating genetic privilege through Vincent’s constrained opportunities in Gattaca."}
+{"id": "c6-060-0009782", "keep": false, "reason": "Groups Gattaca with cloning stories and names philosophers without developing their views on identity."}
+{"id": "c6-060-0007998", "keep": true, "reason": "Debate progresses from unequal access and delayed harms to a concrete proposal for inclusive oversight."}
+{"id": "c6-060-0019598", "keep": true, "reason": "Four bases yield 64 triplets, and interacting genes help explain why single edits cannot guarantee outcomes."}
+{"id": "c6-060-0001121", "keep": false, "reason": "Magic instant package-opening genes and genetically determined preferences overwhelm the brief inherited recipe analogy."}
+{"id": "c6-060-0002232", "keep": false, "reason": "Treats hypotheses as automatically graduating into theories and blurs description versus explanation in its gravity example."}
+{"id": "c6-060-0009879", "keep": false, "reason": "The central Mendelian example predicts mixed round and wrinkled texture within individual offspring."}
+{"id": "c6-060-0016135", "keep": false, "reason": "Matching patient bacteria motivates investigation but fails to establish the algae connection or justify the targeted cleanup."}
+{"id": "c6-060-0016852", "keep": true, "reason": "Explains cumulative genetic susceptibility alongside environmental influences without treating family history as destiny."}
+{"id": "c6-060-0017032", "keep": false, "reason": "Calls editing a third delivery route and promises precise expression control while offering no MacroGenics case evidence."}
+{"id": "c6-060-0000845", "keep": true, "reason": "One fertilized egg splitting versus two eggs independently fertilized explains the genetic difference between twin types."}
+{"id": "c6-060-0017145", "keep": true, "reason": "Explicit frequency function and parameters recover three equilibrium values despite missing plotting time and filename variables."}
+{"id": "c6-060-0012718", "keep": false, "reason": "Defines calling as requiring multiple samples and implies comparing two cats establishes coat color causation."}
+{"id": "c6-060-0002908", "keep": false, "reason": "Single-gene eye color explanation misleads the family exercise about which parental alleles can be inferred."}
+{"id": "c6-060-0012986", "keep": true, "reason": "Reports the RIKEN opossum pigment disruption and visible albino offspring, separating speculative medical relevance."}
+{"id": "c6-060-0006785", "keep": false, "reason": "Overextends cytogenetic test capabilities and extrapolates pediatric tumor sequencing to occupational risk prediction without supporting evidence."}
+{"id": "c6-060-0002276", "keep": true, "reason": "Traces fertilization, parental contributions and the first mitotic divisions into smaller cells."}
+{"id": "c6-060-0014602", "keep": false, "reason": "Useful disclosure findings compete with blanket insurer protections under GINA that mislead privacy decisions."}
+{"id": "c6-060-0011346", "keep": false, "reason": "Treats a recovered DNA trace as certain personal identification without reference comparison or consideration of twins."}
+{"id": "c6-060-0019976", "keep": false, "reason": "Assumes plasmids integrate automatically and confuses reducing human allergen exposure with treating allergies in dogs."}
+{"id": "c6-060-0007256", "keep": false, "reason": "The methylation study measures depression associations, offering no evidence about the prejudice it supposedly explains."}
+{"id": "c6-060-0004047", "keep": false, "reason": "Disconnected cheating and breeding digressions overwhelm a brief account of blood pooling in enlarged veins."}
+{"id": "c6-060-0016844", "keep": true, "reason": "Relates DNA sequence to protein instructions and targeted cutting to possible changes in disease and crop traits."}
+{"id": "c6-060-0016233", "keep": false, "reason": "STR explanation survives, but ordinary population SNP abundance cannot establish discrimination between identical twins."}
+{"id": "c6-060-0016078", "keep": false, "reason": "Equates each DNA rung with a gene and turns lactase persistence genetics into a symptom diagnosis."}
+{"id": "c6-060-0016113", "keep": false, "reason": "Strong method comparison competes with incorrectly attributing lifespan extension to mutations across all three signaling genes."}
+{"id": "c6-060-0010322", "keep": false, "reason": "Defines cis versus trans by number of targets, missing the mechanism that distinguishes them."}
+{"id": "c6-060-0002368", "keep": true, "reason": "Explains why persistent fetal hemoglobin motivates editing for sickle cell disease and contrasts delivery with editing."}
+{"id": "c6-060-0001457", "keep": false, "reason": "The worked PURA diagnosis invents coding exon skipping for a gene with a single coding exon."}
+{"id": "c6-060-0012542", "keep": true, "reason": "Connects disrupted salt and water regulation to thick mucus and breathing difficulties while recognizing environmental contributions."}
+{"id": "c6-060-0014614", "keep": false, "reason": "The isolation quiz excludes drift and claims accelerated speciation, undermining the useful river example."}
+{"id": "c6-060-0009791", "keep": true, "reason": "Cavefish eye measurements and marker comparisons illustrate candidate intervals and why causal testing remains necessary."}
+{"id": "c6-060-0012608", "keep": false, "reason": "The sole copying joke cannot establish cultural anxieties about ownership or support the promised literary analysis."}
+{"id": "c6-060-0013010", "keep": false, "reason": "Invents transposon links for fictional transformations and misrepresents inherited X-Men powers as mutagen exposure."}
+{"id": "c6-060-0019250", "keep": false, "reason": "Consent guidance is useful, but the blanket GINA claim misleads readers assessing insurance disclosure risks."}
+{"id": "c6-060-0019729", "keep": false, "reason": "The treatment argument presents Down syndrome as faulty genes to fix, overlooking its chromosomal basis."}
+{"id": "c6-060-0018894", "keep": false, "reason": "Stops at the first section heading before explaining any relationship between chromosomes, genes and DNA."}
+{"id": "c6-060-0014230", "keep": false, "reason": "Misstates ibex cloning as modifying living relatives’ DNA and includes natural changes as engineering."}
+{"id": "c6-060-0014896", "keep": true, "reason": "A sustained bakery example connects converting inputs to sales, acquiring career skills and hypothetical yeast improvements."}
+{"id": "c6-060-0012843", "keep": false, "reason": "Uppercase on one axis and lowercase on the other cannot produce the claimed two-carrier ratio."}
+{"id": "c6-060-0006215", "keep": false, "reason": "Useful class tree competes with unexplained inference from improbable random genes to independent spontaneous origins."}
+{"id": "c6-060-0016818", "keep": true, "reason": "Shows how metabolic variation informs dosing and how population disease patterns could guide screening resources."}
+{"id": "c6-060-0008029", "keep": true, "reason": "Explicit complementary pairs and the matching exercise clarify a rung wording slip, followed by a coherent translation account."}
+{"id": "c6-060-0006165", "keep": false, "reason": "Asserts reduced chemical use without showing deployment or outcomes, then names a genome without reporting findings."}
+{"id": "c6-060-0015496", "keep": false, "reason": "Lists cases without holdings or rules and credits double helix researchers with discovering DNA itself."}
+{"id": "c6-060-0019618", "keep": true, "reason": "Explains how plasmid replication copies an inserted gene and why screening follows transformation."}
+{"id": "c6-060-0002627", "keep": false, "reason": "Identical twins share parental origins, so ordinary imprinting alone cannot explain their divergent diabetes outcomes."}
+{"id": "c6-060-0018499", "keep": true, "reason": "The hypothetical US company assigns testing abroad for specialist expertise, illustrating location choice by task."}
+{"id": "c6-060-0003937", "keep": false, "reason": "Empty method bodies, undefined population and plotting every path defeat the promised best-path demonstration."}
+{"id": "c6-060-0000979", "keep": true, "reason": "Distinguishes sequence-specific cutting from ligase sealing around an inserted segment, reinforced by complementary pairing."}
+{"id": "c6-060-0016215", "keep": true, "reason": "Distinguishes inherited variation from shifting social categories by comparing stable individual biology with changing racial definitions."}
+{"id": "c6-060-0008165", "keep": false, "reason": "The stated pure-parent cross yields all hybrids, and the single-trait sequel invents a dihybrid ratio."}
+{"id": "c6-060-0009265", "keep": false, "reason": "Mistakes shared DNA for psychological or bodily continuity and mischaracterizes constitution theory in the central thought experiment."}
+{"id": "c6-060-0017279", "keep": false, "reason": "The promised runnable algorithm calls missing population, selection, crossover and mutation methods."}
+{"id": "c6-060-0015671", "keep": false, "reason": "Uses nineteenth-century Mendel and Frankenstein as evidence for eighteenth-century discourse, with an unexplained IL-10 detour."}
